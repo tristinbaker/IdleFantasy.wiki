@@ -1,0 +1,141 @@
+# Dungeons
+
+Each dungeon session lasts the standard session duration (reduced by Agility). Enemies spawn randomly according to the weights below.
+
+## Ancient Temple
+
+**Recommended Level:** 65
+
+An ancient temple guarded by the most powerful creatures in the realm. Only the strongest warriors dare enter.
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Dragon | 6 | 60% |
+| Demon | 3 | 30% |
+| Knight | 1 | 10% |
+
+## Bandit Camp
+
+**Recommended Level:** 8
+
+A hideout of thieves and rogues in the wilderness. Watch your coin purse!
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Rogue | 6 | 60% |
+| Bandit | 4 | 40% |
+
+## Dragon's Lair
+
+**Recommended Level:** 40
+
+The legendary home of green dragons. Only master warriors survive this challenge.
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Dragon | 5 | 50% |
+| Demon | 3 | 30% |
+| Knight | 2 | 20% |
+
+## Farm
+
+**Recommended Level:** 1
+
+A peaceful farm with livestock. Great for beginners looking to gather food!
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Chicken | 4 | 40% |
+| Sheep | 4 | 40% |
+| Cow | 2 | 20% |
+
+## Fortress Ruins
+
+**Recommended Level:** 18
+
+The crumbling remains of an ancient castle, now guarded by knights and soldiers.
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Guard | 5 | 50% |
+| Knight | 3 | 30% |
+| Dark Wizard | 2 | 20% |
+
+## Goblin Cave
+
+**Recommended Level:** 3
+
+A dark cave infested with goblins and giant rats. A good place for new adventurers to train.
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Giant Rat | 3 | 30% |
+| Goblin | 7 | 70% |
+
+## Imp Cavern
+
+**Recommended Level:** 1
+
+A shallow cave filled with mischievous imps. Perfect for absolute beginners!
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Imp | 7 | 70% |
+| Giant Rat | 3 | 30% |
+
+## Infernal Stronghold
+
+**Recommended Level:** 50
+
+A fortress of fire and brimstone, ruled by demons and hellhounds. The heat alone can kill the unprepared.
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Demon | 5 | 50% |
+| Hellhound | 4 | 40% |
+| Dragon | 1 | 10% |
+
+## Orc Stronghold
+
+**Recommended Level:** 22
+
+A fortified orc settlement deep in the mountains. Only the brave dare enter.
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Orc Warrior | 7 | 70% |
+| Troll | 3 | 30% |
+
+## Spider Den
+
+**Recommended Level:** 6
+
+A web-filled cavern crawling with venomous spiders. Bring antivenom!
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Spider | 8 | 80% |
+| Wild Dog | 2 | 20% |
+
+## Undead Crypt
+
+**Recommended Level:** 12
+
+An ancient burial ground where the dead refuse to rest. Beware the dark magic!
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Skeleton | 5 | 50% |
+| Zombie | 4 | 40% |
+| Dark Wizard | 1 | 10% |
+
+## Volcanic Depths
+
+**Recommended Level:** 28
+
+A scorching cavern inhabited by hellhounds and lesser demons. The heat is unbearable!
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Hellhound | 6 | 60% |
+| Demon | 4 | 40% |

@@ -1,0 +1,24 @@
+# Farming
+
+Plant seeds in up to **5 patches** and return after the growth time to harvest.
+
+| Crop | Level | Seed | Seed Cost | Growth Time | Planting XP | Harvest XP | Yield |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥔 Potato | 1 | Potato Seed | 20 | 2h | 10 | 50 | 3–5 |
+| 🧅 Onion | 5 | Onion Seed | 25 | 3h | 12 | 60 | 3–5 |
+| 🥬 Cabbage | 10 | Cabbage Seed | 30 | 4h | 15 | 75 | 3–6 |
+| 🥕 Carrot | 15 | Carrot Seed | 50 | 5h | 20 | 100 | 4–6 |
+| 🍅 Tomato | 20 | Tomato Seed | 60 | 6h | 25 | 125 | 4–7 |
+| 🌽 Corn | 25 | Corn Seed | 75 | 7h | 30 | 150 | 5–8 |
+| 🎃 Pumpkin | 30 | Pumpkin Seed | 100 | 9h | 40 | 200 | 2–4 |
+| 🍉 Watermelon | 35 | Watermelon Seed | 125 | 10h | 50 | 250 | 2–4 |
+| 🍓 Strawberry | 40 | Strawberry Seed | 200 | 11h | 75 | 375 | 6–10 |
+| 🌿 Magic Herb | 50 | Magic Herb Seed | 300 | 13h | 100 | 500 | 3–6 |
+| 🌺 Dragon Fruit | 55 | Dragon Fruit Seed | 500 | 14h | 125 | 650 | 3–5 |
+| 🌾 Golden Wheat | 65 | Golden Wheat Seed | 700 | 16h | 150 | 850 | 4–7 |
+| 🍃 Spirit Herb | 75 | Spirit Seed | 1000 | 19h | 185 | 1100 | 3–5 |
+| 🌸 Celestial Bloom | 85 | Celestial Bloom Seed | 1500 | 21h | 225 | 1400 | 2–4 |
+| 🌟 Starfruit | 95 | Starfruit Seed | 2500 | 23h | 265 | 1750 | 2–4 |
+| 🪷 Void Lotus | 99 | Void Lotus Seed | 4000 | 24h | 300 | 2000 | 1–3 |
+
+Seeds can be purchased from the **Shop** under Seeds & Farming. Equip a **Hoe** to increase harvest yield.
