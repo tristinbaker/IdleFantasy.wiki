@@ -7,7 +7,9 @@ Brew potions from farming crops and dungeon reagents. Potions give flat combat s
 | Attack Brew | 1 | 2× Potato | Attack +3 | 10.0 |
 | Defense Brew | 5 | 2× Cabbage | Defense +3 | 15.0 |
 | Attack Potion | 8 | 1× Potato, 1× Imp Hide | Attack +5 | 25.0 |
+| Onion Brew | 10 | 2× Onion | Attack +2, Strength +1 | 20.0 |
 | Defense Potion | 14 | 1× Cabbage, 1× Goblin Mail | Defense +5 | 38.0 |
+| Carrot Brew | 17 | 2× Carrot | Ranged +2 | 30.0 |
 | Strength Brew | 20 | 2× Corn | Strength +3 | 30.0 |
 | Strength Potion | 26 | 1× Corn, 1× Spider Silk | Strength +5 | 55.0 |
 | Ranging Potion | 30 | 1× Corn, 1× Spider Fang | Ranged +5 | 60.0 |
