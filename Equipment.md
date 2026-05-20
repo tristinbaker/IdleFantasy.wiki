@@ -260,9 +260,9 @@ All wearable gear in Idle Fantasy, grouped by slot.
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
-| Adamantite Hoe | 0 | 0 | 0 | 0.3 | Farming 50 |
-| Bronze Hoe | 0 | 0 | 0 | 0.1 | — |
-| Iron Hoe | 0 | 0 | 0 | 0.15 | Farming 10 |
-| Mithril Hoe | 0 | 0 | 0 | 0.25 | Farming 35 |
-| Runite Hoe | 0 | 0 | 0 | 0.4 | Farming 65 |
-| Steel Hoe | 0 | 0 | 0 | 0.2 | Farming 20 |
+| Adamantite Hoe | 0 | 0 | 0 | 1.0 | Farming 50 |
+| Bronze Hoe | 0 | 0 | 0 | — | — |
+| Iron Hoe | 0 | 0 | 0 | 0.25 | Farming 10 |
+| Mithril Hoe | 0 | 0 | 0 | 0.75 | Farming 35 |
+| Runite Hoe | 0 | 0 | 0 | 1.25 | Farming 65 |
+| Steel Hoe | 0 | 0 | 0 | 0.5 | Farming 20 |
