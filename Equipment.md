@@ -7,15 +7,15 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
 | Adamantite 2H Sword | 55 | 55 | 0 | — | Attack 40 |
-| Adamantite Battleaxe | 44 | 44 | 0 | — | Attack 40 |
+| Adamantite Battleaxe | 44 | 44 | 0 | — | Strength 40 |
 | Adamantite Dagger | 27 | 22 | 0 | — | Attack 40 |
 | Adamantite Longsword | 44 | 33 | 0 | — | Attack 40 |
 | Adamantite Scimitar | 27 | 38 | 0 | — | Attack 40 |
 | Adamantite Sword | 33 | 27 | 0 | — | Attack 40 |
-| Adamantite Warhammer | 38 | 49 | 0 | — | Attack 40 |
-| Apprentice Staff | 8 | 9 | 2 | — | Magic 5 |
+| Adamantite Warhammer | 38 | 49 | 0 | — | Strength 40 |
+| Apprentice Staff | 8 | 0 | 2 | — | Magic 5 |
 | Balrog's Flaming Whip | 85 | 95 | 0 | — | Attack 80, Strength 80 |
-| Basic Staff | 3 | 4 | 1 | — | — |
+| Basic Staff | 3 | 0 | 1 | — | — |
 | Bronze 2H Sword | 10 | 10 | 0 | — | — |
 | Bronze Battleaxe | 8 | 8 | 0 | — | — |
 | Bronze Dagger | 5 | 4 | 0 | — | — |
@@ -27,48 +27,48 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Dwarven Sword | 65 | 52 | 0 | — | Attack 60 |
 | Dwarven Warhammer | 55 | 70 | 0 | — | Attack 60, Strength 60 |
 | Iron 2H Sword | 18 | 18 | 0 | — | Attack 10 |
-| Iron Battleaxe | 14 | 14 | 0 | — | Attack 10 |
+| Iron Battleaxe | 14 | 14 | 0 | — | Strength 10 |
 | Iron Dagger | 9 | 7 | 0 | — | Attack 10 |
 | Iron Longsword | 14 | 10 | 0 | — | Attack 10 |
 | Iron Scimitar | 9 | 12 | 0 | — | Attack 10 |
 | Iron Sword | 10 | 9 | 0 | — | Attack 10 |
-| Iron Warhammer | 12 | 16 | 0 | — | Attack 10 |
+| Iron Warhammer | 12 | 16 | 0 | — | Strength 10 |
 | Magic Shortbow | 69 | 0 | 0 | — | Ranged 50 |
 | Maple Shortbow | 29 | 0 | 0 | — | Ranged 30 |
 | Mithril 2H Sword | 40 | 40 | 0 | — | Attack 30 |
-| Mithril Battleaxe | 32 | 32 | 0 | — | Attack 30 |
+| Mithril Battleaxe | 32 | 32 | 0 | — | Strength 30 |
 | Mithril Dagger | 20 | 16 | 0 | — | Attack 30 |
 | Mithril Longsword | 32 | 24 | 0 | — | Attack 30 |
 | Mithril Scimitar | 20 | 28 | 0 | — | Attack 30 |
 | Mithril Sword | 24 | 20 | 0 | — | Attack 30 |
-| Mithril Warhammer | 28 | 36 | 0 | — | Attack 30 |
-| Oak Bow | 9 | 10 | 0 | — | Ranged 5 |
+| Mithril Warhammer | 28 | 36 | 0 | — | Strength 30 |
+| Oak Bow | 9 | 0 | 0 | — | Ranged 5 |
 | Oak Shortbow | 14 | 0 | 0 | — | Ranged 5 |
 | Runite 2H Sword | 75 | 75 | 0 | — | Attack 50 |
-| Runite Battleaxe | 60 | 60 | 0 | — | Attack 50 |
+| Runite Battleaxe | 60 | 60 | 0 | — | Strength 50 |
 | Runite Dagger | 37 | 30 | 0 | — | Attack 50 |
 | Runite Longsword | 60 | 45 | 0 | — | Attack 50 |
 | Runite Scimitar | 37 | 52 | 0 | — | Attack 50 |
 | Runite Sword | 45 | 37 | 0 | — | Attack 50 |
-| Runite Warhammer | 52 | 67 | 0 | — | Attack 50 |
+| Runite Warhammer | 52 | 67 | 0 | — | Strength 50 |
 | Shortbow | 8 | 0 | 0 | — | — |
-| Staff of Air | 5 | 6 | 2 | — | Magic 1 |
-| Staff of Blood | 40 | 41 | 12 | — | Magic 65 |
-| Staff of Chaos | 25 | 26 | 8 | — | Magic 35 |
-| Staff of Death | 32 | 33 | 10 | — | Magic 50 |
-| Staff of Earth | 10 | 11 | 4 | — | Magic 10 |
-| Staff of Fire | 14 | 15 | 5 | — | Magic 15 |
-| Staff of Mind | 19 | 20 | 6 | — | Magic 25 |
-| Staff of Water | 7 | 8 | 3 | — | Magic 5 |
+| Staff of Air | 5 | 0 | 2 | — | Magic 1 |
+| Staff of Blood | 40 | 0 | 12 | — | Magic 65 |
+| Staff of Chaos | 25 | 0 | 8 | — | Magic 35 |
+| Staff of Death | 32 | 0 | 10 | — | Magic 50 |
+| Staff of Earth | 10 | 0 | 4 | — | Magic 10 |
+| Staff of Fire | 14 | 0 | 5 | — | Magic 15 |
+| Staff of Mind | 19 | 0 | 6 | — | Magic 25 |
+| Staff of Water | 7 | 0 | 3 | — | Magic 5 |
 | Steel 2H Sword | 28 | 28 | 0 | — | Attack 20 |
-| Steel Battleaxe | 22 | 22 | 0 | — | Attack 20 |
+| Steel Battleaxe | 22 | 22 | 0 | — | Strength 20 |
 | Steel Dagger | 14 | 11 | 0 | — | Attack 20 |
 | Steel Longsword | 22 | 16 | 0 | — | Attack 20 |
 | Steel Scimitar | 14 | 19 | 0 | — | Attack 20 |
 | Steel Sword | 16 | 14 | 0 | — | Attack 20 |
-| Steel Warhammer | 19 | 25 | 0 | — | Attack 20 |
+| Steel Warhammer | 19 | 25 | 0 | — | Strength 20 |
 | Willow Shortbow | 20 | 0 | 0 | — | Ranged 20 |
-| Wooden Bow | 4 | 5 | 0 | — | — |
+| Wooden Bow | 4 | 0 | 0 | — | — |
 | Yew Shortbow | 47 | 0 | 0 | — | Ranged 40 |
 
 ## Helmets
@@ -166,21 +166,21 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
 | Gold Diamond Ring | 5 | 4 | 6 | — | — |
-| Gold Emerald Ring | 3 | 2 | 3 | — | — |
+| Gold Emerald Ring | 3 | 0 | 3 | — | — |
 | Gold Ring | 2 | 2 | 2 | — | — |
 | Gold Ruby Ring | 8 | 4 | 3 | — | — |
-| Gold Sapphire Ring | 2 | 2 | 3 | — | — |
+| Gold Sapphire Ring | 2 | 0 | 3 | — | — |
 | Platinum Diamond Ring | 6 | 5 | 7 | — | — |
-| Platinum Emerald Ring | 4 | 3 | 4 | — | — |
+| Platinum Emerald Ring | 4 | 0 | 4 | — | — |
 | Platinum Ring | 3 | 3 | 3 | — | — |
 | Platinum Ruby Ring | 10 | 5 | 4 | — | — |
-| Platinum Sapphire Ring | 3 | 3 | 4 | — | — |
+| Platinum Sapphire Ring | 3 | 0 | 4 | — | — |
 | Ring of Eternal Flame | 15 | 18 | 12 | — | Attack 75, Defense 70 |
 | Silver Diamond Ring | 3 | 3 | 5 | — | — |
-| Silver Emerald Ring | 2 | 1 | 2 | — | — |
+| Silver Emerald Ring | 2 | 0 | 2 | — | — |
 | Silver Ring | 1 | 1 | 1 | — | — |
 | Silver Ruby Ring | 5 | 3 | 2 | — | — |
-| Silver Sapphire Ring | 1 | 1 | 2 | — | — |
+| Silver Sapphire Ring | 1 | 0 | 2 | — | — |
 
 ## Necklaces
 
@@ -188,20 +188,20 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | --- | --- | --- | --- | --- | --- |
 | Flame Heart Amulet | 20 | 25 | 15 | — | Attack 75, Magic 75 |
 | Gold Diamond Necklace | 6 | 5 | 8 | — | — |
-| Gold Emerald Necklace | 4 | 3 | 4 | — | — |
+| Gold Emerald Necklace | 4 | 0 | 4 | — | — |
 | Gold Necklace | 3 | 2 | 2 | — | — |
 | Gold Ruby Necklace | 11 | 5 | 4 | — | — |
-| Gold Sapphire Necklace | 3 | 2 | 4 | — | — |
+| Gold Sapphire Necklace | 3 | 0 | 4 | — | — |
 | Platinum Diamond Necklace | 8 | 6 | 10 | — | — |
-| Platinum Emerald Necklace | 5 | 4 | 5 | — | — |
+| Platinum Emerald Necklace | 5 | 0 | 5 | — | — |
 | Platinum Necklace | 4 | 3 | 3 | — | — |
 | Platinum Ruby Necklace | 14 | 6 | 5 | — | — |
-| Platinum Sapphire Necklace | 4 | 3 | 5 | — | — |
+| Platinum Sapphire Necklace | 4 | 0 | 5 | — | — |
 | Silver Diamond Necklace | 4 | 4 | 7 | — | — |
-| Silver Emerald Necklace | 3 | 2 | 3 | — | — |
+| Silver Emerald Necklace | 3 | 0 | 3 | — | — |
 | Silver Necklace | 2 | 1 | 1 | — | — |
 | Silver Ruby Necklace | 6 | 4 | 3 | — | — |
-| Silver Sapphire Necklace | 2 | 1 | 3 | — | — |
+| Silver Sapphire Necklace | 2 | 0 | 3 | — | — |
 
 ## Shields
 
