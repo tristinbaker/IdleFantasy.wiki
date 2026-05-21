@@ -211,6 +211,17 @@ All enemies found in dungeons, ordered by HP.
 | Adamantite Ore | 40% | 3–8 |
 | Fire Rune | 60% | 10–25 |
 
+### Lich
+
+**HP:** 140 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 960
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Death Rune | 100% | 3 |
+| Coins | 85% | 300–700 |
+| Blood Rune | 55% | 3–8 |
+| Chaos Rune | 65% | 5–12 |
+
 ### Green Dragon
 
 **HP:** 150 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 750
@@ -224,3 +235,27 @@ All enemies found in dungeons, ordered by HP.
 | Dragon Bone | 80% | 1 |
 | Runite Ore | 35% | 2–6 |
 | Adamantite Platebody | 8% | 1 |
+
+### Fire Giant
+
+**HP:** 160 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 870
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Fire Rune | 100% | 2 |
+| Coins | 90% | 400–800 |
+| Coal | 60% | 5–12 |
+| Runite Ore | 15% | 1–3 |
+| Fire Rune | 80% | 5–15 |
+
+### Ancient Guardian
+
+**HP:** 200 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 1050
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Dragon Bone | 100% | 1 |
+| Coins | 90% | 500–1000 |
+| Runite Ore | 45% | 3–8 |
+| Adamantite Platebody | 5% | 1 |
+| Dragon Bone | 70% | 1–2 |

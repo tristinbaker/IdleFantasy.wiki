@@ -10,9 +10,9 @@ An ancient temple guarded by the most powerful creatures in the realm. Only the 
 
 | Enemy | Weight | Spawn Chance |
 | --- | --- | --- |
-| Dragon | 6 | 60% |
-| Demon | 3 | 30% |
-| Knight | 1 | 10% |
+| Ancient Guardian | 5 | 50% |
+| Lich | 3 | 30% |
+| Dragon | 2 | 20% |
 
 ## Bandit Camp
 
@@ -91,9 +91,9 @@ A fortress of fire and brimstone, ruled by demons and hellhounds. The heat alone
 
 | Enemy | Weight | Spawn Chance |
 | --- | --- | --- |
-| Demon | 5 | 50% |
-| Hellhound | 4 | 40% |
-| Dragon | 1 | 10% |
+| Fire Giant | 4 | 40% |
+| Demon | 4 | 40% |
+| Hellhound | 2 | 20% |
 
 ## Orc Stronghold
 

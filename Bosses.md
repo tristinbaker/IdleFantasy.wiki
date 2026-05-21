@@ -4,7 +4,7 @@ Raid bosses are high-difficulty encounters with unique loot.
 
 ## 🐉 King Black Dragon
 
-**Combat Level Required:** 50 | **HP:** 15000 | **Duration:** 45 min
+**Combat Level Required:** 50 | **HP:** 1500 | **Duration:** 45 min
 
 The legendary three-headed dragon, feared across the realm.
 
@@ -21,7 +21,7 @@ The legendary three-headed dragon, feared across the realm.
 
 ## 😈 Demon Lord
 
-**Combat Level Required:** 70 | **HP:** 22000 | **Duration:** 60 min
+**Combat Level Required:** 70 | **HP:** 2200 | **Duration:** 60 min
 
 An ancient demon from the abyss, master of dark magic.
 
@@ -38,7 +38,7 @@ An ancient demon from the abyss, master of dark magic.
 
 ## 🦑 Kraken
 
-**Combat Level Required:** 90 | **HP:** 26250 | **Duration:** 90 min
+**Combat Level Required:** 90 | **HP:** 2200 | **Duration:** 90 min
 
 The terror of the deep seas, a colossal sea monster.
 
@@ -55,7 +55,7 @@ The terror of the deep seas, a colossal sea monster.
 
 ## 🔥 Balrog, Ancient Flame of Udûn
 
-**Combat Level Required:** 100 | **HP:** 70000 | **Duration:** 120 min
+**Combat Level Required:** 100 | **HP:** 2800 | **Duration:** 120 min
 
 An ancient demon of flame and shadow, awakened from its slumber deep beneath the earth.
 

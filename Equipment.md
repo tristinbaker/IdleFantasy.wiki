@@ -133,6 +133,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Adamantite Boots | 0 | 0 | 27 | — | Defense 40 |
 | Bronze Boots | 0 | 0 | 5 | — | — |
 | Dragon Boots | 0 | 0 | 55 | — | Defense 60 |
+| Dwarven Boots | 0 | 0 | 50 | — | Defense 60 |
 | Iron Boots | 0 | 0 | 9 | — | Defense 10 |
 | Mithril Boots | 0 | 0 | 20 | — | Defense 30 |
 | Runite Boots | 0 | 0 | 37 | — | Defense 50 |
@@ -251,6 +252,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | --- | --- | --- | --- | --- | --- |
 | Adamantite Fishing Rod | 0 | 0 | 0 | 2.0 | Fishing 60 |
 | Bronze Fishing Rod | 0 | 0 | 0 | 1.0 | Fishing 1 |
+| Dwarven Fishing Rod | 0 | 0 | 0 | 3.0 | Fishing 60 |
 | Iron Fishing Rod | 0 | 0 | 0 | 1.25 | Fishing 15 |
 | Mithril Fishing Rod | 0 | 0 | 0 | 1.75 | Fishing 45 |
 | Runite Fishing Rod | 0 | 0 | 0 | 2.25 | Fishing 75 |
@@ -262,6 +264,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | --- | --- | --- | --- | --- | --- |
 | Adamantite Hoe | 0 | 0 | 0 | 1.0 | Farming 50 |
 | Bronze Hoe | 0 | 0 | 0 | — | — |
+| Dwarven Hoe | 0 | 0 | 0 | 1.75 | Farming 60 |
 | Iron Hoe | 0 | 0 | 0 | 0.25 | Farming 10 |
 | Mithril Hoe | 0 | 0 | 0 | 0.75 | Farming 35 |
 | Runite Hoe | 0 | 0 | 0 | 1.25 | Farming 65 |
