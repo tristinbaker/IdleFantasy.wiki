@@ -104,6 +104,16 @@ All enemies found in dungeons, ordered by HP.
 | Iron Scimitar | 8% | 1 |
 | Rotten Flesh | 40% | 1–2 |
 
+### Mine Spider
+
+**HP:** 35 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 130
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Coins | 45% | 10–35 |
+| Copper Ore | 35% | 1–4 |
+| Tin Ore | 30% | 1–3 |
+
 ### Rogue
 
 **HP:** 38 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 144
@@ -139,6 +149,27 @@ All enemies found in dungeons, ordered by HP.
 | Steel Sword | 10% | 1 |
 | Wooden Bow | 12% | 1 |
 
+### Sea Spirit
+
+**HP:** 45 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 160
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Coins | 50% | 10–40 |
+| Water Rune | 50% | 5–12 |
+| Pearl | 15% | 1–2 |
+
+### Drowned Cultist
+
+**HP:** 50 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 175
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Bones | 100% | 1 |
+| Coins | 55% | 15–50 |
+| Water Rune | 40% | 3–8 |
+| Seaweed | 30% | 1–3 |
+
 ### Guard
 
 **HP:** 55 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 210
@@ -149,6 +180,49 @@ All enemies found in dungeons, ordered by HP.
 | Coins | 75% | 40–80 |
 | Steel Scimitar | 15% | 1 |
 | Iron Ore | 20% | 2–5 |
+
+### Cave Troll
+
+**HP:** 55 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 190
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Big Bones | 100% | 1 |
+| Coins | 60% | 20–60 |
+| Iron Ore | 40% | 2–5 |
+| Coal | 25% | 1–3 |
+
+### Corrupted Druid
+
+**HP:** 55 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 195
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Bones | 100% | 1 |
+| Coins | 55% | 15–55 |
+| Nature Rune | 35% | 2–6 |
+| Herb | 25% | 1–3 |
+
+### Cursed Fisherman
+
+**HP:** 60 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 210
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Bones | 100% | 1 |
+| Coins | 60% | 20–65 |
+| Raw Tuna | 30% | 1–3 |
+| Water Rune | 25% | 3–7 |
+
+### Forest Spirit
+
+**HP:** 60 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 215
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Coins | 55% | 18–55 |
+| Nature Rune | 30% | 3–8 |
+| Oak Log | 30% | 1–4 |
 
 ### Orc Warrior
 
@@ -174,6 +248,16 @@ All enemies found in dungeons, ordered by HP.
 | Steel Platebody | 8% | 1 |
 | Mithril Ore | 25% | 2–5 |
 
+### Vine Beast
+
+**HP:** 70 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 245
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Coins | 50% | 20–60 |
+| Log | 45% | 2–6 |
+| Oak Log | 25% | 1–3 |
+
 ### Hellhound
 
 **HP:** 80 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 420
@@ -185,6 +269,27 @@ All enemies found in dungeons, ordered by HP.
 | Fire Rune | 50% | 5–15 |
 | Hellhound Fang | 35% | 1 |
 | Adamantite Ore | 15% | 1–3 |
+
+### Rock Golem
+
+**HP:** 80 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 280
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Coins | 50% | 30–80 |
+| Iron Ore | 55% | 2–6 |
+| Coal | 35% | 2–4 |
+| Mithril Ore | 10% | 1–2 |
+
+### Abyssal Leech
+
+**HP:** 90 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 380
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Coins | 60% | 50–150 |
+| Blood Rune | 20% | 1–4 |
+| Raw Lobster | 25% | 1–3 |
 
 ### Mountain Troll
 
@@ -198,6 +303,41 @@ All enemies found in dungeons, ordered by HP.
 | Troll Bone | 40% | 1–2 |
 | Coal | 35% | 5–12 |
 
+### Dwarven Guardian
+
+**HP:** 95 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 460
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Big Bones | 100% | 1 |
+| Coins | 65% | 70–180 |
+| Mithril Ore | 45% | 2–5 |
+| Adamantite Ore | 20% | 1–3 |
+| Mithril Platebody | 5% | 1 |
+
+### Corrupted Mage
+
+**HP:** 95 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 430
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Bones | 100% | 1 |
+| Coins | 65% | 70–200 |
+| Nature Rune | 40% | 5–12 |
+| Chaos Rune | 35% | 3–8 |
+| Magic Log | 20% | 1–3 |
+
+### Forge Demon
+
+**HP:** 105 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 490
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Coins | 70% | 100–250 |
+| Coal | 60% | 3–8 |
+| Mithril Bar | 25% | 1–2 |
+| Fire Rune | 40% | 5–15 |
+
 ### Lesser Demon
 
 **HP:** 110 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 540
@@ -210,6 +350,60 @@ All enemies found in dungeons, ordered by HP.
 | Demon Horn | 30% | 1 |
 | Adamantite Ore | 40% | 3–8 |
 | Fire Rune | 60% | 10–25 |
+
+### Void Guardian
+
+**HP:** 110 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 530
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Coins | 65% | 100–280 |
+| Death Rune | 30% | 2–5 |
+| Blood Rune | 25% | 2–4 |
+| Adamantite Ore | 20% | 1–3 |
+
+### Shadow Beast
+
+**HP:** 115 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 510
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Coins | 65% | 90–240 |
+| Magic Log | 25% | 1–3 |
+| Death Rune | 25% | 2–5 |
+
+### Iron Golem
+
+**HP:** 120 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 520
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Coins | 65% | 80–200 |
+| Iron Bar | 55% | 2–5 |
+| Steel Bar | 30% | 1–3 |
+| Mithril Ore | 20% | 2–4 |
+
+### Deep Horror
+
+**HP:** 130 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 590
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Coins | 70% | 120–300 |
+| Raw Shark | 30% | 1–3 |
+| Blood Rune | 35% | 2–6 |
+| Death Rune | 15% | 1–3 |
+
+### Twisted Treant
+
+**HP:** 135 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 580
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Coins | 60% | 100–280 |
+| Magic Log | 35% | 2–5 |
+| Mahogany Log | 30% | 1–4 |
+| Yew Log | 25% | 2–5 |
 
 ### Lich
 

@@ -228,7 +228,9 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | --- | --- | --- | --- | --- | --- |
 | Adamantite Pickaxe | 0 | 0 | 0 | 2.0 | Mining 70 |
 | Bronze Pickaxe | 0 | 0 | 0 | 1.0 | Mining 1 |
+| Deep Iron Pickaxe | 0 | 0 | 0 | 2.5 | Mining 40 |
 | Dwarven Pickaxe | 0 | 0 | 0 | 2.75 | Mining 60 |
+| Forge Pickaxe | 0 | 0 | 0 | 3.25 | Mining 70 |
 | Iron Pickaxe | 0 | 0 | 0 | 1.25 | Mining 15 |
 | Mithril Pickaxe | 0 | 0 | 0 | 1.75 | Mining 55 |
 | Runite Pickaxe | 0 | 0 | 0 | 2.25 | Mining 85 |
@@ -242,15 +244,19 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Bronze Axe | 0 | 0 | 0 | 1.0 | Woodcutting 1 |
 | Dwarven Axe | 0 | 0 | 0 | 2.75 | Woodcutting 60 |
 | Iron Axe | 0 | 0 | 0 | 1.25 | Woodcutting 15 |
+| Ironwood Axe | 0 | 0 | 0 | 2.5 | Woodcutting 40 |
 | Mithril Axe | 0 | 0 | 0 | 1.75 | Woodcutting 45 |
 | Runite Axe | 0 | 0 | 0 | 2.25 | Woodcutting 75 |
+| Sanctum Axe | 0 | 0 | 0 | 3.25 | Woodcutting 70 |
 | Steel Axe | 0 | 0 | 0 | 1.5 | Woodcutting 30 |
 
 ## Fishing Rods
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
+| Abyssal Rod | 0 | 0 | 0 | 3.5 | Fishing 70 |
 | Adamantite Fishing Rod | 0 | 0 | 0 | 2.0 | Fishing 60 |
+| Blessed Fishing Rod | 0 | 0 | 0 | 2.6 | Fishing 40 |
 | Bronze Fishing Rod | 0 | 0 | 0 | 1.0 | Fishing 1 |
 | Dwarven Fishing Rod | 0 | 0 | 0 | 3.0 | Fishing 60 |
 | Iron Fishing Rod | 0 | 0 | 0 | 1.25 | Fishing 15 |

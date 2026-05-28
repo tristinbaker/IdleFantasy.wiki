@@ -2,6 +2,42 @@
 
 Each dungeon session lasts the standard session duration (reduced by Agility). Enemies spawn randomly according to the weights below.
 
+## Abyssal Ruins
+
+**Recommended Level:** 55
+
+Ancient ruins that exist simultaneously above and below the water's surface. Abyssal leeches, deep horrors, and void guardians protect whatever the ruins were built to contain.
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Abyssal Leech | 4 | 40% |
+| Void Guardian | 3 | 30% |
+| Deep Horror | 3 | 30% |
+
+## Ancient Forest Ruins
+
+**Recommended Level:** 20
+
+Stone ruins swallowed by the primeval forest, now haunted by corrupted druids, vine beasts, and forest spirits who guard the grove's ancient secrets.
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Corrupted Druid | 4 | 40% |
+| Vine Beast | 3 | 30% |
+| Forest Spirit | 3 | 30% |
+
+## Ancient Forge
+
+**Recommended Level:** 55
+
+A vast dwarven forge that has burned for centuries without tending. Iron golems and forge demons guard its secrets, and dwarven guardians stand ready to repel any intruder.
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Dwarven Guardian | 4 | 40% |
+| Iron Golem | 3 | 30% |
+| Forge Demon | 3 | 30% |
+
 ## Ancient Temple
 
 **Recommended Level:** 65
@@ -25,6 +61,30 @@ A hideout of thieves and rogues in the wilderness. Watch your coin purse!
 | Rogue | 6 | 60% |
 | Bandit | 4 | 40% |
 
+## Collapsed Mine
+
+**Recommended Level:** 20
+
+A vast cavern beneath the copper mines. Cave trolls and rock golems haunt the rubble, and giant spiders spin webs across the collapsed shafts.
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Mine Spider | 4 | 40% |
+| Cave Troll | 3 | 30% |
+| Rock Golem | 3 | 30% |
+
+## Corrupted Sanctum
+
+**Recommended Level:** 55
+
+A shadow-drenched sanctum at the heart of the corrupted canopy. Shadow beasts stalk the halls, twisted treants block the passages, and corrupted mages channel the darkness.
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Shadow Beast | 3 | 30% |
+| Twisted Treant | 3 | 30% |
+| Corrupted Mage | 4 | 40% |
+
 ## Dragon's Lair
 
 **Recommended Level:** 40
@@ -36,6 +96,18 @@ The legendary home of green dragons. Only master warriors survive this challenge
 | Dragon | 5 | 50% |
 | Demon | 3 | 30% |
 | Knight | 2 | 20% |
+
+## Drowned Temple
+
+**Recommended Level:** 20
+
+A sunken temple beneath the sea grotto, its halls filled with brine and ancient sorrow. Drowned cultists drift through the corridors alongside sea spirits and cursed fishermen.
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Drowned Cultist | 4 | 40% |
+| Sea Spirit | 3 | 30% |
+| Cursed Fisherman | 3 | 30% |
 
 ## Farm
 
