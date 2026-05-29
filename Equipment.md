@@ -144,23 +144,40 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
 | Agility Cape | 0 | 0 | 5 | — | Agility 99 |
+| Agility Guild Cape | 0 | 0 | 5 | — | — |
+| Archers Guild Cape | 5 | 5 | 5 | — | — |
 | Attack Cape | 5 | 0 | 5 | — | Attack 99 |
 | Cooking Cape | 0 | 0 | 5 | — | Cooking 99 |
+| Cooking Guild Cape | 0 | 0 | 5 | — | — |
 | Crafting Cape | 0 | 0 | 5 | — | Crafting 99 |
+| Crafting Guild Cape | 0 | 0 | 5 | — | — |
 | Defense Cape | 0 | 0 | 15 | — | Defense 99 |
 | Farming Cape | 0 | 0 | 5 | — | Farming 99 |
+| Farming Guild Cape | 0 | 0 | 5 | — | — |
 | Firemaking Cape | 0 | 0 | 5 | — | Firemaking 99 |
+| Firemaking Guild Cape | 0 | 0 | 5 | — | — |
 | Fishing Cape | 0 | 0 | 5 | — | Fishing 99 |
+| Fishing Guild Cape | 0 | 0 | 5 | — | — |
 | Fletching Cape | 0 | 0 | 5 | — | Fletching 99 |
+| Fletching Guild Cape | 0 | 0 | 5 | — | — |
 | HP Cape | 0 | 0 | 5 | — | Hp 99 |
+| Herblore Guild Cape | 0 | 0 | 5 | — | — |
+| Mages Guild Cape | 5 | 5 | 5 | — | — |
 | Magic Cape | 0 | 0 | 5 | — | Magic 99 |
+| Merchants Guild Cape | 0 | 0 | 5 | — | — |
 | Mining Cape | 0 | 0 | 5 | — | Mining 99 |
+| Mining Guild Cape | 0 | 0 | 5 | — | — |
 | Prayer Cape | 0 | 0 | 5 | — | Prayer 99 |
+| Prayer Guild Cape | 0 | 0 | 5 | — | — |
 | Ranged Cape | 0 | 0 | 5 | — | Ranged 99 |
 | Runecrafting Cape | 0 | 0 | 5 | — | Runecrafting 99 |
+| Runecrafting Guild Cape | 0 | 0 | 5 | — | — |
 | Smithing Cape | 0 | 0 | 5 | — | Smithing 99 |
+| Smithing Guild Cape | 0 | 0 | 5 | — | — |
 | Strength Cape | 0 | 5 | 5 | — | Strength 99 |
+| Warriors Guild Cape | 5 | 5 | 5 | — | — |
 | Woodcutting Cape | 0 | 0 | 5 | — | Woodcutting 99 |
+| Woodcutting Guild Cape | 0 | 0 | 5 | — | — |
 
 ## Rings
 
