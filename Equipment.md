@@ -6,6 +6,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
+| Abyssal Whip | 60 | 80 | 0 | — | Strength 50 |
 | Adamantite 2H Sword | 55 | 55 | 0 | — | Attack 40 |
 | Adamantite Battleaxe | 44 | 44 | 0 | — | Strength 40 |
 | Adamantite Dagger | 27 | 22 | 0 | — | Attack 40 |
@@ -86,6 +87,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Mithril Med Helmet | 0 | 0 | 16 | — | Defense 30 |
 | Runite Full Helmet | 0 | 0 | 45 | — | Defense 50 |
 | Runite Med Helmet | 0 | 0 | 30 | — | Defense 50 |
+| Slayer Helm | 0 | 0 | 40 | — | Defense 45 |
 | Steel Full Helmet | 0 | 0 | 16 | — | Defense 20 |
 | Steel Med Helmet | 0 | 0 | 11 | — | Defense 20 |
 
@@ -105,6 +107,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Mithril Platebody | 0 | 0 | 48 | — | Defense 30 |
 | Runite Chainbody | 0 | 0 | 60 | — | Defense 50 |
 | Runite Platebody | 0 | 0 | 90 | — | Defense 50 |
+| Slayer Platebody | 0 | 0 | 80 | — | Defense 45 |
 | Steel Chainbody | 0 | 0 | 22 | — | Defense 20 |
 | Steel Platebody | 0 | 0 | 33 | — | Defense 20 |
 
@@ -123,6 +126,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Mithril Plateskirt | 0 | 0 | 40 | — | Defense 30 |
 | Runite Platelegs | 0 | 0 | 75 | — | Defense 50 |
 | Runite Plateskirt | 0 | 0 | 75 | — | Defense 50 |
+| Slayer Platelegs | 0 | 0 | 65 | — | Defense 45 |
 | Steel Platelegs | 0 | 0 | 28 | — | Defense 20 |
 | Steel Plateskirt | 0 | 0 | 28 | — | Defense 20 |
 
