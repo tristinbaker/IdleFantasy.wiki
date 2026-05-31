@@ -159,6 +159,17 @@ All enemies found in dungeons, ordered by HP.
 | Water Rune | 50% | 5–12 |
 | Pearl | 15% | 1–2 |
 
+### Cutpurse
+
+**HP:** 48 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 200
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Bones | 100% | 1 |
+| Coins | 80% | 25–60 |
+| Iron Dagger | 18% | 1 |
+| Lockpick | 28% | 1–2 |
+
 ### Drowned Cultist
 
 **HP:** 50 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 175
@@ -370,6 +381,16 @@ All enemies found in dungeons, ordered by HP.
 | --- | --- | --- |
 | Coins | 65% | 90–240 |
 | Magic Log | 25% | 1–3 |
+| Death Rune | 25% | 2–5 |
+
+### Arcane Construct
+
+**HP:** 115 | **Atk:** — | **Str:** — | **Def:** — | **XP:** Combat 500
+
+| Item | Chance | Qty |
+| --- | --- | --- |
+| Coins | 55% | 80–250 |
+| Chaos Rune | 40% | 4–10 |
 | Death Rune | 25% | 2–5 |
 
 ### Iron Golem

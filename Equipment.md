@@ -15,6 +15,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Adamantite Sword | 33 | 27 | 0 | — | Attack 40 |
 | Adamantite Warhammer | 38 | 49 | 0 | — | Strength 40 |
 | Apprentice Staff | 8 | 0 | 2 | — | Magic 5 |
+| Arcane Staff | 38 | 0 | 12 | — | Magic 55 |
 | Balrog's Flaming Whip | 85 | 95 | 0 | — | Attack 80, Strength 80 |
 | Basic Staff | 3 | 0 | 1 | — | — |
 | Bronze 2H Sword | 10 | 10 | 0 | — | — |
@@ -24,9 +25,12 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Bronze Scimitar | 5 | 7 | 0 | — | — |
 | Bronze Sword | 6 | 5 | 0 | — | — |
 | Bronze Warhammer | 7 | 9 | 0 | — | — |
+| Dragon Longsword | 68 | 50 | 0 | — | Attack 60 |
+| Dragon Scimitar | 47 | 65 | 0 | — | Attack 60 |
 | Dwarven Scimitar | 60 | 58 | 0 | — | Attack 60 |
 | Dwarven Sword | 65 | 52 | 0 | — | Attack 60 |
 | Dwarven Warhammer | 55 | 70 | 0 | — | Attack 60, Strength 60 |
+| Hellfire Staff | 48 | 0 | 12 | — | Magic 70 |
 | Iron 2H Sword | 18 | 18 | 0 | — | Attack 10 |
 | Iron Battleaxe | 14 | 14 | 0 | — | Strength 10 |
 | Iron Dagger | 9 | 7 | 0 | — | Attack 10 |
@@ -52,6 +56,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Runite Scimitar | 37 | 52 | 0 | — | Attack 50 |
 | Runite Sword | 45 | 37 | 0 | — | Attack 50 |
 | Runite Warhammer | 52 | 67 | 0 | — | Strength 50 |
+| Shadow Dagger | 16 | 24 | 0 | — | Attack 15 |
 | Shortbow | 8 | 0 | 0 | — | — |
 | Staff of Air | 5 | 0 | 2 | — | Magic 1 |
 | Staff of Blood | 40 | 0 | 12 | — | Magic 65 |
@@ -68,6 +73,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Steel Scimitar | 14 | 19 | 0 | — | Attack 20 |
 | Steel Sword | 16 | 14 | 0 | — | Attack 20 |
 | Steel Warhammer | 19 | 25 | 0 | — | Strength 20 |
+| Trident of the Seas | 55 | 0 | 15 | — | Magic 85 |
 | Willow Shortbow | 20 | 0 | 0 | — | Ranged 20 |
 | Wooden Bow | 4 | 0 | 0 | — | — |
 | Yew Shortbow | 47 | 0 | 0 | — | Ranged 40 |

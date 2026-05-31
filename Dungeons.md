@@ -50,6 +50,18 @@ An ancient temple guarded by the most powerful creatures in the realm. Only the 
 | Lich | 3 | 30% |
 | Dragon | 2 | 20% |
 
+## Arcane Ruins
+
+**Recommended Level:** 55
+
+The functional underground chambers of a destroyed wizard's tower. Arcane constructs follow their last orders with no master left to countermand them. Corrupted mages drawn to the residual magic make the ruins doubly dangerous.
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Arcane Construct | 4 | 40% |
+| Corrupted Mage | 3 | 30% |
+| Void Guardian | 3 | 30% |
+
 ## Bandit Camp
 
 **Recommended Level:** 8
@@ -177,6 +189,18 @@ A fortified orc settlement deep in the mountains. Only the brave dare enter.
 | --- | --- | --- |
 | Orc Warrior | 7 | 70% |
 | Troll | 3 | 30% |
+
+## Shadow Den
+
+**Recommended Level:** 15
+
+A network of underground chambers used by the region's thieves and cutpurses as a base of operations. The rogues here are well-armed and very hostile to uninvited guests.
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| Rogue | 4 | 40% |
+| Cutpurse | 3 | 30% |
+| Dark Wizard | 3 | 30% |
 
 ## Spider Den
 
