@@ -1,6 +1,6 @@
 # Skills
 
-Idle Fantasy has 19 skills split across three categories.
+Idle Fantasy has 21 skills split across three categories.
 
 | Skill | Category | Description |
 | --- | --- | --- |
@@ -10,6 +10,7 @@ Idle Fantasy has 19 skills split across three categories.
 | [[Farming]] | Gathering | Plant seeds and harvest crops. |
 | [[Firemaking]] | Gathering | Burn logs for XP. Produces ashes for Prayer. |
 | [[Agility]] | Gathering | Reduces session time across all skills (60→40 min at level 99). |
+| [[Mercantile]] | Gathering | Send trade caravans and explore skilling expeditions for lore and dungeon unlocks. |
 | [[Smithing]] | Crafting | Smelt ores into bars and forge equipment. |
 | [[Cooking]] | Crafting | Cook raw food to restore HP in combat. |
 | [[Fletching]] | Crafting | Craft bows and arrows. |
@@ -23,5 +24,6 @@ Idle Fantasy has 19 skills split across three categories.
 | Magic | Combat | Cast spells using runes. |
 | Hitpoints | Combat | Total health. Increases with combat. |
 | [[Prayer]] | Combat | Bury bones to unlock combat prayers. |
+| [[Slayer]] | Combat | Receive tasks from the Slayer Master to kill specific enemies for bonus XP and points. |
 
 All skills cap at **level 99**.

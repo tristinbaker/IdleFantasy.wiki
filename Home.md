@@ -18,11 +18,17 @@ All data on these pages is auto-generated from the game's data files and is alwa
 - [[Fishing]]
 - [[Fletching]]
 - [[Herblore]]
+- [[Mercantile]]
 - [[Mining]]
+- [[Pets]]
 - [[Prayer]]
+- [[Quests]]
 - [[Runecrafting]]
+- [[Shop]]
 - [[Skills]]
+- [[Slayer]]
 - [[Smithing]]
+- [[Spells]]
 - [[Woodcutting]]
 
 ---
