@@ -204,6 +204,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Platinum Ruby Ring | 10 | 5 | 4 | — | — |
 | Platinum Sapphire Ring | 3 | 0 | 4 | — | — |
 | Ring of Eternal Flame | 15 | 18 | 12 | — | Attack 75, Defense 70 |
+| Ring of Recoil | 2 | 2 | 4 | — | — |
 | Silver Diamond Ring | 3 | 3 | 5 | — | — |
 | Silver Emerald Ring | 2 | 0 | 2 | — | — |
 | Silver Ring | 1 | 1 | 1 | — | — |
@@ -214,6 +215,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
+| Amulet of Strength | 6 | 10 | 2 | — | — |
 | Flame Heart Amulet | 20 | 25 | 15 | — | Attack 75, Magic 75 |
 | Gold Diamond Necklace | 6 | 5 | 8 | — | — |
 | Gold Emerald Necklace | 4 | 0 | 4 | — | — |
