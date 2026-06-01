@@ -38,6 +38,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Iron Scimitar | 9 | 12 | 0 | — | Attack 10 |
 | Iron Sword | 10 | 9 | 0 | — | Attack 10 |
 | Iron Warhammer | 12 | 16 | 0 | — | Strength 10 |
+| Magic Longbow | 80 | 0 | 0 | — | Ranged 60 |
 | Magic Shortbow | 69 | 0 | 0 | — | Ranged 50 |
 | Maple Shortbow | 29 | 0 | 0 | — | Ranged 30 |
 | Mithril 2H Sword | 40 | 40 | 0 | — | Attack 30 |
@@ -76,6 +77,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Trident of the Seas | 55 | 0 | 15 | — | Magic 85 |
 | Willow Shortbow | 20 | 0 | 0 | — | Ranged 20 |
 | Wooden Bow | 4 | 0 | 0 | — | — |
+| Yew Longbow | 58 | 0 | 0 | — | Ranged 50 |
 | Yew Shortbow | 47 | 0 | 0 | — | Ranged 40 |
 
 ## Helmets

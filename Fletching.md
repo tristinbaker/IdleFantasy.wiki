@@ -23,5 +23,7 @@ Craft bows and arrows from logs and metal components.
 | Adamantite Arrow | 60 | 15× Arrow Shaft, 15× Adamantite Arrow Tip | 10 |
 | Yew Shortbow | 65 | 1× Yew Log | 67 |
 | Staff of Blood | 65 | 1× Redwood Log, 2000× Blood Rune | 210 |
+| Yew Longbow | 70 | 1× Yew Log | 75 |
 | Runite Arrow | 75 | 15× Arrow Shaft, 15× Runite Arrow Tip | 12 |
 | Magic Shortbow | 80 | 1× Magic Log | 84 |
+| Magic Longbow | 85 | 1× Magic Log | 97 |
