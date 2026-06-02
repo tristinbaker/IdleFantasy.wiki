@@ -75,3 +75,11 @@ Exclusive items unlocked by levelling your Mercantile skill.
 | Amulet of Fury | 800,000 | Unlimited | Mercantile 80 |
 | Necklace of Anguish | 3,000,000 | Unlimited | Mercantile 99 |
 | Tormented Bracelet | 3,000,000 | Unlimited | Mercantile 99 |
+
+## Equipment
+
+Weapons and gear for adventurers
+
+| Item | Price | Stock | Requirement |
+| --- | --- | --- | --- |
+| Basic Staff | 500 | Unlimited | — |
