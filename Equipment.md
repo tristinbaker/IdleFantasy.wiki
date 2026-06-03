@@ -29,7 +29,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Dragon Scimitar | 47 | 65 | 0 | — | Attack 60 |
 | Dwarven Scimitar | 60 | 58 | 0 | — | Attack 60 |
 | Dwarven Sword | 65 | 52 | 0 | — | Attack 60 |
-| Dwarven Warhammer | 55 | 70 | 0 | — | Attack 60, Strength 60 |
+| Dwarven Warhammer | 55 | 70 | 0 | — | Strength 60 |
 | Hellfire Staff | 48 | 0 | 12 | — | Magic 70 |
 | Iron 2H Sword | 18 | 18 | 0 | — | Attack 10 |
 | Iron Battleaxe | 14 | 14 | 0 | — | Strength 10 |
