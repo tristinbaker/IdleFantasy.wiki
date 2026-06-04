@@ -195,6 +195,8 @@ All wearable gear in Idle Fantasy, grouped by slot.
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
+| Archer's Ring | 2 | 0 | 2 | — | Ranged 60 |
+| Berserker Ring | 3 | 10 | 1 | — | Strength 60 |
 | Gold Diamond Ring | 5 | 4 | 6 | — | — |
 | Gold Emerald Ring | 3 | 0 | 3 | — | — |
 | Gold Ring | 2 | 2 | 2 | — | — |
@@ -207,6 +209,9 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Platinum Sapphire Ring | 3 | 0 | 4 | — | — |
 | Ring of Eternal Flame | 15 | 18 | 12 | — | Attack 75, Defense 70 |
 | Ring of Recoil | 2 | 2 | 4 | — | — |
+| Ring of Suffering | 5 | 2 | 18 | — | Defense 70 |
+| Ring of Wealth | 4 | 3 | 5 | — | — |
+| Seers' Ring | 2 | 0 | 2 | — | Magic 60 |
 | Silver Diamond Ring | 3 | 3 | 5 | — | — |
 | Silver Emerald Ring | 2 | 0 | 2 | — | — |
 | Silver Ring | 1 | 1 | 1 | — | — |
@@ -217,6 +222,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
+| Amulet of Fury | 12 | 12 | 12 | — | Attack 60, Defense 50 |
 | Amulet of Strength | 6 | 10 | 2 | — | — |
 | Flame Heart Amulet | 20 | 25 | 15 | — | Attack 75, Magic 75 |
 | Gold Diamond Necklace | 6 | 5 | 8 | — | — |
@@ -224,6 +230,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Gold Necklace | 3 | 2 | 2 | — | — |
 | Gold Ruby Necklace | 11 | 5 | 4 | — | — |
 | Gold Sapphire Necklace | 3 | 0 | 4 | — | — |
+| Necklace of Anguish | 3 | 0 | 5 | — | Ranged 75 |
 | Platinum Diamond Necklace | 8 | 6 | 10 | — | — |
 | Platinum Emerald Necklace | 5 | 0 | 5 | — | — |
 | Platinum Necklace | 4 | 3 | 3 | — | — |
@@ -234,6 +241,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Silver Necklace | 2 | 1 | 1 | — | — |
 | Silver Ruby Necklace | 6 | 4 | 3 | — | — |
 | Silver Sapphire Necklace | 2 | 0 | 3 | — | — |
+| Tormented Necklace | 3 | 0 | 5 | — | Magic 75 |
 
 ## Shields
 

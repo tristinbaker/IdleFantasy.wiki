@@ -74,7 +74,7 @@ Exclusive items unlocked by levelling your Mercantile skill.
 | Amulet of Strength | 15,000 | Unlimited | Mercantile 20 |
 | Amulet of Fury | 800,000 | Unlimited | Mercantile 80 |
 | Necklace of Anguish | 3,000,000 | Unlimited | Mercantile 99 |
-| Tormented Bracelet | 3,000,000 | Unlimited | Mercantile 99 |
+| Tormented Necklace | 3,000,000 | Unlimited | Mercantile 99 |
 
 ## Equipment
 
