@@ -42,4 +42,4 @@ There are 15 courses. Success rate scales with how far your level exceeds the re
 | Divine Course | 80 | 790 | ~1,422 | ~85,320 |
 | Transcendent Course | 90 | 1000 | ~1,800 | ~108,000 |
 
-> XP estimates assume ~90% success rate. At the exact level requirement success rate is 60%; it reaches 95% when your level is 17+ above the requirement.
+> XP estimates assume ~90% success rate. At the exact level requirement success rate is 80%; it reaches 95% when your level is 8 above the requirement.

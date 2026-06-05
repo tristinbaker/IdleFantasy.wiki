@@ -21,4 +21,17 @@ Plant seeds in up to **5 patches** and return after the growth time to harvest.
 | 🌟 Starfruit | 95 | Starfruit Seed | 2500 | 23h | 265 | 1750 | 2–4 |
 | 🪷 Void Lotus | 99 | Void Lotus Seed | 4000 | 24h | 300 | 2000 | 1–3 |
 
-Seeds can be purchased from the **Shop** under Seeds & Farming. Equip a **Hoe** to increase harvest yield.
+Seeds can be purchased from the **Shop** under Seeds & Farming.
+
+## Hoes
+
+Equip a hoe to increase your harvest yield. The bonus is applied on top of the base yield.
+
+| Hoe | Level Required | Yield Bonus |
+| --- | --- | --- |
+| Iron Hoe | 10 | +25% |
+| Steel Hoe | 20 | +50% |
+| Mithril Hoe | 35 | +75% |
+| Adamantite Hoe | 50 | +100% |
+| Dwarven Hoe | 60 | +175% |
+| Runite Hoe | 65 | +125% |

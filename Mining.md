@@ -16,4 +16,18 @@ Mine ores from the earth. Gems have a small chance to drop alongside any ore.
 | Platinum Ore | 80 | 100 |
 | Runite Ore | 85 | 125 |
 
-Tools: equip a **Pickaxe** (bronze through runite) to increase ore yield.
+## Pickaxes
+
+Equip a pickaxe to multiply how many ores you gather per session. Higher-tier pickaxes require a higher Mining level.
+
+| Tool | Level Required | Efficiency |
+| --- | --- | --- |
+| Bronze Pickaxe | 1 | 1.00× |
+| Iron Pickaxe | 15 | 1.25× |
+| Steel Pickaxe | 30 | 1.50× |
+| Deep Iron Pickaxe | 40 | 2.50× |
+| Mithril Pickaxe | 55 | 1.75× |
+| Dwarven Pickaxe | 60 | 2.75× |
+| Adamantite Pickaxe | 70 | 2.00× |
+| Forge Pickaxe | 70 | 3.25× |
+| Runite Pickaxe | 85 | 2.25× |

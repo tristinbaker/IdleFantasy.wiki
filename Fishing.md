@@ -25,4 +25,18 @@ Fish from the waters. XP and drops scale with your Fishing level.
 | Level 90+ | 350 | 495 | 25,350 |
 | Level 95+ | 400 | 570 | 29,100 |
 
-Tools: equip a **Fishing Rod** (bronze through runite) to increase catch rate.
+## Fishing Rods
+
+Equip a fishing rod to multiply how many fish you catch per session. Higher-tier rods require a higher Fishing level.
+
+| Tool | Level Required | Efficiency |
+| --- | --- | --- |
+| Bronze Fishing Rod | 1 | 1.00× |
+| Iron Fishing Rod | 15 | 1.25× |
+| Steel Fishing Rod | 30 | 1.50× |
+| Blessed Fishing Rod | 40 | 2.60× |
+| Mithril Fishing Rod | 45 | 1.75× |
+| Adamantite Fishing Rod | 60 | 2.00× |
+| Dwarven Fishing Rod | 60 | 3.00× |
+| Abyssal Rod | 70 | 3.50× |
+| Runite Fishing Rod | 75 | 2.25× |
