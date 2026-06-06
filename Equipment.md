@@ -172,7 +172,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Fishing Guild Cape | 0 | 0 | 5 | — | — |
 | Fletching Cape | 0 | 0 | 5 | — | Fletching 99 |
 | Fletching Guild Cape | 0 | 0 | 5 | — | — |
-| HP Cape | 0 | 0 | 5 | — | Hp 99 |
+| HP Cape | 0 | 0 | 5 | — | Hitpoints 99 |
 | Herblore Guild Cape | 0 | 0 | 5 | — | — |
 | Mages Guild Cape | 5 | 5 | 5 | — | — |
 | Magic Cape | 0 | 0 | 5 | — | Magic 99 |

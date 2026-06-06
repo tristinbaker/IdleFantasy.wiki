@@ -8,7 +8,7 @@ Raid bosses are high-difficulty encounters with unique loot.
 
 The legendary three-headed dragon, feared across the realm.
 
-**XP Rewards:** Attack 1000, Strength 1000, Defense 1000, Hp 800, Magic 500, Ranged 500
+**XP Rewards:** Attack 1000, Strength 1000, Defense 1000, Hitpoints 800, Magic 500, Ranged 500
 
 | Item | Chance | Qty |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ The legendary three-headed dragon, feared across the realm.
 
 An ancient demon from the abyss, master of dark magic.
 
-**XP Rewards:** Attack 2000, Strength 2000, Defense 2000, Hp 1500, Magic 2500, Ranged 1000, Prayer 1500
+**XP Rewards:** Attack 2000, Strength 2000, Defense 2000, Hitpoints 1500, Magic 2500, Ranged 1000, Prayer 1500
 
 | Item | Chance | Qty |
 | --- | --- | --- |
@@ -42,7 +42,7 @@ An ancient demon from the abyss, master of dark magic.
 
 The terror of the deep seas, a colossal sea monster.
 
-**XP Rewards:** Attack 4000, Strength 4000, Defense 4000, Hp 3000, Magic 5000, Ranged 2000
+**XP Rewards:** Attack 4000, Strength 4000, Defense 4000, Hitpoints 3000, Magic 5000, Ranged 2000
 
 | Item | Chance | Qty |
 | --- | --- | --- |
@@ -59,7 +59,7 @@ The terror of the deep seas, a colossal sea monster.
 
 An ancient demon of flame and shadow, awakened from its slumber deep beneath the earth.
 
-**XP Rewards:** Attack 10000, Strength 10000, Defense 10000, Hp 8000, Magic 12000, Ranged 5000, Prayer 5000
+**XP Rewards:** Attack 10000, Strength 10000, Defense 10000, Hitpoints 8000, Magic 12000, Ranged 5000, Prayer 5000
 
 | Item | Chance | Qty |
 | --- | --- | --- |
