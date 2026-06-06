@@ -202,15 +202,18 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Gold Ring | 2 | 2 | 2 | — | — |
 | Gold Ruby Ring | 8 | 4 | 3 | — | — |
 | Gold Sapphire Ring | 2 | 0 | 3 | — | — |
+| Kraken Tentacle | 2 | 0 | 3 | — | Magic 80 |
 | Platinum Diamond Ring | 6 | 5 | 7 | — | — |
 | Platinum Emerald Ring | 4 | 0 | 4 | — | — |
 | Platinum Ring | 3 | 3 | 3 | — | — |
 | Platinum Ruby Ring | 10 | 5 | 4 | — | — |
 | Platinum Sapphire Ring | 3 | 0 | 4 | — | — |
+| Ring of Dragon's Might | 4 | 16 | 3 | — | Strength 70 |
 | Ring of Eternal Flame | 15 | 18 | 12 | — | Attack 75, Defense 70 |
 | Ring of Recoil | 2 | 2 | 4 | — | — |
 | Ring of Suffering | 5 | 2 | 18 | — | Defense 70 |
 | Ring of Wealth | 4 | 3 | 5 | — | — |
+| Ring of the Seas | 2 | 0 | 3 | — | Ranged 80 |
 | Seers' Ring | 2 | 0 | 2 | — | Magic 60 |
 | Silver Diamond Ring | 3 | 3 | 5 | — | — |
 | Silver Emerald Ring | 2 | 0 | 2 | — | — |
@@ -224,6 +227,8 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | --- | --- | --- | --- | --- | --- |
 | Amulet of Fury | 12 | 12 | 12 | — | Attack 60, Defense 50 |
 | Amulet of Strength | 6 | 10 | 2 | — | — |
+| Amulet of the Kraken | 4 | 0 | 7 | — | Magic 80 |
+| Dragon Amulet | 14 | 15 | 10 | — | Attack 70 |
 | Flame Heart Amulet | 20 | 25 | 15 | — | Attack 75, Magic 75 |
 | Gold Diamond Necklace | 6 | 5 | 8 | — | — |
 | Gold Emerald Necklace | 4 | 0 | 4 | — | — |
