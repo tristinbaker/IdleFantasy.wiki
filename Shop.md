@@ -19,6 +19,7 @@ Raw materials for smithing and crafting
 | Platinum Ore | 350 | Unlimited | — |
 | Runite Ore | 500 | Unlimited | — |
 
+
 ## Logs & Wood
 
 Logs for fletching and crafting
@@ -32,6 +33,7 @@ Logs for fletching and crafting
 | Yew Log | 150 | Unlimited | — |
 | Magic Log | 300 | Unlimited | — |
 | Redwood Log | 500 | Unlimited | — |
+
 
 ## Seeds & Farming
 
@@ -56,6 +58,7 @@ Seeds for growing crops on your farm
 | Starfruit Seed | 2,500 | Unlimited | — |
 | Void Lotus Seed | 4,000 | Unlimited | — |
 
+
 ## Merchant's Guild
 
 Exclusive items unlocked by levelling your Mercantile skill.
@@ -76,6 +79,7 @@ Exclusive items unlocked by levelling your Mercantile skill.
 | Necklace of Anguish | 3,000,000 | Unlimited | Mercantile 99 |
 | Tormented Necklace | 3,000,000 | Unlimited | Mercantile 99 |
 
+
 ## Equipment
 
 Weapons and gear for adventurers
@@ -83,3 +87,4 @@ Weapons and gear for adventurers
 | Item | Price | Stock | Requirement |
 | --- | --- | --- | --- |
 | Basic Staff | 500 | Unlimited | — |
+

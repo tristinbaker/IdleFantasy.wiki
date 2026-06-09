@@ -34,4 +34,4 @@ Equip a hoe to increase your harvest yield. The bonus is applied on top of the b
 | Mithril Hoe | 35 | +75% |
 | Adamantite Hoe | 50 | +100% |
 | Dwarven Hoe | 60 | +175% |
-| Runite Hoe | 65 | +125% |
+| Runite Hoe | 65 | +225% |

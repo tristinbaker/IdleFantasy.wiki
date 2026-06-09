@@ -6,97 +6,97 @@ Quests are permanent objectives grouped by skill. Each chain must be completed i
 
 | Quest | Objective | Rewards |
 | --- | --- | --- |
+| Ancient Guardian Slayer I | Defeat 10 Ancient Guardians | 15,000 coins, 20,000 XP |
+| Ancient Guardian Slayer II | Defeat 20 Ancient Guardians | 30,000 coins, 40,000 XP, 1× Dragon Scimitar |
+| Balrog Bane I | Defeat the Balrog | 150,000 coins, 150,000 XP |
+| Balrog Bane II | Defeat the Balrog 5 times | 300,000 coins, 400,000 XP |
+| Balrog Bane III | Defeat the Balrog 25 times | 750,000 coins, 1,000,000 XP |
+| Balrog Bane IV | Defeat the Balrog 50 times | 1,500,000 coins, 1,500,000 XP |
+| Bandit Hunter I | Defeat 30 Bandits | 3,000 coins, 5,000 XP |
+| Bandit Hunter II | Defeat 60 Bandits | 6,000 coins, 10,000 XP, 1× Mithril Sword |
+| Demon Slayer I | Defeat the Demon Lord | 75,000 coins, 75,000 XP |
+| Demon Slayer II | Defeat the Demon Lord 5 times | 150,000 coins, 150,000 XP |
+| Demon Slayer III | Defeat the Demon Lord 25 times | 400,000 coins, 500,000 XP, 10× Demon Horn |
+| Demon Slayer IV | Defeat the Demon Lord 50 times | 750,000 coins, 750,000 XP, 25× Demon Horn |
+| Dragon Slayer I | Defeat 10 Green Dragons | 15,000 coins, 20,000 XP |
+| Dragon Slayer II | Defeat 25 Green Dragons | 30,000 coins, 40,000 XP, 5× Dragon Scale |
 | Dungeon Explorer I | Complete the Farm dungeon 5 times | 1,000 coins, 2,000 XP |
-| Dungeon Explorer VII | Complete the Imp Cavern 5 times | 1,000 coins, 2,000 XP |
-| Goblin Slayer I | Defeat 50 Goblins | 1,500 coins, 2,500 XP |
-| Monster Hunter I | Defeat 100 enemies | 1,000 coins, 2,000 XP |
-| Spider Slayer I | Defeat 40 Giant Spiders | 1,200 coins, 2,000 XP |
 | Dungeon Explorer II | Complete the Goblin Cave dungeon 5 times | 2,000 coins, 4,000 XP |
+| Dungeon Explorer III | Complete the Spider Den dungeon 5 times | 4,000 coins, 8,000 XP |
+| Dungeon Explorer IV | Complete the Bandit Camp dungeon 5 times | 8,000 coins, 15,000 XP |
+| Dungeon Explorer V | Complete the Undead Crypt dungeon 5 times | 16,000 coins, 25,000 XP |
+| Dungeon Explorer VI | Complete the Fortress Ruins dungeon 5 times | 32,000 coins, 40,000 XP |
+| Dungeon Explorer VII | Complete the Imp Cavern 5 times | 1,000 coins, 2,000 XP |
+| Dungeon Master I | Complete the Orc Stronghold dungeon 5 times | 50,000 coins, 60,000 XP |
+| Dungeon Master II | Complete the Volcanic Depths dungeon 5 times | 75,000 coins, 80,000 XP |
+| Dungeon Master III | Complete the Dragon Lair dungeon 5 times | 100,000 coins, 100,000 XP |
+| Dungeon Master IV | Complete the Infernal Stronghold 5 times | 150,000 coins, 150,000 XP |
+| Dungeon Master V | Complete the Ancient Temple 5 times | 200,000 coins, 200,000 XP |
+| Fire Giant Slayer I | Defeat 15 Fire Giants | 8,000 coins, 12,000 XP |
+| Fire Giant Slayer II | Defeat 30 Fire Giants | 16,000 coins, 24,000 XP, 1× Runite Scimitar |
+| Goblin Slayer I | Defeat 50 Goblins | 1,500 coins, 2,500 XP |
 | Goblin Slayer II | Defeat 100 Goblins | 3,000 coins, 5,000 XP, 1× Steel Sword |
+| Hellhound Slayer I | Defeat 25 Hellhounds | 5,000 coins, 8,000 XP |
+| Hellhound Slayer II | Defeat 50 Hellhounds | 10,000 coins, 15,000 XP, 1× Adamantite Scimitar |
+| Iron Stomach I | Complete Spider Den without using any food | 5,000 coins, 8,000 XP |
+| Iron Stomach II | Complete Undead Crypt without using any food | 12,000 coins, 18,000 XP |
+| Iron Stomach III | Complete Orc Stronghold without using any food | 25,000 coins, 35,000 XP |
+| Iron Stomach IV | Complete Dragon Lair without using any food | 50,000 coins, 75,000 XP, 5× Dragon Bone |
+| Iron Stomach V | Complete Infernal Stronghold without using any food | 100,000 coins, 150,000 XP, 10× Dragon Bone |
+| Iron Stomach VI | Complete Ancient Temple without using any food | 150,000 coins, 200,000 XP, 250× Death Rune |
+| King Black Dragon Slayer I | Defeat the King Black Dragon | 50,000 coins, 50,000 XP |
+| King Black Dragon Slayer II | Defeat the King Black Dragon 5 times | 100,000 coins, 100,000 XP |
+| King Black Dragon Slayer III | Defeat the King Black Dragon 25 times | 250,000 coins, 300,000 XP, 25× Dragon Bone |
+| King Black Dragon Slayer IV | Defeat the King Black Dragon 50 times | 500,000 coins, 500,000 XP, 50× Dragon Bone |
+| Kraken Killer I | Defeat the Kraken | 100,000 coins, 100,000 XP |
+| Kraken Killer II | Defeat the Kraken 5 times | 200,000 coins, 200,000 XP |
+| Kraken Killer III | Defeat the Kraken 25 times | 500,000 coins, 750,000 XP |
+| Kraken Killer IV | Defeat the Kraken 50 times | 1,000,000 coins, 1,000,000 XP |
+| Lich Slayer I | Defeat 10 Liches | 15,000 coins, 20,000 XP |
+| Lich Slayer II | Defeat 20 Liches | 30,000 coins, 40,000 XP, 500× Death Rune |
 | Mage Master I | Complete Goblin Cave using only magic combat | 3,000 coins, 5,000 XP |
+| Mage Master II | Complete Bandit Camp using only magic combat | 8,000 coins, 12,000 XP |
+| Mage Master III | Complete Fortress Ruins using only magic combat | 18,000 coins, 25,000 XP |
+| Mage Master IV | Complete Orc Stronghold using only magic combat | 35,000 coins, 50,000 XP |
+| Mage Master V | Complete Dragon Lair using only magic combat | 75,000 coins, 100,000 XP |
 | Melee Warrior I | Complete Goblin Cave using only melee combat | 3,000 coins, 5,000 XP |
+| Melee Warrior II | Complete Bandit Camp using only melee combat | 8,000 coins, 12,000 XP |
+| Melee Warrior III | Complete Fortress Ruins using only melee combat | 18,000 coins, 25,000 XP |
+| Melee Warrior IV | Complete Orc Stronghold using only melee combat | 35,000 coins, 50,000 XP |
+| Melee Warrior V | Complete Dragon Lair using only melee combat | 75,000 coins, 100,000 XP |
+| Monster Hunter I | Defeat 100 enemies | 1,000 coins, 2,000 XP |
 | Monster Hunter II | Defeat 150 enemies | 2,000 coins, 5,000 XP |
+| Monster Hunter III | Defeat 200 enemies | 4,000 coins, 10,000 XP |
+| Monster Hunter IV | Defeat 300 enemies | 8,000 coins, 20,000 XP |
+| Monster Hunter IX | Defeat 2250 enemies | 256,000 coins, 640,000 XP |
+| Monster Hunter V | Defeat 450 enemies | 16,000 coins, 40,000 XP |
+| Monster Hunter VI | Defeat 650 enemies | 32,000 coins, 80,000 XP |
+| Monster Hunter VII | Defeat 1000 enemies | 64,000 coins, 160,000 XP |
+| Monster Hunter VIII | Defeat 1500 enemies | 128,000 coins, 320,000 XP |
+| Monster Hunter X | Defeat 3400 enemies | 512,000 coins, 1,280,000 XP |
+| Monster Hunter XI | Defeat 5100 enemies | 1,024,000 coins, 2,560,000 XP |
+| Monster Hunter XII | Defeat 7650 enemies | 2,048,000 coins, 5,120,000 XP |
+| Orc Slayer I | Defeat 25 Orc Warriors | 5,000 coins, 8,000 XP |
+| Orc Slayer II | Defeat 50 Orc Warriors | 10,000 coins, 15,000 XP, 1× Adamantite Sword |
 | Ranger Elite I | Complete Goblin Cave using only ranged combat | 3,000 coins, 5,000 XP |
+| Ranger Elite II | Complete Bandit Camp using only ranged combat | 8,000 coins, 12,000 XP |
+| Ranger Elite III | Complete Fortress Ruins using only ranged combat | 18,000 coins, 25,000 XP |
+| Ranger Elite IV | Complete Orc Stronghold using only ranged combat | 35,000 coins, 50,000 XP |
+| Ranger Elite V | Complete Dragon Lair using only ranged combat | 75,000 coins, 100,000 XP |
 | Skeleton Slayer I | Defeat 35 Skeletons | 2,000 coins, 3,500 XP |
+| Skeleton Slayer II | Defeat 70 Skeletons | 4,000 coins, 7,000 XP, 1× Steel Scimitar |
+| Spider Slayer I | Defeat 40 Giant Spiders | 1,200 coins, 2,000 XP |
 | Spider Slayer II | Defeat 80 Giant Spiders | 2,500 coins, 4,000 XP, 1× Iron Scimitar |
 | Treasure Hunter I | Collect 20 Spider Silk from combat | 2,000 coins, 3,000 XP |
-| Zombie Slayer I | Defeat 35 Zombies | 2,000 coins, 3,500 XP |
-| Bandit Hunter I | Defeat 30 Bandits | 3,000 coins, 5,000 XP |
-| Dungeon Explorer III | Complete the Spider Den dungeon 5 times | 4,000 coins, 8,000 XP |
-| Iron Stomach I | Complete Spider Den without using any food | 5,000 coins, 8,000 XP |
-| Monster Hunter III | Defeat 200 enemies | 4,000 coins, 10,000 XP |
-| Skeleton Slayer II | Defeat 70 Skeletons | 4,000 coins, 7,000 XP, 1× Steel Scimitar |
 | Treasure Hunter II | Collect 10 Goblin Mail from combat | 3,000 coins, 5,000 XP |
-| Zombie Slayer II | Defeat 70 Zombies | 4,000 coins, 7,000 XP, 1× Steel Battleaxe |
-| Bandit Hunter II | Defeat 60 Bandits | 6,000 coins, 10,000 XP, 1× Mithril Sword |
-| Dungeon Explorer IV | Complete the Bandit Camp dungeon 5 times | 8,000 coins, 15,000 XP |
-| Hellhound Slayer I | Defeat 25 Hellhounds | 5,000 coins, 8,000 XP |
-| Mage Master II | Complete Bandit Camp using only magic combat | 8,000 coins, 12,000 XP |
-| Melee Warrior II | Complete Bandit Camp using only melee combat | 8,000 coins, 12,000 XP |
-| Monster Hunter IV | Defeat 300 enemies | 8,000 coins, 20,000 XP |
-| Ranger Elite II | Complete Bandit Camp using only ranged combat | 8,000 coins, 12,000 XP |
-| Dungeon Explorer V | Complete the Undead Crypt dungeon 5 times | 16,000 coins, 25,000 XP |
-| Hellhound Slayer II | Defeat 50 Hellhounds | 10,000 coins, 15,000 XP, 1× Adamantite Scimitar |
-| Iron Stomach II | Complete Undead Crypt without using any food | 12,000 coins, 18,000 XP |
-| Monster Hunter V | Defeat 450 enemies | 16,000 coins, 40,000 XP |
-| Orc Slayer I | Defeat 25 Orc Warriors | 5,000 coins, 8,000 XP |
 | Treasure Hunter III | Collect 5 Demon Horns from combat | 5,000 coins, 8,000 XP |
-| Troll Slayer I | Defeat 20 Mountain Trolls | 6,000 coins, 10,000 XP |
-| Dungeon Explorer VI | Complete the Fortress Ruins dungeon 5 times | 32,000 coins, 40,000 XP |
-| King Black Dragon Slayer I | Defeat the King Black Dragon | 50,000 coins, 50,000 XP |
-| Mage Master III | Complete Fortress Ruins using only magic combat | 18,000 coins, 25,000 XP |
-| Melee Warrior III | Complete Fortress Ruins using only melee combat | 18,000 coins, 25,000 XP |
-| Monster Hunter VI | Defeat 650 enemies | 32,000 coins, 80,000 XP |
-| Orc Slayer II | Defeat 50 Orc Warriors | 10,000 coins, 15,000 XP, 1× Adamantite Sword |
-| Ranger Elite III | Complete Fortress Ruins using only ranged combat | 18,000 coins, 25,000 XP |
-| Troll Slayer II | Defeat 40 Mountain Trolls | 12,000 coins, 20,000 XP, 1× Adamantite Warhammer |
-| Demon Slayer I | Defeat the Demon Lord | 75,000 coins, 75,000 XP |
-| Dungeon Master I | Complete the Orc Stronghold dungeon 5 times | 50,000 coins, 60,000 XP |
-| Fire Giant Slayer I | Defeat 15 Fire Giants | 8,000 coins, 12,000 XP |
-| Iron Stomach III | Complete Orc Stronghold without using any food | 25,000 coins, 35,000 XP |
-| King Black Dragon Slayer II | Defeat the King Black Dragon 5 times | 100,000 coins, 100,000 XP |
-| Monster Hunter VII | Defeat 1000 enemies | 64,000 coins, 160,000 XP |
 | Treasure Hunter IV | Collect 3 Dragon Scales from combat | 10,000 coins, 15,000 XP |
-| Demon Slayer II | Defeat the Demon Lord 5 times | 150,000 coins, 150,000 XP |
-| Dungeon Master II | Complete the Volcanic Depths dungeon 5 times | 75,000 coins, 80,000 XP |
-| Fire Giant Slayer II | Defeat 30 Fire Giants | 16,000 coins, 24,000 XP, 1× Runite Scimitar |
-| King Black Dragon Slayer III | Defeat the King Black Dragon 25 times | 250,000 coins, 300,000 XP, 25× Dragon Bone |
-| Kraken Killer I | Defeat the Kraken | 100,000 coins, 100,000 XP |
-| Mage Master IV | Complete Orc Stronghold using only magic combat | 35,000 coins, 50,000 XP |
-| Melee Warrior IV | Complete Orc Stronghold using only melee combat | 35,000 coins, 50,000 XP |
-| Monster Hunter VIII | Defeat 1500 enemies | 128,000 coins, 320,000 XP |
-| Ranger Elite IV | Complete Orc Stronghold using only ranged combat | 35,000 coins, 50,000 XP |
 | Treasure Hunter V | Collect 10 Hellhound Fangs from combat | 15,000 coins, 20,000 XP |
-| Ancient Guardian Slayer I | Defeat 10 Ancient Guardians | 15,000 coins, 20,000 XP |
-| Balrog Bane I | Defeat the Balrog | 150,000 coins, 150,000 XP |
-| Demon Slayer III | Defeat the Demon Lord 25 times | 400,000 coins, 500,000 XP, 10× Demon Horn |
-| Dragon Slayer I | Defeat 10 Green Dragons | 15,000 coins, 20,000 XP |
-| Dungeon Master III | Complete the Dragon Lair dungeon 5 times | 100,000 coins, 100,000 XP |
-| Iron Stomach IV | Complete Dragon Lair without using any food | 50,000 coins, 75,000 XP, 5× Dragon Bone |
-| King Black Dragon Slayer IV | Defeat the King Black Dragon 50 times | 500,000 coins, 500,000 XP, 50× Dragon Bone |
-| Kraken Killer II | Defeat the Kraken 5 times | 200,000 coins, 200,000 XP |
-| Lich Slayer I | Defeat 10 Liches | 15,000 coins, 20,000 XP |
-| Monster Hunter IX | Defeat 2250 enemies | 256,000 coins, 640,000 XP |
 | Treasure Hunter VI | Collect 15 Troll Bones from combat | 20,000 coins, 30,000 XP |
-| Ancient Guardian Slayer II | Defeat 20 Ancient Guardians | 30,000 coins, 40,000 XP, 1× Dragon Scimitar |
-| Balrog Bane II | Defeat the Balrog 5 times | 300,000 coins, 400,000 XP |
-| Demon Slayer IV | Defeat the Demon Lord 50 times | 750,000 coins, 750,000 XP, 25× Demon Horn |
-| Dragon Slayer II | Defeat 25 Green Dragons | 30,000 coins, 40,000 XP, 5× Dragon Scale |
-| Dungeon Master IV | Complete the Infernal Stronghold 5 times | 150,000 coins, 150,000 XP |
-| Iron Stomach V | Complete Infernal Stronghold without using any food | 100,000 coins, 150,000 XP, 10× Dragon Bone |
-| Kraken Killer III | Defeat the Kraken 25 times | 500,000 coins, 750,000 XP |
-| Lich Slayer II | Defeat 20 Liches | 30,000 coins, 40,000 XP, 500× Death Rune |
-| Mage Master V | Complete Dragon Lair using only magic combat | 75,000 coins, 100,000 XP |
-| Melee Warrior V | Complete Dragon Lair using only melee combat | 75,000 coins, 100,000 XP |
-| Monster Hunter X | Defeat 3400 enemies | 512,000 coins, 1,280,000 XP |
-| Ranger Elite V | Complete Dragon Lair using only ranged combat | 75,000 coins, 100,000 XP |
-| Balrog Bane III | Defeat the Balrog 25 times | 750,000 coins, 1,000,000 XP |
-| Dungeon Master V | Complete the Ancient Temple 5 times | 200,000 coins, 200,000 XP |
-| Iron Stomach VI | Complete Ancient Temple without using any food | 150,000 coins, 200,000 XP, 250× Death Rune |
-| Kraken Killer IV | Defeat the Kraken 50 times | 1,000,000 coins, 1,000,000 XP |
-| Monster Hunter XI | Defeat 5100 enemies | 1,024,000 coins, 2,560,000 XP |
-| Balrog Bane IV | Defeat the Balrog 50 times | 1,500,000 coins, 1,500,000 XP |
-| Monster Hunter XII | Defeat 7650 enemies | 2,048,000 coins, 5,120,000 XP |
+| Troll Slayer I | Defeat 20 Mountain Trolls | 6,000 coins, 10,000 XP |
+| Troll Slayer II | Defeat 40 Mountain Trolls | 12,000 coins, 20,000 XP, 1× Adamantite Warhammer |
+| Zombie Slayer I | Defeat 35 Zombies | 2,000 coins, 3,500 XP |
+| Zombie Slayer II | Defeat 70 Zombies | 4,000 coins, 7,000 XP, 1× Steel Battleaxe |
 
 ## Construction
 
@@ -104,32 +104,32 @@ Quests are permanent objectives grouped by skill. Each chain must be completed i
 | --- | --- | --- |
 | Construction I | Build 50 Wooden Racks | 2,000 coins, 3,000 XP |
 | Construction II | Build 50 Oak Tables | 8,000 coins, 12,000 XP |
-| Expand the Guild Hall | Upgrade the Guild Hall at least once | 8,000 coins, 8,000 XP |
-| Renovate the Inn | Upgrade the Inn at least once | 5,000 coins, 5,000 XP |
-| Restore the Church | Upgrade the Church at least once | 10,000 coins, 10,000 XP |
 | Construction III | Build 50 Willow Cabinets | 20,000 coins, 35,000 XP |
 | Construction IV | Build 50 Maple Dressers | 45,000 coins, 80,000 XP |
 | Construction V | Build 25 Magic Thrones | 100,000 coins, 200,000 XP |
+| Expand the Guild Hall | Upgrade the Guild Hall at least once | 8,000 coins, 8,000 XP |
+| Renovate the Inn | Upgrade the Inn at least once | 5,000 coins, 5,000 XP |
+| Restore the Church | Upgrade the Church at least once | 10,000 coins, 10,000 XP |
 
 ## Cooking
 
 | Quest | Objective | Rewards |
 | --- | --- | --- |
 | Cooking - Beef I | Cook 100 Beef | 500 coins, 1,000 XP |
-| Cooking - Chicken I | Cook 100 Chicken | 500 coins, 1,000 XP |
-| Cooking - Fish I | Cook 500 fish (any type) | 1,000 coins, 2,000 XP |
-| Cooking - Mutton I | Cook 100 Mutton | 500 coins, 1,000 XP |
 | Cooking - Beef II | Cook 250 Beef | 1,000 coins, 3,000 XP |
-| Cooking - Chicken II | Cook 250 Chicken | 1,000 coins, 3,000 XP |
-| Cooking - Fish II | Cook 750 fish (any type) | 2,000 coins, 5,000 XP |
-| Cooking - Mutton II | Cook 250 Mutton | 1,000 coins, 3,000 XP |
 | Cooking - Beef III | Cook 500 Beef | 2,000 coins, 6,000 XP |
+| Cooking - Chicken I | Cook 100 Chicken | 500 coins, 1,000 XP |
+| Cooking - Chicken II | Cook 250 Chicken | 1,000 coins, 3,000 XP |
 | Cooking - Chicken III | Cook 500 Chicken | 2,000 coins, 6,000 XP |
+| Cooking - Fish I | Cook 500 fish (any type) | 1,000 coins, 2,000 XP |
+| Cooking - Fish II | Cook 750 fish (any type) | 2,000 coins, 5,000 XP |
 | Cooking - Fish III | Cook 1100 fish (any type) | 4,000 coins, 10,000 XP |
-| Cooking - Mutton III | Cook 500 Mutton | 2,000 coins, 6,000 XP |
 | Cooking - Fish IV | Cook 1650 fish (any type) | 8,000 coins, 20,000 XP |
 | Cooking - Fish V | Cook 2450 fish (any type) | 16,000 coins, 40,000 XP |
 | Cooking - Fish VI | Cook 3650 fish (any type) | 32,000 coins, 80,000 XP |
+| Cooking - Mutton I | Cook 100 Mutton | 500 coins, 1,000 XP |
+| Cooking - Mutton II | Cook 250 Mutton | 1,000 coins, 3,000 XP |
+| Cooking - Mutton III | Cook 500 Mutton | 2,000 coins, 6,000 XP |
 
 ## Crafting
 

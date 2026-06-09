@@ -13,4 +13,4 @@ Craft runes from Rune Essence. Higher Runecrafting levels unlock stronger runes.
 | Death Rune | 50 | 1 | 15 | ×2 at 50 / ×3 at 75 |
 | Blood Rune | 65 | 1 | 20 | ×2 at 50 / ×3 at 75 |
 
-Rune Essence can be purchased from the **Shop**.
+Rune Essence can be mined or purchased from the **Shop**.

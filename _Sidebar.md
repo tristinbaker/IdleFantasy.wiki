@@ -1,0 +1,43 @@
+- [[Home|Home]]
+
+## Skills
+- [[Skills|Skills]]
+
+### Gathering
+- [[Mining|Mining]]
+- [[Fishing|Fishing]]
+- [[Woodcutting|Woodcutting]]
+- [[Farming|Farming]]
+- [[Agility|Agility]]
+
+### Crafting
+- [[Smithing|Smithing]]
+- [[Cooking|Cooking]]
+- [[Fletching|Fletching]]
+- [[Crafting|Crafting]]
+- [[Firemaking|Firemaking]]
+- [[Runecrafting|Runecrafting]]
+- [[Herblore|Herblore]]
+
+### Support
+- [[Prayer|Prayer]]
+- [[Mercantile|Mercantile]]
+
+### Combat
+- [[Slayer|Slayer]]
+
+## Inventory
+- [[Equipment|Equipment]]
+
+## Combat
+- [[Bosses|Bosses]]
+- [[Dungeons|Dungeons]]
+- [[Enemies|Enemies]]
+- [[Spells|Spells]]
+
+## Town
+- [[Shop|Shop]]
+
+## Miscellaneous
+- [[Pets|Pets]]
+- [[Quests|Quests]]

@@ -16,6 +16,20 @@ Smelt ores into bars, then forge equipment. All smithing is done in sessions.
 | Platinum Bar | 80 | 1× Platinum Ore | 40 |
 | Runite Bar | 85 | 1× Runite Ore, 8× Coal | 50.0 |
 
+## Components
+
+| Item | Level | Materials | XP / Item |
+| --- | --- | --- | --- |
+| Bronze Arrow Tips | 1 | 1× Bronze Bar | 6 |
+| Iron Nails | 5 | 1× Iron Bar | 5.0 |
+| Iron Arrow Tips | 20 | 1× Iron Bar | 13 |
+| Steel Nails | 30 | 1× Steel Bar | 12.0 |
+| Steel Arrow Tips | 35 | 1× Steel Bar | 20 |
+| Mithril Arrow Tips | 55 | 1× Mithril Bar | 28.0 |
+| Mithril Nails | 55 | 1× Mithril Bar | 25.0 |
+| Adamantite Arrow Tips | 75 | 1× Adamantite Bar | 36.0 |
+| Runite Arrow Tips | 90 | 1× Runite Bar | 45.0 |
+
 ## Tools
 
 | Item | Level | Materials | XP / Item |
