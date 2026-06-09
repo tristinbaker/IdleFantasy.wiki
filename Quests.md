@@ -98,6 +98,19 @@ Quests are permanent objectives grouped by skill. Each chain must be completed i
 | Balrog Bane IV | Defeat the Balrog 50 times | 1,500,000 coins, 1,500,000 XP |
 | Monster Hunter XII | Defeat 7650 enemies | 2,048,000 coins, 5,120,000 XP |
 
+## Construction
+
+| Quest | Objective | Rewards |
+| --- | --- | --- |
+| Construction I | Build 50 Wooden Racks | 2,000 coins, 3,000 XP |
+| Construction II | Build 50 Oak Tables | 8,000 coins, 12,000 XP |
+| Expand the Guild Hall | Upgrade the Guild Hall at least once | 8,000 coins, 8,000 XP |
+| Renovate the Inn | Upgrade the Inn at least once | 5,000 coins, 5,000 XP |
+| Restore the Church | Upgrade the Church at least once | 10,000 coins, 10,000 XP |
+| Construction III | Build 50 Willow Cabinets | 20,000 coins, 35,000 XP |
+| Construction IV | Build 50 Maple Dressers | 45,000 coins, 80,000 XP |
+| Construction V | Build 25 Magic Thrones | 100,000 coins, 200,000 XP |
+
 ## Cooking
 
 | Quest | Objective | Rewards |
@@ -227,6 +240,16 @@ Quests are permanent objectives grouped by skill. Each chain must be completed i
 | Smithing IV | Smith 1650 Mithril Bars | 8,000 coins, 20,000 XP, 100× Adamantite Bar |
 | Smithing V | Smith 2450 Adamantite Bars | 16,000 coins, 40,000 XP, 100× Runite Bar |
 | Smithing VI | Smith 3650 Runite Bars | 32,000 coins, 80,000 XP |
+
+## Thieving
+
+| Quest | Objective | Rewards |
+| --- | --- | --- |
+| Thieving I | Pickpocket 100 Peasants | 1,500 coins, 2,000 XP |
+| Thieving II | Pickpocket 100 Merchants | 5,000 coins, 8,000 XP |
+| Thieving III | Pickpocket 100 Nobles | 20,000 coins, 40,000 XP |
+| Thieving IV | Steal 5 Gold Necklaces | 35,000 coins, 60,000 XP |
+| Thieving V | Pickpocket 50 High Priests | 100,000 coins, 150,000 XP |
 
 ## Woodcutting
 
