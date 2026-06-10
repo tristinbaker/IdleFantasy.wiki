@@ -54,7 +54,3 @@ Upgrading the Inn building increases the XP gained by **both** workers.
 | 1 | ×1.10 |
 | 2 | ×1.20 |
 | 3 | ×1.30 |
-
-## Session Queue
-
-Each worker has a skill queue. When one session finishes, the next queued skill starts automatically. You can queue up multiple skills in advance and the worker works through them in order.
