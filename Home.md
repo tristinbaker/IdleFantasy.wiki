@@ -45,6 +45,7 @@ All data on these pages is auto-generated from the game's data files and is alwa
 
 ### Town
 - [[Shop|Shop]]
+- [[Workers|Workers]]
 
 ### Miscellaneous
 - [[Pets|Pets]]

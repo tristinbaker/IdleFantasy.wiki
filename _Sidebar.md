@@ -37,6 +37,7 @@
 
 ## Town
 - [[Shop|Shop]]
+- [[Workers|Workers]]
 
 ## Miscellaneous
 - [[Pets|Pets]]
