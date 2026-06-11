@@ -8,7 +8,7 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Bones | 100% | 1 |
+| [[Bones|Prayer]] | 100% | 1 |
 | Raw Chicken | 100% | 1 |
 | Feather | 50% | 1–3 |
 
@@ -19,7 +19,7 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Bones | 100% | 1 |
+| [[Bones|Prayer]] | 100% | 1 |
 | Raw Mutton | 100% | 1 |
 | Wool | 75% | 1 |
 
@@ -30,7 +30,7 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Bones | 100% | 1 |
+| [[Bones|Prayer]] | 100% | 1 |
 | Raw Rat Meat | 30% | 1 |
 
 
@@ -40,10 +40,10 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Bones | 100% | 1 |
+| [[Bones|Prayer]] | 100% | 1 |
 | Coins | 40% | 2–8 |
 | Imp Hide | 35% | 1 |
-| Fire Rune | 25% | 1–3 |
+| [[Fire Rune|Runecrafting]] | 25% | 1–3 |
 
 
 ### Cow
@@ -52,7 +52,7 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Bones | 100% | 1 |
+| [[Bones|Prayer]] | 100% | 1 |
 | Raw Beef | 100% | 1 |
 | Cowhide | 60% | 1 |
 
@@ -63,7 +63,7 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Bones | 100% | 1 |
+| [[Bones|Prayer]] | 100% | 1 |
 | Coins | 30% | 3–12 |
 | Raw Meat | 50% | 1–2 |
 
@@ -74,7 +74,7 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Bones | 100% | 1 |
+| [[Bones|Prayer]] | 100% | 1 |
 | Coins | 50% | 5–15 |
 | Goblin Mail | 10% | 1 |
 
@@ -85,7 +85,7 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Bones | 100% | 1 |
+| [[Bones|Prayer]] | 100% | 1 |
 | Coins | 45% | 8–20 |
 | Spider Silk | 60% | 1–3 |
 | Spider Fang | 25% | 1 |
@@ -97,9 +97,9 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Big Bones | 100% | 1 |
+| [[Big Bones|Prayer]] | 100% | 1 |
 | Coins | 60% | 10–30 |
-| Iron Sword | 5% | 1 |
+| [[Iron Sword|Equipment]] | 5% | 1 |
 
 
 ### Zombie
@@ -108,9 +108,9 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Big Bones | 100% | 1 |
+| [[Big Bones|Prayer]] | 100% | 1 |
 | Coins | 55% | 15–40 |
-| Iron Scimitar | 8% | 1 |
+| [[Iron Scimitar|Equipment]] | 8% | 1 |
 | Rotten Flesh | 40% | 1–2 |
 
 
@@ -121,8 +121,8 @@ All enemies found in dungeons, ordered by HP.
 | Item | Chance | Qty |
 | --- | --- | --- |
 | Coins | 45% | 10–35 |
-| Copper Ore | 35% | 1–4 |
-| Tin Ore | 30% | 1–3 |
+| [[Copper Ore|Mining]] | 35% | 1–4 |
+| [[Tin Ore|Mining]] | 30% | 1–3 |
 
 
 ### Rogue
@@ -131,10 +131,10 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Big Bones | 100% | 1 |
+| [[Big Bones|Prayer]] | 100% | 1 |
 | Coins | 85% | 20–50 |
-| Bronze Dagger | 30% | 1 |
-| Iron Dagger | 15% | 1 |
+| [[Bronze Dagger|Equipment]] | 30% | 1 |
+| [[Iron Dagger|Equipment]] | 15% | 1 |
 | Lockpick | 20% | 1–2 |
 
 
@@ -144,10 +144,10 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Big Bones | 100% | 1 |
+| [[Big Bones|Prayer]] | 100% | 1 |
 | Coins | 60% | 30–70 |
-| Basic Staff | 15% | 1 |
-| Apprentice Staff | 8% | 1 |
+| [[Basic Staff|Equipment]] | 15% | 1 |
+| [[Apprentice Staff|Equipment]] | 8% | 1 |
 | Magic Bean | 25% | 1–3 |
 
 
@@ -157,10 +157,10 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Big Bones | 100% | 1 |
+| [[Big Bones|Prayer]] | 100% | 1 |
 | Coins | 70% | 25–60 |
-| Steel Sword | 10% | 1 |
-| Wooden Bow | 12% | 1 |
+| [[Steel Sword|Equipment]] | 10% | 1 |
+| [[Wooden Bow|Equipment]] | 12% | 1 |
 
 
 ### Sea Spirit
@@ -170,8 +170,8 @@ All enemies found in dungeons, ordered by HP.
 | Item | Chance | Qty |
 | --- | --- | --- |
 | Coins | 50% | 10–40 |
-| Water Rune | 50% | 5–12 |
-| Pearl | 15% | 1–2 |
+| [[Water Rune|Runecrafting]] | 50% | 5–12 |
+| [[Pearl|Fishing]] | 15% | 1–2 |
 
 
 ### Cutpurse
@@ -180,9 +180,9 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Bones | 100% | 1 |
+| [[Bones|Prayer]] | 100% | 1 |
 | Coins | 80% | 25–60 |
-| Iron Dagger | 18% | 1 |
+| [[Iron Dagger|Equipment]] | 18% | 1 |
 | Lockpick | 28% | 1–2 |
 
 
@@ -192,10 +192,10 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Bones | 100% | 1 |
+| [[Bones|Prayer]] | 100% | 1 |
 | Coins | 55% | 15–50 |
-| Water Rune | 40% | 3–8 |
-| Seaweed | 30% | 1–3 |
+| [[Water Rune|Runecrafting]] | 40% | 3–8 |
+| [[Seaweed|Fishing]] | 30% | 1–3 |
 
 
 ### Guard
@@ -204,10 +204,10 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Big Bones | 100% | 1 |
+| [[Big Bones|Prayer]] | 100% | 1 |
 | Coins | 75% | 40–80 |
-| Steel Scimitar | 15% | 1 |
-| Iron Ore | 20% | 2–5 |
+| [[Steel Scimitar|Equipment]] | 15% | 1 |
+| [[Iron Ore|Mining]] | 20% | 2–5 |
 
 
 ### Cave Troll
@@ -216,10 +216,10 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Big Bones | 100% | 1 |
+| [[Big Bones|Prayer]] | 100% | 1 |
 | Coins | 60% | 20–60 |
-| Iron Ore | 40% | 2–5 |
-| Coal | 25% | 1–3 |
+| [[Iron Ore|Mining]] | 40% | 2–5 |
+| [[Coal|Mining]] | 25% | 1–3 |
 
 
 ### Corrupted Druid
@@ -228,7 +228,7 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Bones | 100% | 1 |
+| [[Bones|Prayer]] | 100% | 1 |
 | Coins | 55% | 15–55 |
 | Nature Rune | 35% | 2–6 |
 | Herb | 25% | 1–3 |
@@ -240,10 +240,10 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Bones | 100% | 1 |
+| [[Bones|Prayer]] | 100% | 1 |
 | Coins | 60% | 20–65 |
-| Raw Tuna | 30% | 1–3 |
-| Water Rune | 25% | 3–7 |
+| [[Raw Tuna|Fishing]] | 30% | 1–3 |
+| [[Water Rune|Runecrafting]] | 25% | 3–7 |
 
 
 ### Forest Spirit
@@ -254,7 +254,7 @@ All enemies found in dungeons, ordered by HP.
 | --- | --- | --- |
 | Coins | 55% | 18–55 |
 | Nature Rune | 30% | 3–8 |
-| Oak Log | 30% | 1–4 |
+| [[Oak Log|Woodcutting]] | 30% | 1–4 |
 
 
 ### Orc Warrior
@@ -263,11 +263,11 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Giant Bones | 100% | 1 |
+| [[Giant Bones|Prayer]] | 100% | 1 |
 | Coins | 80% | 60–120 |
-| Steel Scimitar | 20% | 1 |
-| Oak Bow | 18% | 1 |
-| Coal | 30% | 3–8 |
+| [[Steel Scimitar|Equipment]] | 20% | 1 |
+| [[Oak Bow|Equipment]] | 18% | 1 |
+| [[Coal|Mining]] | 30% | 3–8 |
 
 
 ### Knight
@@ -276,11 +276,11 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Giant Bones | 100% | 1 |
+| [[Giant Bones|Prayer]] | 100% | 1 |
 | Coins | 90% | 80–150 |
-| Mithril Sword | 12% | 1 |
-| Steel Platebody | 8% | 1 |
-| Mithril Ore | 25% | 2–5 |
+| [[Mithril Sword|Equipment]] | 12% | 1 |
+| [[Steel Platebody|Equipment]] | 8% | 1 |
+| [[Mithril Ore|Mining]] | 25% | 2–5 |
 
 
 ### Vine Beast
@@ -290,8 +290,8 @@ All enemies found in dungeons, ordered by HP.
 | Item | Chance | Qty |
 | --- | --- | --- |
 | Coins | 50% | 20–60 |
-| Log | 45% | 2–6 |
-| Oak Log | 25% | 1–3 |
+| [[Log|Woodcutting]] | 45% | 2–6 |
+| [[Oak Log|Woodcutting]] | 25% | 1–3 |
 
 
 ### Hellhound
@@ -300,11 +300,11 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Giant Bones | 100% | 1 |
+| [[Giant Bones|Prayer]] | 100% | 1 |
 | Coins | 70% | 100–200 |
-| Fire Rune | 50% | 5–15 |
+| [[Fire Rune|Runecrafting]] | 50% | 5–15 |
 | Hellhound Fang | 35% | 1 |
-| Adamantite Ore | 15% | 1–3 |
+| [[Adamantite Ore|Mining]] | 15% | 1–3 |
 
 
 ### Rock Golem
@@ -314,9 +314,9 @@ All enemies found in dungeons, ordered by HP.
 | Item | Chance | Qty |
 | --- | --- | --- |
 | Coins | 50% | 30–80 |
-| Iron Ore | 55% | 2–6 |
-| Coal | 35% | 2–4 |
-| Mithril Ore | 10% | 1–2 |
+| [[Iron Ore|Mining]] | 55% | 2–6 |
+| [[Coal|Mining]] | 35% | 2–4 |
+| [[Mithril Ore|Mining]] | 10% | 1–2 |
 
 
 ### Abyssal Leech
@@ -326,8 +326,8 @@ All enemies found in dungeons, ordered by HP.
 | Item | Chance | Qty |
 | --- | --- | --- |
 | Coins | 60% | 50–150 |
-| Blood Rune | 20% | 1–4 |
-| Raw Lobster | 25% | 1–3 |
+| [[Blood Rune|Runecrafting]] | 20% | 1–4 |
+| [[Raw Lobster|Fishing]] | 25% | 1–3 |
 
 
 ### Mountain Troll
@@ -336,11 +336,11 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Giant Bones | 100% | 1 |
+| [[Giant Bones|Prayer]] | 100% | 1 |
 | Coins | 75% | 90–180 |
-| Mithril Scimitar | 18% | 1 |
+| [[Mithril Scimitar|Equipment]] | 18% | 1 |
 | Troll Bone | 40% | 1–2 |
-| Coal | 35% | 5–12 |
+| [[Coal|Mining]] | 35% | 5–12 |
 
 
 ### Dwarven Guardian
@@ -349,11 +349,11 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Big Bones | 100% | 1 |
+| [[Big Bones|Prayer]] | 100% | 1 |
 | Coins | 65% | 70–180 |
-| Mithril Ore | 45% | 2–5 |
-| Adamantite Ore | 20% | 1–3 |
-| Mithril Platebody | 5% | 1 |
+| [[Mithril Ore|Mining]] | 45% | 2–5 |
+| [[Adamantite Ore|Mining]] | 20% | 1–3 |
+| [[Mithril Platebody|Equipment]] | 5% | 1 |
 
 
 ### Corrupted Mage
@@ -362,11 +362,11 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Bones | 100% | 1 |
+| [[Bones|Prayer]] | 100% | 1 |
 | Coins | 65% | 70–200 |
 | Nature Rune | 40% | 5–12 |
-| Chaos Rune | 35% | 3–8 |
-| Magic Log | 20% | 1–3 |
+| [[Chaos Rune|Runecrafting]] | 35% | 3–8 |
+| [[Magic Log|Woodcutting]] | 20% | 1–3 |
 
 
 ### Forge Demon
@@ -376,9 +376,9 @@ All enemies found in dungeons, ordered by HP.
 | Item | Chance | Qty |
 | --- | --- | --- |
 | Coins | 70% | 100–250 |
-| Coal | 60% | 3–8 |
-| Mithril Bar | 25% | 1–2 |
-| Fire Rune | 40% | 5–15 |
+| [[Coal|Mining]] | 60% | 3–8 |
+| [[Mithril Bar|Smithing]] | 25% | 1–2 |
+| [[Fire Rune|Runecrafting]] | 40% | 5–15 |
 
 
 ### Lesser Demon
@@ -387,12 +387,12 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Dragon Bone | 100% | 1 |
+| [[Dragon Bone|Prayer]] | 100% | 1 |
 | Coins | 85% | 150–300 |
-| Adamantite Sword | 10% | 1 |
+| [[Adamantite Sword|Equipment]] | 10% | 1 |
 | Demon Horn | 30% | 1 |
-| Adamantite Ore | 40% | 3–8 |
-| Fire Rune | 60% | 10–25 |
+| [[Adamantite Ore|Mining]] | 40% | 3–8 |
+| [[Fire Rune|Runecrafting]] | 60% | 10–25 |
 
 
 ### Void Guardian
@@ -402,9 +402,9 @@ All enemies found in dungeons, ordered by HP.
 | Item | Chance | Qty |
 | --- | --- | --- |
 | Coins | 65% | 100–280 |
-| Death Rune | 30% | 2–5 |
-| Blood Rune | 25% | 2–4 |
-| Adamantite Ore | 20% | 1–3 |
+| [[Death Rune|Runecrafting]] | 30% | 2–5 |
+| [[Blood Rune|Runecrafting]] | 25% | 2–4 |
+| [[Adamantite Ore|Mining]] | 20% | 1–3 |
 
 
 ### Shadow Beast
@@ -414,8 +414,8 @@ All enemies found in dungeons, ordered by HP.
 | Item | Chance | Qty |
 | --- | --- | --- |
 | Coins | 65% | 90–240 |
-| Magic Log | 25% | 1–3 |
-| Death Rune | 25% | 2–5 |
+| [[Magic Log|Woodcutting]] | 25% | 1–3 |
+| [[Death Rune|Runecrafting]] | 25% | 2–5 |
 
 
 ### Arcane Construct
@@ -425,8 +425,8 @@ All enemies found in dungeons, ordered by HP.
 | Item | Chance | Qty |
 | --- | --- | --- |
 | Coins | 55% | 80–250 |
-| Chaos Rune | 40% | 4–10 |
-| Death Rune | 25% | 2–5 |
+| [[Chaos Rune|Runecrafting]] | 40% | 4–10 |
+| [[Death Rune|Runecrafting]] | 25% | 2–5 |
 
 
 ### Iron Golem
@@ -436,9 +436,9 @@ All enemies found in dungeons, ordered by HP.
 | Item | Chance | Qty |
 | --- | --- | --- |
 | Coins | 65% | 80–200 |
-| Iron Bar | 55% | 2–5 |
-| Steel Bar | 30% | 1–3 |
-| Mithril Ore | 20% | 2–4 |
+| [[Iron Bar|Smithing]] | 55% | 2–5 |
+| [[Steel Bar|Smithing]] | 30% | 1–3 |
+| [[Mithril Ore|Mining]] | 20% | 2–4 |
 
 
 ### Deep Horror
@@ -448,9 +448,9 @@ All enemies found in dungeons, ordered by HP.
 | Item | Chance | Qty |
 | --- | --- | --- |
 | Coins | 70% | 120–300 |
-| Raw Shark | 30% | 1–3 |
-| Blood Rune | 35% | 2–6 |
-| Death Rune | 15% | 1–3 |
+| [[Raw Shark|Fishing]] | 30% | 1–3 |
+| [[Blood Rune|Runecrafting]] | 35% | 2–6 |
+| [[Death Rune|Runecrafting]] | 15% | 1–3 |
 
 
 ### Twisted Treant
@@ -460,9 +460,9 @@ All enemies found in dungeons, ordered by HP.
 | Item | Chance | Qty |
 | --- | --- | --- |
 | Coins | 60% | 100–280 |
-| Magic Log | 35% | 2–5 |
+| [[Magic Log|Woodcutting]] | 35% | 2–5 |
 | Mahogany Log | 30% | 1–4 |
-| Yew Log | 25% | 2–5 |
+| [[Yew Log|Woodcutting]] | 25% | 2–5 |
 
 
 ### Lich
@@ -471,10 +471,10 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Death Rune | 100% | 3 |
+| [[Death Rune|Runecrafting]] | 100% | 3 |
 | Coins | 85% | 300–700 |
-| Blood Rune | 55% | 3–8 |
-| Chaos Rune | 65% | 5–12 |
+| [[Blood Rune|Runecrafting]] | 55% | 3–8 |
+| [[Chaos Rune|Runecrafting]] | 65% | 5–12 |
 
 
 ### Green Dragon
@@ -483,13 +483,13 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Dragon Bone | 100% | 1 |
+| [[Dragon Bone|Prayer]] | 100% | 1 |
 | Coins | 95% | 300–600 |
-| Runite Sword | 5% | 1 |
+| [[Runite Sword|Equipment]] | 5% | 1 |
 | Dragon Scale | 50% | 1–3 |
-| Dragon Bone | 80% | 1 |
-| Runite Ore | 35% | 2–6 |
-| Adamantite Platebody | 8% | 1 |
+| [[Dragon Bone|Prayer]] | 80% | 1 |
+| [[Runite Ore|Mining]] | 35% | 2–6 |
+| [[Adamantite Platebody|Equipment]] | 8% | 1 |
 
 
 ### Fire Giant
@@ -498,11 +498,11 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Fire Rune | 100% | 2 |
+| [[Fire Rune|Runecrafting]] | 100% | 2 |
 | Coins | 90% | 400–800 |
-| Coal | 60% | 5–12 |
-| Runite Ore | 15% | 1–3 |
-| Fire Rune | 80% | 5–15 |
+| [[Coal|Mining]] | 60% | 5–12 |
+| [[Runite Ore|Mining]] | 15% | 1–3 |
+| [[Fire Rune|Runecrafting]] | 80% | 5–15 |
 
 
 ### Ancient Guardian
@@ -511,9 +511,9 @@ All enemies found in dungeons, ordered by HP.
 
 | Item | Chance | Qty |
 | --- | --- | --- |
-| Dragon Bone | 100% | 1 |
+| [[Dragon Bone|Prayer]] | 100% | 1 |
 | Coins | 90% | 500–1000 |
-| Runite Ore | 45% | 3–8 |
-| Adamantite Platebody | 5% | 1 |
-| Dragon Bone | 70% | 1–2 |
+| [[Runite Ore|Mining]] | 45% | 3–8 |
+| [[Adamantite Platebody|Equipment]] | 5% | 1 |
+| [[Dragon Bone|Prayer]] | 70% | 1–2 |
 
