@@ -48,6 +48,8 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 ### Town
 - [Shop](Shop)
 - [Workers](Workers)
+- [Guilds](Guilds)
+- [Buildings](Buildings)
 
 ### Miscellaneous
 - [Pets](Pets)

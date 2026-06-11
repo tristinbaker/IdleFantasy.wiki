@@ -38,6 +38,8 @@
 ## Town
 - [Shop](Shop)
 - [Workers](Workers)
+- [Guilds](Guilds)
+- [Buildings](Buildings)
 
 ## Miscellaneous
 - [Pets](Pets)
