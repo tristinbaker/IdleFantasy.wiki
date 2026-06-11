@@ -28,6 +28,7 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 - [Firemaking](Firemaking)
 - [Runecrafting](Runecrafting)
 - [Herblore](Herblore)
+- [Construction](Construction)
 
 #### Support
 - [Prayer](Prayer)

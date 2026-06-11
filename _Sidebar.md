@@ -18,6 +18,7 @@
 - [Firemaking](Firemaking)
 - [Runecrafting](Runecrafting)
 - [Herblore](Herblore)
+- [Construction](Construction)
 
 ### Support
 - [Prayer](Prayer)

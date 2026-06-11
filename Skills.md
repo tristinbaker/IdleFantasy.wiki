@@ -17,6 +17,7 @@ Idle Fantasy has 21 skills split across three categories.
 | [Crafting](Crafting) | crafting | Make jewellery and other items. |
 | [Runecrafting](Runecrafting) | crafting | Craft runes from rune essence. |
 | [Herblore](Herblore) | crafting | Brew potions for combat stat boosts. |
+| [Construction](Construction) | crafting | Build furniture used to upgrade town buildings (Inn, Guild Hall, Church). |
 | Attack | combat | Increases melee accuracy. |
 | Strength | combat | Increases max melee damage. |
 | Defense | combat | Reduces damage taken. |
