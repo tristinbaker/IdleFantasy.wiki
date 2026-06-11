@@ -19,6 +19,7 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 - [Woodcutting](Woodcutting)
 - [Farming](Farming)
 - [Agility](Agility)
+- [Thieving](Thieving)
 
 #### Crafting
 - [Smithing](Smithing)

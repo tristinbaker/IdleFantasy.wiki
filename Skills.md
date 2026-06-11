@@ -10,6 +10,7 @@ Idle Fantasy has 21 skills split across three categories.
 | [Farming](Farming) | gathering | Plant seeds and harvest crops. |
 | [Firemaking](Firemaking) | gathering | Burn logs for XP. Produces ashes for Prayer. |
 | [Agility](Agility) | gathering | Reduces session time across all skills (60→40 min at level 99). |
+| [Thieving](Thieving) | gathering | Pickpocket NPCs in the Town for coins and loot. |
 | [Mercantile](Mercantile) | gathering | Send trade caravans and explore skilling expeditions for lore and dungeon unlocks. |
 | [Smithing](Smithing) | crafting | Smelt ores into bars and forge equipment. |
 | [Cooking](Cooking) | crafting | Cook raw food to restore HP in combat. |

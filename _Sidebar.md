@@ -9,6 +9,7 @@
 - [Woodcutting](Woodcutting)
 - [Farming](Farming)
 - [Agility](Agility)
+- [Thieving](Thieving)
 
 ### Crafting
 - [Smithing](Smithing)
