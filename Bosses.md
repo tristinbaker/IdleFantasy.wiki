@@ -17,15 +17,15 @@ The legendary three-headed dragon, feared across the realm.
 | Item | Chance | Qty |
 | --- | --- | --- |
 | Coins | 100% | 10,000–20,000 |
-| [[Dragon Bone|Prayer]] | 100% | 30–50 |
-| [[Coal|Mining]] | 100% | 100–200 |
-| [[Mithril Ore|Mining]] | 100% | 50–100 |
-| [[Adamantite Ore|Mining]] | 100% | 20–40 |
-| [[Dragon Longsword|Equipment]] | 0.5% | 1 |
-| [[Dragon Scimitar|Equipment]] | 0.5% | 1 |
-| [[Dragon Amulet|Equipment]] | 0.5% | 1 |
-| [[Ring Of Dragons Might|Equipment]] | 0.5% | 1 |
-| [[🐉 Dragon Whelp|Pets]] | 1% | 1 |
+| [Dragon Bone](Prayer) | 100% | 30–50 |
+| [Coal](Mining) | 100% | 100–200 |
+| [Mithril Ore](Mining) | 100% | 50–100 |
+| [Adamantite Ore](Mining) | 100% | 20–40 |
+| [Dragon Longsword](Equipment) | 0.5% | 1 |
+| [Dragon Scimitar](Equipment) | 0.5% | 1 |
+| [Dragon Amulet](Equipment) | 0.5% | 1 |
+| [Ring Of Dragons Might](Equipment) | 0.5% | 1 |
+| [🐉 Dragon Whelp](Pets) | 1% | 1 |
 
 
 ## 😈 Demon Lord
@@ -43,16 +43,16 @@ An ancient demon from the abyss, master of dark magic.
 | Item | Chance | Qty |
 | --- | --- | --- |
 | Coins | 100% | 20,000–40,000 |
-| [[Giant Bones|Prayer]] | 100% | 20–40 |
-| [[Coal|Mining]] | 100% | 150–300 |
-| [[Adamantite Ore|Mining]] | 100% | 80–150 |
-| [[Runite Ore|Mining]] | 100% | 30–60 |
-| [[Fire Rune|Runecrafting]] | 100% | 100–200 |
-| [[Abyssal Whip|Equipment]] | 0.5% | 1 |
-| [[Hellfire Staff|Equipment]] | 0.5% | 1 |
-| [[Amulet Of Fury|Equipment]] | 0.5% | 1 |
-| [[Berserker Ring|Equipment]] | 0.5% | 1 |
-| [[😈 Imp Pet|Pets]] | 1% | 1 |
+| [Giant Bones](Prayer) | 100% | 20–40 |
+| [Coal](Mining) | 100% | 150–300 |
+| [Adamantite Ore](Mining) | 100% | 80–150 |
+| [Runite Ore](Mining) | 100% | 30–60 |
+| [Fire Rune](Runecrafting) | 100% | 100–200 |
+| [Abyssal Whip](Equipment) | 0.5% | 1 |
+| [Hellfire Staff](Equipment) | 0.5% | 1 |
+| [Amulet Of Fury](Equipment) | 0.5% | 1 |
+| [Berserker Ring](Equipment) | 0.5% | 1 |
+| [😈 Imp Pet](Pets) | 1% | 1 |
 
 
 ## 🦑 Kraken
@@ -70,17 +70,17 @@ The terror of the deep seas, a colossal sea monster.
 | Item | Chance | Qty |
 | --- | --- | --- |
 | Coins | 100% | 50,000–100,000 |
-| [[Raw Shark|Fishing]] | 100% | 100–200 |
-| [[Dragon Bone|Prayer]] | 100% | 50–100 |
-| [[Coal|Mining]] | 100% | 200–400 |
-| [[Runite Ore|Mining]] | 100% | 100–200 |
-| [[Platinum Ore|Mining]] | 100% | 50–100 |
-| [[Water Rune|Runecrafting]] | 100% | 200–400 |
-| [[Trident Of The Seas|Equipment]] | 0.5% | 1 |
-| [[Kraken Tentacle|Equipment]] | 0.5% | 1 |
-| [[Amulet Of The Kraken|Equipment]] | 0.5% | 1 |
-| [[Ring Of The Seas|Equipment]] | 0.5% | 1 |
-| [[🦑 Baby Kraken|Pets]] | 1% | 1 |
+| [Raw Shark](Fishing) | 100% | 100–200 |
+| [Dragon Bone](Prayer) | 100% | 50–100 |
+| [Coal](Mining) | 100% | 200–400 |
+| [Runite Ore](Mining) | 100% | 100–200 |
+| [Platinum Ore](Mining) | 100% | 50–100 |
+| [Water Rune](Runecrafting) | 100% | 200–400 |
+| [Trident Of The Seas](Equipment) | 0.5% | 1 |
+| [Kraken Tentacle](Equipment) | 0.5% | 1 |
+| [Amulet Of The Kraken](Equipment) | 0.5% | 1 |
+| [Ring Of The Seas](Equipment) | 0.5% | 1 |
+| [🦑 Baby Kraken](Pets) | 1% | 1 |
 
 
 ## 🔥 Balrog, Ancient Flame of Udûn
@@ -98,15 +98,15 @@ An ancient demon of flame and shadow, awakened from its slumber deep beneath the
 | Item | Chance | Qty |
 | --- | --- | --- |
 | Coins | 100% | 100,000–250,000 |
-| [[Dragon Bone|Prayer]] | 100% | 100–200 |
-| [[Coal|Mining]] | 100% | 500–1000 |
-| [[Runite Ore|Mining]] | 100% | 200–400 |
-| [[Platinum Ore|Mining]] | 100% | 100–200 |
-| [[Fire Rune|Runecrafting]] | 100% | 500–1000 |
-| [[Ancient Treasure|Fishing]] | 100% | 5–10 |
-| [[Balrog Whip|Equipment]] | 0.3% | 1 |
-| [[Flame Heart Amulet|Equipment]] | 0.3% | 1 |
-| [[Ring Of Flame|Equipment]] | 0.3% | 1 |
-| [[Balrog Wings|Equipment]] | 0.2% | 1 |
-| [[🔥 Baby Balrog|Pets]] | 0.5% | 1 |
+| [Dragon Bone](Prayer) | 100% | 100–200 |
+| [Coal](Mining) | 100% | 500–1000 |
+| [Runite Ore](Mining) | 100% | 200–400 |
+| [Platinum Ore](Mining) | 100% | 100–200 |
+| [Fire Rune](Runecrafting) | 100% | 500–1000 |
+| [Ancient Treasure](Fishing) | 100% | 5–10 |
+| [Balrog Whip](Equipment) | 0.3% | 1 |
+| [Flame Heart Amulet](Equipment) | 0.3% | 1 |
+| [Ring Of Flame](Equipment) | 0.3% | 1 |
+| [Balrog Wings](Equipment) | 0.2% | 1 |
+| [🔥 Baby Balrog](Pets) | 0.5% | 1 |
 

@@ -1,44 +1,44 @@
-- [[Home|Home]]
+- [Home](Home)
 
 ## Skills
-- [[Skills|Skills]]
+- [Skills](Skills)
 
 ### Gathering
-- [[Mining|Mining]]
-- [[Fishing|Fishing]]
-- [[Woodcutting|Woodcutting]]
-- [[Farming|Farming]]
-- [[Agility|Agility]]
+- [Mining](Mining)
+- [Fishing](Fishing)
+- [Woodcutting](Woodcutting)
+- [Farming](Farming)
+- [Agility](Agility)
 
 ### Crafting
-- [[Smithing|Smithing]]
-- [[Cooking|Cooking]]
-- [[Fletching|Fletching]]
-- [[Crafting|Crafting]]
-- [[Firemaking|Firemaking]]
-- [[Runecrafting|Runecrafting]]
-- [[Herblore|Herblore]]
+- [Smithing](Smithing)
+- [Cooking](Cooking)
+- [Fletching](Fletching)
+- [Crafting](Crafting)
+- [Firemaking](Firemaking)
+- [Runecrafting](Runecrafting)
+- [Herblore](Herblore)
 
 ### Support
-- [[Prayer|Prayer]]
-- [[Mercantile|Mercantile]]
+- [Prayer](Prayer)
+- [Mercantile](Mercantile)
 
 ### Combat
-- [[Slayer|Slayer]]
+- [Slayer](Slayer)
 
 ## Inventory
-- [[Equipment|Equipment]]
+- [Equipment](Equipment)
 
 ## Combat
-- [[Bosses|Bosses]]
-- [[Dungeons|Dungeons]]
-- [[Enemies|Enemies]]
-- [[Spells|Spells]]
+- [Bosses](Bosses)
+- [Dungeons](Dungeons)
+- [Enemies](Enemies)
+- [Spells](Spells)
 
 ## Town
-- [[Shop|Shop]]
-- [[Workers|Workers]]
+- [Shop](Shop)
+- [Workers](Workers)
 
 ## Miscellaneous
-- [[Pets|Pets]]
-- [[Quests|Quests]]
+- [Pets](Pets)
+- [Quests](Quests)
