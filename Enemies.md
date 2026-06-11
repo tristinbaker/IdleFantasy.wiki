@@ -339,7 +339,7 @@ All enemies found in dungeons, ordered by HP.
 | [Giant Bones](Prayer) | 100% | 1 |
 | Coins | 75% | 90–180 |
 | [Mithril Scimitar](Equipment) | 18% | 1 |
-| Troll Bone | 40% | 1–2 |
+| [Troll Bone](Prayer) | 40% | 1–2 |
 | [Coal](Mining) | 35% | 5–12 |
 
 

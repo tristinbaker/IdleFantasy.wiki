@@ -12,6 +12,7 @@ Bury bones to earn Prayer XP. Higher-tier bones give more XP. Ashes from Firemak
 | Yew Ashes | 18 |
 | Big Bones | 20 |
 | Magic Ashes | 27 |
+| Troll Bone | 30 |
 | Redwood Ashes | 40 |
 | Giant Bones | 40 |
 | Dragon Bone | 80 |

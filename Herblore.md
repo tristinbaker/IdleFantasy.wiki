@@ -16,7 +16,7 @@ Brew potions from farming crops and dungeon reagents. Potions give flat combat s
 | Magic Potion | 38 | 1× [Magic Herb](Farming), 1× Magic Bean | Magic +5 | 75.0 |
 | Super Strength Potion | 48 | 1× [Dragon Fruit](Farming), 1× Rotten Flesh | Strength +8 | 105.0 |
 | Super Attack Potion | 56 | 2× [Golden Wheat](Farming) | Attack +8 | 125.0 |
-| Super Defense Potion | 66 | 1× [Spirit Herb](Farming), 1× Troll Bone | Defense +8 | 145.0 |
+| Super Defense Potion | 66 | 1× [Spirit Herb](Farming), 1× [Troll Bone](Prayer) | Defense +8 | 145.0 |
 | Super Ranging Potion | 76 | 1× [Celestial Bloom](Farming), 1× Hellhound Fang | Ranged +10 | 180.0 |
 | Super Magic Potion | 88 | 1× [Starfruit](Farming), 1× Dragon Scale | Magic +10 | 210.0 |
 | Overload Potion | 96 | 1× [Void Lotus](Farming), 1× Demon Horn | Attack +10, Strength +10, Defense +10, Ranged +10, Magic +10 | 350.0 |
