@@ -2,111 +2,41 @@
 
 Raid bosses are high-difficulty encounters with unique loot.
 
-## 🐉 King Black Dragon
+They often drop a fixed amount of XP as well as a mixture of guaranteed loot and rare drops which you can only get by fighting bosses.
 
-**Combat Level Required:** 50 | **HP:** 1,500 | **Duration:** 45 min
+More information about specific bosses can be found on their particular pages
 
-The legendary three-headed dragon, feared across the realm.
+## Bosses
 
-**Combat Stats:** Atk 50 | Str 40 | Def 50 | Atk Bonus +34 | Str Bonus +60
-
-**Defenses:** vs Melee 60 | vs Range 30 | vs Magic 80
-
-**XP Rewards:** Attack 1,000, Strength 1,000, Defense 1,000, Hitpoints 800, Magic 500, Ranged 500
-
-| Item | Chance | Qty |
+| Boss | Combat Level | Description |
 | --- | --- | --- |
-| Coins | 100% | 10,000–20,000 |
-| [Dragon Bone](Prayer) | 100% | 30–50 |
-| [Coal](Mining) | 100% | 100–200 |
-| [Mithril Ore](Mining) | 100% | 50–100 |
-| [Adamantite Ore](Mining) | 100% | 20–40 |
-| [Dragon Longsword](Equipment) | 0.5% | 1 |
-| [Dragon Scimitar](Equipment) | 0.5% | 1 |
-| [Dragon Amulet](Equipment) | 0.5% | 1 |
-| [Ring Of Dragons Might](Equipment) | 0.5% | 1 |
-| [🐉 Dragon Whelp](Pets) | 1% | 1 |
+| [King Black Dragon](king_black_dragon) | 50 | The legendary three-headed dragon, feared across the realm. |
+| [Demon Lord](demon_lord) | 70 | An ancient demon from the abyss, master of dark magic. |
+| [Kraken](kraken) | 90 | The terror of the deep seas, a colossal sea monster. |
+| [Balrog, Ancient Flame of Udûn](balrog) | 100 | An ancient demon of flame and shadow, awakened from its slumber deep beneath the earth. |
 
-
-## 😈 Demon Lord
-
-**Combat Level Required:** 70 | **HP:** 2,200 | **Duration:** 60 min
-
-An ancient demon from the abyss, master of dark magic.
-
-**Combat Stats:** Atk 70 | Str 64 | Def 70 | Atk Bonus +84 | Str Bonus +60
-
-**Defenses:** vs Melee 70 | vs Range 70 | vs Magic 50
-
-**XP Rewards:** Attack 2,000, Strength 2,000, Defense 2,000, Hitpoints 1,500, Magic 2,500, Ranged 1,000, Prayer 1,500
-
-| Item | Chance | Qty |
-| --- | --- | --- |
-| Coins | 100% | 20,000–40,000 |
-| [Giant Bones](Prayer) | 100% | 20–40 |
-| [Coal](Mining) | 100% | 150–300 |
-| [Adamantite Ore](Mining) | 100% | 80–150 |
-| [Runite Ore](Mining) | 100% | 30–60 |
-| [Fire Rune](Runecrafting) | 100% | 100–200 |
-| [Abyssal Whip](Equipment) | 0.5% | 1 |
-| [Hellfire Staff](Equipment) | 0.5% | 1 |
-| [Amulet Of Fury](Equipment) | 0.5% | 1 |
-| [Berserker Ring](Equipment) | 0.5% | 1 |
-| [😈 Imp Pet](Pets) | 1% | 1 |
-
-
-## 🦑 Kraken
-
-**Combat Level Required:** 90 | **HP:** 2,200 | **Duration:** 90 min
-
-The terror of the deep seas, a colossal sea monster.
-
-**Combat Stats:** Atk 90 | Str 90 | Def 80 | Atk Bonus +112 | Str Bonus +60
-
-**Defenses:** vs Melee 80 | vs Range 100 | vs Magic 40
-
-**XP Rewards:** Attack 4,000, Strength 4,000, Defense 4,000, Hitpoints 3,000, Magic 5,000, Ranged 2,000
-
-| Item | Chance | Qty |
-| --- | --- | --- |
-| Coins | 100% | 50,000–100,000 |
-| [Raw Shark](Fishing) | 100% | 100–200 |
-| [Dragon Bone](Prayer) | 100% | 50–100 |
-| [Coal](Mining) | 100% | 200–400 |
-| [Runite Ore](Mining) | 100% | 100–200 |
-| [Platinum Ore](Mining) | 100% | 50–100 |
-| [Water Rune](Runecrafting) | 100% | 200–400 |
-| [Trident Of The Seas](Equipment) | 0.5% | 1 |
-| [Kraken Tentacle](Equipment) | 0.5% | 1 |
-| [Amulet Of The Kraken](Equipment) | 0.5% | 1 |
-| [Ring Of The Seas](Equipment) | 0.5% | 1 |
-| [🦑 Baby Kraken](Pets) | 1% | 1 |
-
-
-## 🔥 Balrog, Ancient Flame of Udûn
-
-**Combat Level Required:** 100 | **HP:** 2,800 | **Duration:** 120 min
-
-An ancient demon of flame and shadow, awakened from its slumber deep beneath the earth.
-
-**Combat Stats:** Atk 100 | Str 94 | Def 100 | Atk Bonus +78 | Str Bonus +80
-
-**Defenses:** vs Melee 90 | vs Range 70 | vs Magic 60
-
-**XP Rewards:** Attack 10,000, Strength 10,000, Defense 10,000, Hitpoints 8,000, Magic 12,000, Ranged 5,000, Prayer 5,000
-
-| Item | Chance | Qty |
-| --- | --- | --- |
-| Coins | 100% | 100,000–250,000 |
-| [Dragon Bone](Prayer) | 100% | 100–200 |
-| [Coal](Mining) | 100% | 500–1000 |
-| [Runite Ore](Mining) | 100% | 200–400 |
-| [Platinum Ore](Mining) | 100% | 100–200 |
-| [Fire Rune](Runecrafting) | 100% | 500–1000 |
-| [Ancient Treasure](Fishing) | 100% | 5–10 |
-| [Balrog Whip](Equipment) | 0.3% | 1 |
-| [Flame Heart Amulet](Equipment) | 0.3% | 1 |
-| [Ring Of Flame](Equipment) | 0.3% | 1 |
-| [Balrog Wings](Equipment) | 0.2% | 1 |
-| [🔥 Baby Balrog](Pets) | 0.5% | 1 |
-
+<table class="footer-links">
+    <thead>
+        <tr>
+            <th colspan="2">Idle Fantasy Combat ⚔️</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th><a href="Dungeons">Dungeons</a></th>
+            <td><a href="farm">Farm</a>, <a href="imp_cavern">Imp Cavern</a>, <a href="goblin_cave">Goblin Cave</a>, <a href="spider_den">Spider Den</a>, <a href="bandit_camp">Bandit Camp</a>, <a href="undead_crypt">Undead Crypt</a>, <a href="shadow_den">Shadow Den</a>, <a href="fortress_ruins">Fortress Ruins</a>, <a href="drowned_temple">Drowned Temple</a>, <a href="collapsed_mine">Collapsed Mine</a>, <a href="ancient_forest_ruins">Ancient Forest Ruins</a>, <a href="orc_stronghold">Orc Stronghold</a>, <a href="volcanic_depths">Volcanic Depths</a>, <a href="dragon_lair">Dragon's Lair</a>, <a href="infernal_stronghold">Infernal Stronghold</a>, <a href="ancient_forge">Ancient Forge</a>, <a href="abyssal_ruins">Abyssal Ruins</a>, <a href="arcane_ruins">Arcane Ruins</a>, <a href="corrupted_sanctum">Corrupted Sanctum</a>, <a href="ancient_temple">Ancient Temple</a></td>
+        </tr>
+        <tr>
+            <th><a href="Bosses">Bosses</a></th>
+            <td><a href="king_black_dragon">King Black Dragon</a>, <a href="demon_lord">Demon Lord</a>, <a href="kraken">Kraken</a>, <a href="balrog">Balrog, Ancient Flame of Udûn</a></td>
+        </tr>
+        <tr>
+            <th><a href="Enemies">Enemies</a></th>
+            <td><a href="chicken">Chicken</a>, <a href="sheep">Sheep</a>, <a href="giant_rat">Giant Rat</a>, <a href="imp">Imp</a>, <a href="cow">Cow</a>, <a href="wild_dog">Wild Dog</a>, <a href="goblin">Goblin</a>, <a href="spider">Giant Spider</a>, <a href="skeleton">Skeleton</a>, <a href="zombie">Zombie</a>, <a href="mine_spider">Mine Spider</a>, <a href="rogue">Rogue</a>, <a href="dark_wizard">Dark Wizard</a>, <a href="bandit">Bandit</a>, <a href="sea_spirit">Sea Spirit</a>, <a href="cutpurse">Cutpurse</a>, <a href="drowned_cultist">Drowned Cultist</a>, <a href="guard">Guard</a>, <a href="cave_troll">Cave Troll</a>, <a href="corrupted_druid">Corrupted Druid</a>, <a href="cursed_fisherman">Cursed Fisherman</a>, <a href="forest_spirit">Forest Spirit</a>, <a href="orc_warrior">Orc Warrior</a>, <a href="knight">Knight</a>, <a href="vine_beast">Vine Beast</a>, <a href="hellhound">Hellhound</a>, <a href="rock_golem">Rock Golem</a>, <a href="abyssal_leech">Abyssal Leech</a>, <a href="troll">Mountain Troll</a>, <a href="dwarven_guardian">Dwarven Guardian</a>, <a href="corrupted_mage">Corrupted Mage</a>, <a href="forge_demon">Forge Demon</a>, <a href="demon">Lesser Demon</a>, <a href="void_guardian">Void Guardian</a>, <a href="shadow_beast">Shadow Beast</a>, <a href="arcane_construct">Arcane Construct</a>, <a href="iron_golem">Iron Golem</a>, <a href="deep_horror">Deep Horror</a>, <a href="twisted_treant">Twisted Treant</a>, <a href="lich">Lich</a>, <a href="dragon">Green Dragon</a>, <a href="fire_giant">Fire Giant</a>, <a href="ancient_guardian">Ancient Guardian</a></td>
+        </tr>
+        <tr>
+            <th>Miscellaneous</th>
+            <td><a href="Spells">Spells</a>, <a href="Slayer">Slayer</a></td>
+        </tr>
+    </tbody>
+</table>

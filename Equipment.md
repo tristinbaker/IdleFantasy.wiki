@@ -317,5 +317,5 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Dwarven Hoe | 0 | 0 | 0 | 1.75 | Farming 60 |
 | Iron Hoe | 0 | 0 | 0 | 0.25 | Farming 10 |
 | Mithril Hoe | 0 | 0 | 0 | 0.75 | Farming 35 |
-| Runite Hoe | 0 | 0 | 0 | 2.25 | Farming 65 |
+| Runite Hoe | 0 | 0 | 0 | 1.25 | Farming 65 |
 | Steel Hoe | 0 | 0 | 0 | 0.5 | Farming 20 |

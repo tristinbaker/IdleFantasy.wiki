@@ -1,0 +1,52 @@
+# Arcane Ruins
+
+**Recommended Level:** 55
+
+The functional underground chambers of a destroyed wizard's tower. Arcane constructs follow their last orders with no master left to countermand them. Corrupted mages drawn to the residual magic make the ruins doubly dangerous.
+
+## Enemies
+
+| Enemy | Weight | Spawn Chance |
+| --- | --- | --- |
+| [Arcane Construct](arcane_construct) | 4 | 40% |
+| [Corrupted Mage](corrupted_mage) | 3 | 30% |
+| [Void Guardian](void_guardian) | 3 | 30% |
+
+## Possible loot
+
+| Loot | Dropped By |
+| --- | --- |
+| [Adamantite Ore](Mining) | [Void Guardian](void_guardian) |
+| [Blood Rune](Runecrafting) | [Void Guardian](void_guardian) |
+| [Bones](Prayer) | [Corrupted Mage](corrupted_mage) |
+| [Chaos Rune](Runecrafting) | [Arcane Construct](arcane_construct), [Corrupted Mage](corrupted_mage) |
+| Coins | [Arcane Construct](arcane_construct), [Corrupted Mage](corrupted_mage), [Void Guardian](void_guardian) |
+| [Death Rune](Runecrafting) | [Arcane Construct](arcane_construct), [Void Guardian](void_guardian) |
+| [Magic Log](Woodcutting) | [Corrupted Mage](corrupted_mage) |
+| Nature Rune | [Corrupted Mage](corrupted_mage) |
+
+<table class="footer-links">
+    <thead>
+        <tr>
+            <th colspan="2">Idle Fantasy Combat ⚔️</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th><a href="Dungeons">Dungeons</a></th>
+            <td><a href="farm">Farm</a>, <a href="imp_cavern">Imp Cavern</a>, <a href="goblin_cave">Goblin Cave</a>, <a href="spider_den">Spider Den</a>, <a href="bandit_camp">Bandit Camp</a>, <a href="undead_crypt">Undead Crypt</a>, <a href="shadow_den">Shadow Den</a>, <a href="fortress_ruins">Fortress Ruins</a>, <a href="drowned_temple">Drowned Temple</a>, <a href="collapsed_mine">Collapsed Mine</a>, <a href="ancient_forest_ruins">Ancient Forest Ruins</a>, <a href="orc_stronghold">Orc Stronghold</a>, <a href="volcanic_depths">Volcanic Depths</a>, <a href="dragon_lair">Dragon's Lair</a>, <a href="infernal_stronghold">Infernal Stronghold</a>, <a href="ancient_forge">Ancient Forge</a>, <a href="abyssal_ruins">Abyssal Ruins</a>, <a href="arcane_ruins">Arcane Ruins</a>, <a href="corrupted_sanctum">Corrupted Sanctum</a>, <a href="ancient_temple">Ancient Temple</a></td>
+        </tr>
+        <tr>
+            <th><a href="Bosses">Bosses</a></th>
+            <td><a href="king_black_dragon">King Black Dragon</a>, <a href="demon_lord">Demon Lord</a>, <a href="kraken">Kraken</a>, <a href="balrog">Balrog, Ancient Flame of Udûn</a></td>
+        </tr>
+        <tr>
+            <th><a href="Enemies">Enemies</a></th>
+            <td><a href="chicken">Chicken</a>, <a href="sheep">Sheep</a>, <a href="giant_rat">Giant Rat</a>, <a href="imp">Imp</a>, <a href="cow">Cow</a>, <a href="wild_dog">Wild Dog</a>, <a href="goblin">Goblin</a>, <a href="spider">Giant Spider</a>, <a href="skeleton">Skeleton</a>, <a href="zombie">Zombie</a>, <a href="mine_spider">Mine Spider</a>, <a href="rogue">Rogue</a>, <a href="dark_wizard">Dark Wizard</a>, <a href="bandit">Bandit</a>, <a href="sea_spirit">Sea Spirit</a>, <a href="cutpurse">Cutpurse</a>, <a href="drowned_cultist">Drowned Cultist</a>, <a href="guard">Guard</a>, <a href="cave_troll">Cave Troll</a>, <a href="corrupted_druid">Corrupted Druid</a>, <a href="cursed_fisherman">Cursed Fisherman</a>, <a href="forest_spirit">Forest Spirit</a>, <a href="orc_warrior">Orc Warrior</a>, <a href="knight">Knight</a>, <a href="vine_beast">Vine Beast</a>, <a href="hellhound">Hellhound</a>, <a href="rock_golem">Rock Golem</a>, <a href="abyssal_leech">Abyssal Leech</a>, <a href="troll">Mountain Troll</a>, <a href="dwarven_guardian">Dwarven Guardian</a>, <a href="corrupted_mage">Corrupted Mage</a>, <a href="forge_demon">Forge Demon</a>, <a href="demon">Lesser Demon</a>, <a href="void_guardian">Void Guardian</a>, <a href="shadow_beast">Shadow Beast</a>, <a href="arcane_construct">Arcane Construct</a>, <a href="iron_golem">Iron Golem</a>, <a href="deep_horror">Deep Horror</a>, <a href="twisted_treant">Twisted Treant</a>, <a href="lich">Lich</a>, <a href="dragon">Green Dragon</a>, <a href="fire_giant">Fire Giant</a>, <a href="ancient_guardian">Ancient Guardian</a></td>
+        </tr>
+        <tr>
+            <th>Miscellaneous</th>
+            <td><a href="Spells">Spells</a>, <a href="Slayer">Slayer</a></td>
+        </tr>
+    </tbody>
+</table>

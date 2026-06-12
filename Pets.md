@@ -4,6 +4,7 @@ Pets are rare drops from dungeons and bosses. Each pet provides a permanent pass
 
 | Pet | Source | Bonus | Description |
 | --- | --- | --- | --- |
+| 🔥 Baby Balrog | Balrog raid (1/200 per player) | +5% Magic XP | A tiny demon of fire and shadow that enhances your magic. |
 | 🦑 Baby Kraken | Kraken raid (1/100 per player) | +5% Cooking XP | A tiny kraken that improves your cooking abilities. |
 | 🐉 Dragon Whelp | King Black Dragon raid (1/100 per player) | +5% Combat XP | A young dragon that boosts your combat prowess. |
 | 🌳 Ent | Woodcutting (1/1000 per session) | +10% Woodcutting XP | An ancient tree spirit that aids your woodcutting. |
