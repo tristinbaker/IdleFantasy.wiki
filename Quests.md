@@ -85,6 +85,10 @@ Quests are permanent objectives grouped by skill. Each chain must be completed i
 | Ranger Elite V | Complete Dragon Lair using only ranged combat | 75,000 coins, 100,000 XP |
 | Skeleton Slayer I | Defeat 35 Skeletons | 2,000 coins, 3,500 XP |
 | Skeleton Slayer II | Defeat 70 Skeletons | 4,000 coins, 7,000 XP, 1× Steel Scimitar |
+| Sovereign Slayer I | Defeat the Void Sovereign | 250,000 coins, 250,000 XP |
+| Sovereign Slayer II | Defeat the Void Sovereign 5 times | 600,000 coins, 800,000 XP |
+| Sovereign Slayer III | Defeat the Void Sovereign 25 times | 1,500,000 coins, 2,000,000 XP |
+| Sovereign Slayer IV | Defeat the Void Sovereign 50 times | 3,000,000 coins, 3,000,000 XP |
 | Spider Slayer I | Defeat 40 Giant Spiders | 1,200 coins, 2,000 XP |
 | Spider Slayer II | Defeat 80 Giant Spiders | 2,500 coins, 4,000 XP, 1× Iron Scimitar |
 | Treasure Hunter I | Collect 20 Spider Silk from combat | 2,000 coins, 3,000 XP |

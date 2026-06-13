@@ -75,6 +75,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Steel Sword | 16 | 14 | 0 | — | Attack 20 |
 | Steel Warhammer | 19 | 25 | 0 | — | Strength 20 |
 | Trident of the Seas | 55 | 0 | 15 | — | Magic 85 |
+| Void Reaver | 120 | 130 | 0 | — | Attack 90, Strength 90 |
 | Willow Shortbow | 20 | 0 | 0 | — | Ranged 20 |
 | Wooden Bow | 4 | 0 | 0 | — | — |
 | Yew Longbow | 58 | 0 | 0 | — | Ranged 50 |
@@ -96,6 +97,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Runite Full Helmet | 0 | 0 | 45 | — | Defense 50 |
 | Runite Med Helmet | 0 | 0 | 30 | — | Defense 50 |
 | Slayer Helm | 0 | 0 | 40 | — | Defense 45 |
+| Sovereign Crown | 8 | 5 | 80 | — | Defense 85 |
 | Steel Full Helmet | 0 | 0 | 16 | — | Defense 20 |
 | Steel Med Helmet | 0 | 0 | 11 | — | Defense 20 |
 
@@ -216,6 +218,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Ring of Wealth | 4 | 3 | 5 | — | — |
 | Ring of the Seas | 2 | 0 | 3 | — | Ranged 80 |
 | Seers' Ring | 2 | 0 | 2 | — | Magic 60 |
+| Shadow Signet | 8 | 14 | 5 | — | Attack 50 |
 | Silver Diamond Ring | 3 | 3 | 5 | — | — |
 | Silver Emerald Ring | 2 | 0 | 2 | — | — |
 | Silver Ring | 1 | 1 | 1 | — | — |
@@ -230,6 +233,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Amulet of Fury | 12 | 12 | 12 | — | Attack 60, Defense 50 |
 | Amulet of Strength | 6 | 10 | 2 | — | — |
 | Amulet of the Kraken | 4 | 0 | 7 | — | Magic 80 |
+| Amulet of the Void | 18 | 18 | 18 | — | Attack 80, Defense 80 |
 | Dragon Amulet | 14 | 15 | 10 | — | Attack 70 |
 | Flame Heart Amulet | 20 | 25 | 15 | — | Attack 75, Magic 75 |
 | Gold Diamond Necklace | 6 | 5 | 8 | — | — |

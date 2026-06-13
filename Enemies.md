@@ -21,11 +21,11 @@ All enemies found in dungeons, ordered by HP. More information about specific en
 | [Skeleton](skeleton) | 30 | 105 | Undead Crypt |
 | [Zombie](zombie) | 35 | 120 | Undead Crypt |
 | [Mine Spider](mine_spider) | 35 | 130 | Collapsed Mine |
-| [Rogue](rogue) | 38 | 144 | Bandit Camp, Shadow Den |
+| [Rogue](rogue) | 38 | 144 | Bandit Camp, Shadow Den, Rogue Sanctum |
 | [Dark Wizard](dark_wizard) | 40 | 195 | Undead Crypt, Shadow Den, Fortress Ruins |
 | [Bandit](bandit) | 45 | 165 | Bandit Camp |
 | [Sea Spirit](sea_spirit) | 45 | 160 | Drowned Temple |
-| [Cutpurse](cutpurse) | 48 | 200 | Shadow Den |
+| [Cutpurse](cutpurse) | 48 | 200 | Shadow Den, Rogue Sanctum |
 | [Drowned Cultist](drowned_cultist) | 50 | 175 | Drowned Temple |
 | [Guard](guard) | 55 | 210 | Fortress Ruins |
 | [Cave Troll](cave_troll) | 55 | 190 | Collapsed Mine |
@@ -35,6 +35,7 @@ All enemies found in dungeons, ordered by HP. More information about specific en
 | [Orc Warrior](orc_warrior) | 65 | 270 | Orc Stronghold |
 | [Knight](knight) | 70 | 360 | Fortress Ruins, Dragon's Lair |
 | [Vine Beast](vine_beast) | 70 | 245 | Ancient Forest Ruins |
+| [Assassin](assassin) | 75 | 550 | Rogue Sanctum |
 | [Hellhound](hellhound) | 80 | 420 | Volcanic Depths, Infernal Stronghold |
 | [Rock Golem](rock_golem) | 80 | 280 | Collapsed Mine |
 | [Abyssal Leech](abyssal_leech) | 90 | 380 | Abyssal Ruins |
@@ -52,7 +53,19 @@ All enemies found in dungeons, ordered by HP. More information about specific en
 | [Lich](lich) | 140 | 960 | Ancient Temple |
 | [Green Dragon](dragon) | 150 | 750 | Dragon's Lair, Ancient Temple |
 | [Fire Giant](fire_giant) | 160 | 870 | Infernal Stronghold |
+| [Shadow Assassin](shadow_assassin) | 160 | 900 | Guild of Shadows |
+| [Guild Master](guild_master) | 175 | 950 | Guild of Shadows |
+| [Vault Guardian](vault_guardian) | 195 | 1000 | Guild of Shadows |
 | [Ancient Guardian](ancient_guardian) | 200 | 1050 | Ancient Temple |
+| [Void Stalker](void_stalker) | 200 | 1200 | Void Rift |
+| [Chaos Elemental](chaos_elemental) | 240 | 1350 | Void Rift |
+| [Rift Guardian](rift_guardian) | 260 | 1400 | Void Rift |
+| [Glacial Mage](glacial_mage) | 260 | 1900 | Frozen Citadel |
+| [Frost Giant](frost_giant) | 300 | 1800 | Frozen Citadel |
+| [Void Archon](void_archon) | 320 | 2600 | Abyssal Throne |
+| [Ice Golem](ice_golem) | 350 | 2000 | Frozen Citadel |
+| [Abyssal Lord](abyssal_lord) | 350 | 2500 | Abyssal Throne |
+| [Eternal Sentinel](eternal_sentinel) | 400 | 2800 | Abyssal Throne |
 
 <table class="footer-links">
     <thead>
@@ -63,15 +76,15 @@ All enemies found in dungeons, ordered by HP. More information about specific en
     <tbody>
         <tr>
             <th><a href="Dungeons">Dungeons</a></th>
-            <td><a href="farm">Farm</a>, <a href="imp_cavern">Imp Cavern</a>, <a href="goblin_cave">Goblin Cave</a>, <a href="spider_den">Spider Den</a>, <a href="bandit_camp">Bandit Camp</a>, <a href="undead_crypt">Undead Crypt</a>, <a href="shadow_den">Shadow Den</a>, <a href="fortress_ruins">Fortress Ruins</a>, <a href="drowned_temple">Drowned Temple</a>, <a href="collapsed_mine">Collapsed Mine</a>, <a href="ancient_forest_ruins">Ancient Forest Ruins</a>, <a href="orc_stronghold">Orc Stronghold</a>, <a href="volcanic_depths">Volcanic Depths</a>, <a href="dragon_lair">Dragon's Lair</a>, <a href="infernal_stronghold">Infernal Stronghold</a>, <a href="ancient_forge">Ancient Forge</a>, <a href="abyssal_ruins">Abyssal Ruins</a>, <a href="arcane_ruins">Arcane Ruins</a>, <a href="corrupted_sanctum">Corrupted Sanctum</a>, <a href="ancient_temple">Ancient Temple</a></td>
+            <td><a href="farm">Farm</a>, <a href="imp_cavern">Imp Cavern</a>, <a href="goblin_cave">Goblin Cave</a>, <a href="spider_den">Spider Den</a>, <a href="bandit_camp">Bandit Camp</a>, <a href="undead_crypt">Undead Crypt</a>, <a href="shadow_den">Shadow Den</a>, <a href="fortress_ruins">Fortress Ruins</a>, <a href="drowned_temple">Drowned Temple</a>, <a href="collapsed_mine">Collapsed Mine</a>, <a href="ancient_forest_ruins">Ancient Forest Ruins</a>, <a href="orc_stronghold">Orc Stronghold</a>, <a href="rogue_sanctum">Rogue Sanctum</a>, <a href="volcanic_depths">Volcanic Depths</a>, <a href="dragon_lair">Dragon's Lair</a>, <a href="infernal_stronghold">Infernal Stronghold</a>, <a href="ancient_forge">Ancient Forge</a>, <a href="abyssal_ruins">Abyssal Ruins</a>, <a href="arcane_ruins">Arcane Ruins</a>, <a href="corrupted_sanctum">Corrupted Sanctum</a>, <a href="guild_of_shadows">Guild of Shadows</a>, <a href="ancient_temple">Ancient Temple</a>, <a href="void_rift">Void Rift</a>, <a href="frozen_citadel">Frozen Citadel</a>, <a href="abyssal_throne">Abyssal Throne</a></td>
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><a href="king_black_dragon">King Black Dragon</a>, <a href="demon_lord">Demon Lord</a>, <a href="kraken">Kraken</a>, <a href="balrog">Balrog, Ancient Flame of Udûn</a></td>
+            <td><a href="king_black_dragon">King Black Dragon</a>, <a href="demon_lord">Demon Lord</a>, <a href="kraken">Kraken</a>, <a href="balrog">Balrog, Ancient Flame of Udûn</a>, <a href="void_sovereign">The Void Sovereign</a></td>
         </tr>
         <tr>
             <th><a href="Enemies">Enemies</a></th>
-            <td><a href="chicken">Chicken</a>, <a href="sheep">Sheep</a>, <a href="giant_rat">Giant Rat</a>, <a href="imp">Imp</a>, <a href="cow">Cow</a>, <a href="wild_dog">Wild Dog</a>, <a href="goblin">Goblin</a>, <a href="spider">Giant Spider</a>, <a href="skeleton">Skeleton</a>, <a href="zombie">Zombie</a>, <a href="mine_spider">Mine Spider</a>, <a href="rogue">Rogue</a>, <a href="dark_wizard">Dark Wizard</a>, <a href="bandit">Bandit</a>, <a href="sea_spirit">Sea Spirit</a>, <a href="cutpurse">Cutpurse</a>, <a href="drowned_cultist">Drowned Cultist</a>, <a href="guard">Guard</a>, <a href="cave_troll">Cave Troll</a>, <a href="corrupted_druid">Corrupted Druid</a>, <a href="cursed_fisherman">Cursed Fisherman</a>, <a href="forest_spirit">Forest Spirit</a>, <a href="orc_warrior">Orc Warrior</a>, <a href="knight">Knight</a>, <a href="vine_beast">Vine Beast</a>, <a href="hellhound">Hellhound</a>, <a href="rock_golem">Rock Golem</a>, <a href="abyssal_leech">Abyssal Leech</a>, <a href="troll">Mountain Troll</a>, <a href="dwarven_guardian">Dwarven Guardian</a>, <a href="corrupted_mage">Corrupted Mage</a>, <a href="forge_demon">Forge Demon</a>, <a href="demon">Lesser Demon</a>, <a href="void_guardian">Void Guardian</a>, <a href="shadow_beast">Shadow Beast</a>, <a href="arcane_construct">Arcane Construct</a>, <a href="iron_golem">Iron Golem</a>, <a href="deep_horror">Deep Horror</a>, <a href="twisted_treant">Twisted Treant</a>, <a href="lich">Lich</a>, <a href="dragon">Green Dragon</a>, <a href="fire_giant">Fire Giant</a>, <a href="ancient_guardian">Ancient Guardian</a></td>
+            <td><a href="chicken">Chicken</a>, <a href="sheep">Sheep</a>, <a href="giant_rat">Giant Rat</a>, <a href="imp">Imp</a>, <a href="cow">Cow</a>, <a href="wild_dog">Wild Dog</a>, <a href="goblin">Goblin</a>, <a href="spider">Giant Spider</a>, <a href="skeleton">Skeleton</a>, <a href="zombie">Zombie</a>, <a href="mine_spider">Mine Spider</a>, <a href="rogue">Rogue</a>, <a href="dark_wizard">Dark Wizard</a>, <a href="bandit">Bandit</a>, <a href="sea_spirit">Sea Spirit</a>, <a href="cutpurse">Cutpurse</a>, <a href="drowned_cultist">Drowned Cultist</a>, <a href="guard">Guard</a>, <a href="cave_troll">Cave Troll</a>, <a href="corrupted_druid">Corrupted Druid</a>, <a href="cursed_fisherman">Cursed Fisherman</a>, <a href="forest_spirit">Forest Spirit</a>, <a href="orc_warrior">Orc Warrior</a>, <a href="knight">Knight</a>, <a href="vine_beast">Vine Beast</a>, <a href="assassin">Assassin</a>, <a href="hellhound">Hellhound</a>, <a href="rock_golem">Rock Golem</a>, <a href="abyssal_leech">Abyssal Leech</a>, <a href="troll">Mountain Troll</a>, <a href="dwarven_guardian">Dwarven Guardian</a>, <a href="corrupted_mage">Corrupted Mage</a>, <a href="forge_demon">Forge Demon</a>, <a href="demon">Lesser Demon</a>, <a href="void_guardian">Void Guardian</a>, <a href="shadow_beast">Shadow Beast</a>, <a href="arcane_construct">Arcane Construct</a>, <a href="iron_golem">Iron Golem</a>, <a href="deep_horror">Deep Horror</a>, <a href="twisted_treant">Twisted Treant</a>, <a href="lich">Lich</a>, <a href="dragon">Green Dragon</a>, <a href="fire_giant">Fire Giant</a>, <a href="shadow_assassin">Shadow Assassin</a>, <a href="guild_master">Guild Master</a>, <a href="vault_guardian">Vault Guardian</a>, <a href="ancient_guardian">Ancient Guardian</a>, <a href="void_stalker">Void Stalker</a>, <a href="chaos_elemental">Chaos Elemental</a>, <a href="rift_guardian">Rift Guardian</a>, <a href="glacial_mage">Glacial Mage</a>, <a href="frost_giant">Frost Giant</a>, <a href="void_archon">Void Archon</a>, <a href="ice_golem">Ice Golem</a>, <a href="abyssal_lord">Abyssal Lord</a>, <a href="eternal_sentinel">Eternal Sentinel</a></td>
         </tr>
         <tr>
             <th>Miscellaneous</th>

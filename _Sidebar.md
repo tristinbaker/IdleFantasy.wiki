@@ -45,5 +45,6 @@
 - [Game Corner](Game-Corner)
 
 ## Miscellaneous
+- [Expeditions](Expeditions)
 - [Pets](Pets)
 - [Quests](Quests)

@@ -55,6 +55,7 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 - [Game Corner](Game-Corner)
 
 ### Miscellaneous
+- [Expeditions](Expeditions)
 - [Pets](Pets)
 - [Quests](Quests)
 

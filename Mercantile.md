@@ -29,6 +29,8 @@ Explore skilling dungeons to uncover lore notes and unlock hidden combat dungeon
 | Abyssal Lagoon | Fishing | 40 | 72–627 | Abyssal Ruins |
 | Copper Caverns | Mining | 1 | 6–112 | Collapsed Mine |
 | Dwarven Depths | Mining | 40 | 80–671 | Ancient Forge |
+| Thieves' Den | Thieving | 1 | 6–112 | Rogue Sanctum |
+| Shadow Vault | Thieving | 40 | 80–671 | Guild Of Shadows |
 | Whispering Grove | Woodcutting | 1 | 6–116 | Ancient Forest Ruins |
 | Corrupted Canopy | Woodcutting | 40 | 77–803 | Corrupted Sanctum |
 
