@@ -52,7 +52,6 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 - [Workers](Workers)
 - [Guilds](Guilds)
 - [Buildings](Buildings)
-- [Game Corner](Game-Corner)
 
 ### Miscellaneous
 - [Expeditions](Expeditions)

@@ -212,7 +212,6 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Platinum Sapphire Ring | 3 | 0 | 4 | — | — |
 | Ring of Dragon's Might | 4 | 16 | 3 | — | Strength 70 |
 | Ring of Eternal Flame | 15 | 18 | 12 | — | Attack 75, Defense 70 |
-| Ring of Fortune | 20 | 24 | 16 | — | — |
 | Ring of Recoil | 2 | 2 | 4 | — | — |
 | Ring of Suffering | 5 | 2 | 18 | — | Defense 70 |
 | Ring of Wealth | 4 | 3 | 5 | — | — |
@@ -229,7 +228,6 @@ All wearable gear in Idle Fantasy, grouped by slot.
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
-| Amulet of Fortune | 25 | 32 | 20 | — | — |
 | Amulet of Fury | 12 | 12 | 12 | — | Attack 60, Defense 50 |
 | Amulet of Strength | 6 | 10 | 2 | — | — |
 | Amulet of the Kraken | 4 | 0 | 7 | — | Magic 80 |

@@ -42,7 +42,6 @@
 - [Workers](Workers)
 - [Guilds](Guilds)
 - [Buildings](Buildings)
-- [Game Corner](Game-Corner)
 
 ## Miscellaneous
 - [Expeditions](Expeditions)
