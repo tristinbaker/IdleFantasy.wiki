@@ -40,3 +40,4 @@ Equip a fishing rod to multiply how many fish you catch per session. Higher-tier
 | Dwarven Fishing Rod | 60 | 3.00× |
 | Abyssal Rod | 70 | 3.50× |
 | Runite Fishing Rod | 75 | 2.25× |
+| Divine Fishing Rod | 85 | 3.50× |

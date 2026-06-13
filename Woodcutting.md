@@ -27,3 +27,4 @@ Equip an axe to multiply how many logs you gather per session. Higher-tier axes 
 | Dwarven Axe | 60 | 2.75× |
 | Sanctum Axe | 70 | 3.25× |
 | Runite Axe | 75 | 2.25× |
+| Divine Axe | 85 | 3.25× |

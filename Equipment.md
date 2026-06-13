@@ -25,6 +25,8 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Bronze Scimitar | 5 | 7 | 0 | — | — |
 | Bronze Sword | 6 | 5 | 0 | — | — |
 | Bronze Warhammer | 7 | 9 | 0 | — | — |
+| Divine Greatblade | 70 | 88 | 0 | — | Strength 85 |
+| Divine Sword | 82 | 65 | 0 | — | Attack 85 |
 | Dragon Longsword | 68 | 50 | 0 | — | Attack 60 |
 | Dragon Scimitar | 47 | 65 | 0 | — | Attack 60 |
 | Dwarven Scimitar | 60 | 58 | 0 | — | Attack 60 |
@@ -89,6 +91,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Adamantite Med Helmet | 0 | 0 | 22 | — | Defense 40 |
 | Bronze Full Helmet | 0 | 0 | 6 | — | — |
 | Bronze Med Helmet | 0 | 0 | 4 | — | — |
+| Divine Helm | 0 | 0 | 73 | — | Defense 85 |
 | Dwarven Helm | 0 | 0 | 58 | — | Defense 60 |
 | Iron Full Helmet | 0 | 0 | 10 | — | Defense 10 |
 | Iron Med Helmet | 0 | 0 | 7 | — | Defense 10 |
@@ -110,6 +113,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Balrog Wings | 10 | 15 | 150 | — | Defense 80, Strength 75 |
 | Bronze Chainbody | 0 | 0 | 8 | — | — |
 | Bronze Platebody | 0 | 0 | 12 | — | — |
+| Divine Platebody | 0 | 0 | 150 | — | Defense 85 |
 | Dwarven Platebody | 0 | 0 | 120 | — | Defense 60 |
 | Iron Chainbody | 0 | 0 | 14 | — | Defense 10 |
 | Iron Platebody | 0 | 0 | 21 | — | Defense 10 |
@@ -129,6 +133,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Adamantite Plateskirt | 0 | 0 | 55 | — | Defense 40 |
 | Bronze Platelegs | 0 | 0 | 10 | — | — |
 | Bronze Plateskirt | 0 | 0 | 10 | — | — |
+| Divine Platelegs | 0 | 0 | 138 | — | Defense 85 |
 | Dwarven Platelegs | 0 | 0 | 110 | — | Defense 60 |
 | Iron Platelegs | 0 | 0 | 18 | — | Defense 10 |
 | Iron Plateskirt | 0 | 0 | 18 | — | Defense 10 |
@@ -146,6 +151,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | --- | --- | --- | --- | --- | --- |
 | Adamantite Boots | 0 | 0 | 27 | — | Defense 40 |
 | Bronze Boots | 0 | 0 | 5 | — | — |
+| Divine Boots | 0 | 0 | 63 | — | Defense 85 |
 | Dragon Boots | 0 | 0 | 55 | — | Defense 60 |
 | Dwarven Boots | 0 | 0 | 50 | — | Defense 60 |
 | Iron Boots | 0 | 0 | 9 | — | Defense 10 |
@@ -189,6 +195,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Smithing Cape | 0 | 0 | 5 | — | Smithing 99 |
 | Smithing Guild Cape | 0 | 0 | 5 | — | — |
 | Strength Cape | 0 | 5 | 5 | — | Strength 99 |
+| Thieves Guild Cape | 0 | 0 | 5 | — | — |
 | Warriors Guild Cape | 5 | 5 | 5 | — | — |
 | Woodcutting Cape | 0 | 0 | 5 | — | Woodcutting 99 |
 | Woodcutting Guild Cape | 0 | 0 | 5 | — | — |
@@ -260,6 +267,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Adamantite Square Shield | 0 | 0 | 38 | — | Defense 40 |
 | Bronze Kiteshield | 0 | 0 | 9 | — | — |
 | Bronze Square Shield | 0 | 0 | 7 | — | — |
+| Divine Shield | 0 | 0 | 85 | — | Defense 85 |
 | Dwarven Shield | 0 | 0 | 68 | — | Defense 60 |
 | Iron Kiteshield | 0 | 0 | 16 | — | Defense 10 |
 | Iron Square Shield | 0 | 0 | 12 | — | Defense 10 |
@@ -277,6 +285,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Adamantite Pickaxe | 0 | 0 | 0 | 2.0 | Mining 70 |
 | Bronze Pickaxe | 0 | 0 | 0 | 1.0 | Mining 1 |
 | Deep Iron Pickaxe | 0 | 0 | 0 | 2.5 | Mining 40 |
+| Divine Pickaxe | 0 | 0 | 0 | 3.25 | Mining 85 |
 | Dwarven Pickaxe | 0 | 0 | 0 | 2.75 | Mining 60 |
 | Forge Pickaxe | 0 | 0 | 0 | 3.25 | Mining 70 |
 | Iron Pickaxe | 0 | 0 | 0 | 1.25 | Mining 15 |
@@ -290,6 +299,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | --- | --- | --- | --- | --- | --- |
 | Adamantite Axe | 0 | 0 | 0 | 2.0 | Woodcutting 60 |
 | Bronze Axe | 0 | 0 | 0 | 1.0 | Woodcutting 1 |
+| Divine Axe | 0 | 0 | 0 | 3.25 | Woodcutting 85 |
 | Dwarven Axe | 0 | 0 | 0 | 2.75 | Woodcutting 60 |
 | Iron Axe | 0 | 0 | 0 | 1.25 | Woodcutting 15 |
 | Ironwood Axe | 0 | 0 | 0 | 2.5 | Woodcutting 40 |
@@ -306,6 +316,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Adamantite Fishing Rod | 0 | 0 | 0 | 2.0 | Fishing 60 |
 | Blessed Fishing Rod | 0 | 0 | 0 | 2.6 | Fishing 40 |
 | Bronze Fishing Rod | 0 | 0 | 0 | 1.0 | Fishing 1 |
+| Divine Fishing Rod | 0 | 0 | 0 | 3.5 | Fishing 85 |
 | Dwarven Fishing Rod | 0 | 0 | 0 | 3.0 | Fishing 60 |
 | Iron Fishing Rod | 0 | 0 | 0 | 1.25 | Fishing 15 |
 | Mithril Fishing Rod | 0 | 0 | 0 | 1.75 | Fishing 45 |

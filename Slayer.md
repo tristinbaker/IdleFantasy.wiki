@@ -24,6 +24,12 @@ Visit the **Slayer Master** in Town to receive a task. Complete it by killing th
 | [Demon](Enemies) | 60 | 10–25 | 110 |
 | [Dragon](Enemies) | 70 | 8–20 | 140 |
 | [Lich](Enemies) | 80 | 8–18 | 180 |
+| [Void Stalker](Enemies) | 85 | 8–18 | 210 |
+| [Frost Wyvern](Enemies) | 88 | 6–15 | 240 |
+| [Abyssal Guardian](Enemies) | 90 | 6–15 | 275 |
+| [Shadow Thief](Enemies) | 92 | 5–12 | 300 |
+| [Spectral Knight](Enemies) | 95 | 5–12 | 350 |
+| [Elder Lich](Enemies) | 99 | 3–8 | 450 |
 
 ## Points
 
