@@ -167,6 +167,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Agility Guild Cape | 0 | 0 | 5 | — | — |
 | Archers Guild Cape | 5 | 5 | 5 | — | — |
 | Attack Cape | 5 | 0 | 5 | — | Attack 99 |
+| Carnival Cape | 0 | 0 | 3 | — | — |
 | Cooking Cape | 0 | 0 | 5 | — | Cooking 99 |
 | Cooking Guild Cape | 0 | 0 | 5 | — | — |
 | Crafting Cape | 0 | 0 | 5 | — | Crafting 99 |
@@ -230,6 +231,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Silver Ring | 1 | 1 | 1 | — | — |
 | Silver Ruby Ring | 5 | 3 | 2 | — | — |
 | Silver Sapphire Ring | 1 | 0 | 2 | — | — |
+| Strongman's Sigil | 0 | 8 | 0 | — | Strength 30 |
 
 ## Necklaces
 
@@ -258,6 +260,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Silver Ruby Necklace | 6 | 4 | 3 | — | — |
 | Silver Sapphire Necklace | 2 | 0 | 3 | — | — |
 | Tormented Necklace | 3 | 0 | 5 | — | Magic 75 |
+| Trickster's Amulet | 5 | 0 | 5 | — | — |
 
 ## Shields
 

@@ -13,7 +13,7 @@ Brew potions from farming crops and dungeon reagents. Potions give flat combat s
 | Strength Brew | 20 | 2× [Corn](Farming) | Strength +3 | 30.0 |
 | Strength Potion | 26 | 1× [Corn](Farming), 1× Spider Silk | Strength +5 | 55.0 |
 | Ranging Potion | 30 | 1× [Corn](Farming), 1× Spider Fang | Ranged +5 | 60.0 |
-| Magic Potion | 38 | 1× [Magic Herb](Farming), 1× Magic Bean | Magic +5 | 75.0 |
+| Magic Potion | 38 | 1× [Magic Herb](Farming), 1× [Magic Bean](Farming) | Magic +5 | 75.0 |
 | Super Strength Potion | 48 | 1× [Dragon Fruit](Farming), 1× Rotten Flesh | Strength +8 | 105.0 |
 | Super Attack Potion | 56 | 2× [Golden Wheat](Farming) | Attack +8 | 125.0 |
 | Super Defense Potion | 66 | 1× [Spirit Herb](Farming), 1× [Troll Bone](Prayer) | Defense +8 | 145.0 |
