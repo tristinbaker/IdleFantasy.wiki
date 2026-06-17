@@ -8,12 +8,12 @@ Dispatch a merchant caravan along a trade route. Each route costs coins upfront 
 
 | Route | Level | Cost | XP / Min (range) | Coin Return (range) |
 | --- | --- | --- | --- | --- |
-| Local Market | 1 | 2,000 | 15–40 | 24–62 |
-| River Trading Post | 20 | 10,000 | 50–110 | 120–250 |
-| Eastern Caravan | 40 | 40,000 | 140–280 | 470–960 |
-| Northern Ports | 60 | 150,000 | 300–625 | 1,700–3,800 |
-| Merchant's Quarter | 80 | 500,000 | 750–1450 | 5,800–12,500 |
-| Grand Exchange | 99 | 2,000,000 | 2000–2750 | 23,000–40,000 |
+| Local Market | 1 | 2,000 | 15–40 | 10–78 |
+| River Trading Post | 20 | 10,000 | 50–110 | 75–300 |
+| Eastern Caravan | 40 | 40,000 | 140–280 | 295–1,150 |
+| Northern Ports | 60 | 150,000 | 300–625 | 950–4,600 |
+| Merchant's Quarter | 80 | 500,000 | 750–1450 | 3,700–15,100 |
+| Grand Exchange | 99 | 2,000,000 | 2000–2750 | 15,000–65,000 |
 
 > Coin returns shown are per-minute ranges across all level tiers for that route.
 
