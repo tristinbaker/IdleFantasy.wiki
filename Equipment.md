@@ -163,42 +163,42 @@ All wearable gear in Idle Fantasy, grouped by slot.
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
-| Agility Cape | 0 | 0 | 5 | — | Agility 99 |
+| Agility Cape | 0 | 0 | 5 | — | — |
 | Agility Guild Cape | 0 | 0 | 5 | — | — |
 | Archers Guild Cape | 5 | 5 | 5 | — | — |
-| Attack Cape | 5 | 0 | 5 | — | Attack 99 |
+| Attack Cape | 5 | 0 | 5 | — | — |
 | Carnival Cape | 0 | 0 | 3 | — | — |
-| Cooking Cape | 0 | 0 | 5 | — | Cooking 99 |
+| Cooking Cape | 0 | 0 | 5 | — | — |
 | Cooking Guild Cape | 0 | 0 | 5 | — | — |
-| Crafting Cape | 0 | 0 | 5 | — | Crafting 99 |
+| Crafting Cape | 0 | 0 | 5 | — | — |
 | Crafting Guild Cape | 0 | 0 | 5 | — | — |
-| Defense Cape | 0 | 0 | 15 | — | Defense 99 |
-| Farming Cape | 0 | 0 | 5 | — | Farming 99 |
+| Defense Cape | 0 | 0 | 15 | — | — |
+| Farming Cape | 0 | 0 | 5 | — | — |
 | Farming Guild Cape | 0 | 0 | 5 | — | — |
-| Firemaking Cape | 0 | 0 | 5 | — | Firemaking 99 |
+| Firemaking Cape | 0 | 0 | 5 | — | — |
 | Firemaking Guild Cape | 0 | 0 | 5 | — | — |
-| Fishing Cape | 0 | 0 | 5 | — | Fishing 99 |
+| Fishing Cape | 0 | 0 | 5 | — | — |
 | Fishing Guild Cape | 0 | 0 | 5 | — | — |
-| Fletching Cape | 0 | 0 | 5 | — | Fletching 99 |
+| Fletching Cape | 0 | 0 | 5 | — | — |
 | Fletching Guild Cape | 0 | 0 | 5 | — | — |
-| HP Cape | 0 | 0 | 5 | — | Hitpoints 99 |
+| HP Cape | 0 | 0 | 5 | — | — |
 | Herblore Guild Cape | 0 | 0 | 5 | — | — |
 | Mages Guild Cape | 5 | 5 | 5 | — | — |
-| Magic Cape | 0 | 0 | 5 | — | Magic 99 |
+| Magic Cape | 0 | 0 | 5 | — | — |
 | Merchants Guild Cape | 0 | 0 | 5 | — | — |
-| Mining Cape | 0 | 0 | 5 | — | Mining 99 |
+| Mining Cape | 0 | 0 | 5 | — | — |
 | Mining Guild Cape | 0 | 0 | 5 | — | — |
-| Prayer Cape | 0 | 0 | 5 | — | Prayer 99 |
+| Prayer Cape | 0 | 0 | 5 | — | — |
 | Prayer Guild Cape | 0 | 0 | 5 | — | — |
-| Ranged Cape | 0 | 0 | 5 | — | Ranged 99 |
-| Runecrafting Cape | 0 | 0 | 5 | — | Runecrafting 99 |
+| Ranged Cape | 0 | 0 | 5 | — | — |
+| Runecrafting Cape | 0 | 0 | 5 | — | — |
 | Runecrafting Guild Cape | 0 | 0 | 5 | — | — |
-| Smithing Cape | 0 | 0 | 5 | — | Smithing 99 |
+| Smithing Cape | 0 | 0 | 5 | — | — |
 | Smithing Guild Cape | 0 | 0 | 5 | — | — |
-| Strength Cape | 0 | 5 | 5 | — | Strength 99 |
+| Strength Cape | 0 | 5 | 5 | — | — |
 | Thieves Guild Cape | 0 | 0 | 5 | — | — |
 | Warriors Guild Cape | 5 | 5 | 5 | — | — |
-| Woodcutting Cape | 0 | 0 | 5 | — | Woodcutting 99 |
+| Woodcutting Cape | 0 | 0 | 5 | — | — |
 | Woodcutting Guild Cape | 0 | 0 | 5 | — | — |
 
 ## Rings

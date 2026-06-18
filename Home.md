@@ -10,6 +10,11 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 
 - [Home](Home)
 
+### Contributing
+- [Getting Started - Game Contributions](getting_started_game)
+- [Getting Started - Wiki Contributions](getting_started_wiki)
+- [Types of Wiki Pages](wiki_page_types)
+
 ### Skills
 - [Skills](Skills)
 
