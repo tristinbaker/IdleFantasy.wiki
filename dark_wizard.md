@@ -58,7 +58,7 @@ The Dark Wizard can be found in the following dungeons:
 
 | Dungeon | Combat Level | Spawn Chance |
 | --- | --- | --- |
-| [Undead Crypt](undead_crypt) | 12 | 10% |
+| [Undead Crypt](undead_crypt) | 12 | 18% |
 | [Shadow Den](shadow_den) | 15 | 30% |
 | [Fortress Ruins](fortress_ruins) | 18 | 20% |
 

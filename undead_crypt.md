@@ -8,9 +8,9 @@ An ancient burial ground where the dead refuse to rest. Beware the dark magic!
 
 | Enemy | Weight | Spawn Chance |
 | --- | --- | --- |
-| [Skeleton](skeleton) | 5 | 50% |
-| [Zombie](zombie) | 4 | 40% |
-| [Dark Wizard](dark_wizard) | 1 | 10% |
+| [Skeleton](skeleton) | 5 | 45% |
+| [Zombie](zombie) | 4 | 36% |
+| [Dark Wizard](dark_wizard) | 2 | 18% |
 
 ## Possible loot
 

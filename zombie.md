@@ -57,7 +57,7 @@ The Zombie can be found in the following dungeons:
 
 | Dungeon | Combat Level | Spawn Chance |
 | --- | --- | --- |
-| [Undead Crypt](undead_crypt) | 12 | 40% |
+| [Undead Crypt](undead_crypt) | 12 | 36% |
 
 <table class="footer-links">
     <thead>

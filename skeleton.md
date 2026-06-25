@@ -56,7 +56,7 @@ The Skeleton can be found in the following dungeons:
 
 | Dungeon | Combat Level | Spawn Chance |
 | --- | --- | --- |
-| [Undead Crypt](undead_crypt) | 12 | 50% |
+| [Undead Crypt](undead_crypt) | 12 | 45% |
 
 <table class="footer-links">
     <thead>
