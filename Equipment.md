@@ -77,7 +77,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Steel Sword | 16 | 14 | 0 | — | Attack 20 |
 | Steel Warhammer | 19 | 25 | 0 | — | Strength 20 |
 | Tower Crossbow | 0 | 0 | 0 | — | Ranged 70 |
-| Tower Sword | 28 | 22 | 0 | — | Attack 70 |
+| Tower Sword | 72 | 75 | 0 | — | Attack 70 |
 | Trident of the Seas | 55 | 0 | 15 | — | Magic 85 |
 | Void Reaver | 120 | 130 | 0 | — | Attack 90, Strength 90 |
 | Void Staff | 0 | 0 | 0 | — | Magic 75 |
@@ -106,7 +106,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Sovereign Crown | 8 | 5 | 80 | — | Defense 85 |
 | Steel Full Helmet | 0 | 0 | 16 | — | Defense 20 |
 | Steel Med Helmet | 0 | 0 | 11 | — | Defense 20 |
-| Tower Helm | 0 | 4 | 14 | — | Defense 60 |
+| Tower Helm | 0 | 8 | 82 | — | Defense 60 |
 
 ## Chestplates
 
@@ -128,7 +128,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Slayer Platebody | 0 | 0 | 80 | — | Defense 45 |
 | Steel Chainbody | 0 | 0 | 22 | — | Defense 20 |
 | Steel Platebody | 0 | 0 | 33 | — | Defense 20 |
-| Tower Plate | 0 | 0 | 28 | — | Defense 70 |
+| Tower Plate | 0 | 0 | 132 | — | Defense 70 |
 
 ## Legs
 
@@ -149,7 +149,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Slayer Platelegs | 0 | 0 | 65 | — | Defense 45 |
 | Steel Platelegs | 0 | 0 | 28 | — | Defense 20 |
 | Steel Plateskirt | 0 | 0 | 28 | — | Defense 20 |
-| Tower Greaves | 0 | 0 | 22 | — | Defense 70 |
+| Tower Greaves | 0 | 0 | 125 | — | Defense 70 |
 
 ## Boots
 
@@ -203,7 +203,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Smithing Guild Cape | 0 | 0 | 5 | — | — |
 | Strength Cape | 0 | 5 | 5 | — | — |
 | Thieves Guild Cape | 0 | 0 | 5 | — | — |
-| Tower Cape | 6 | 6 | 6 | — | Attack 70 |
+| Tower Cape | 14 | 14 | 14 | — | Attack 70 |
 | Warriors Guild Cape | 5 | 5 | 5 | — | — |
 | Woodcutting Cape | 0 | 0 | 5 | — | — |
 | Woodcutting Guild Cape | 0 | 0 | 5 | — | — |
@@ -239,7 +239,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Silver Ruby Ring | 5 | 3 | 2 | — | — |
 | Silver Sapphire Ring | 1 | 0 | 2 | — | — |
 | Strongman's Sigil | 0 | 8 | 0 | — | Strength 30 |
-| Tower Ring | 5 | 3 | 0 | — | Attack 30 |
+| Tower Ring | 6 | 6 | 0 | — | Attack 30 |
 
 ## Necklaces
 
@@ -268,7 +268,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Silver Ruby Necklace | 6 | 4 | 3 | — | — |
 | Silver Sapphire Necklace | 2 | 0 | 3 | — | — |
 | Tormented Necklace | 3 | 0 | 5 | — | Magic 75 |
-| Tower Amulet | 5 | 8 | 0 | — | Attack 50 |
+| Tower Amulet | 15 | 15 | 10 | — | Attack 50 |
 | Trickster's Amulet | 5 | 0 | 5 | — | — |
 
 ## Shields
@@ -289,7 +289,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Runite Square Shield | 0 | 0 | 52 | — | Defense 50 |
 | Steel Kiteshield | 0 | 0 | 25 | — | Defense 20 |
 | Steel Square Shield | 0 | 0 | 19 | — | Defense 20 |
-| Tower Shield | 0 | 0 | 18 | — | Defense 50 |
+| Tower Shield | 0 | 0 | 80 | — | Defense 50 |
 
 ## Pickaxes
 
