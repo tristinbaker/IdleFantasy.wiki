@@ -8,21 +8,23 @@ A fortress entombed beneath a glacier for a thousand years. Its halls are preser
 
 | Enemy | Weight | Spawn Chance |
 | --- | --- | --- |
-| [Frost Giant](frost_giant) | 4 | 40% |
-| [Ice Golem](ice_golem) | 3 | 30% |
-| [Glacial Mage](glacial_mage) | 3 | 30% |
+| [Frost Giant](frost_giant) | 4 | 33% |
+| [Ice Golem](ice_golem) | 3 | 25% |
+| [Glacial Mage](glacial_mage) | 3 | 25% |
+| [Frost Wyvern](frost_wyvern) | 2 | 17% |
 
 ## Possible loot
 
 | Loot | Dropped By |
 | --- | --- |
 | [Adamantite Ore](Mining) | [Ice Golem](ice_golem) |
-| [Blood Rune](Runecrafting) | [Frost Giant](frost_giant), [Glacial Mage](glacial_mage) |
-| Coins | [Frost Giant](frost_giant), [Ice Golem](ice_golem), [Glacial Mage](glacial_mage) |
+| [Big Bones](Prayer) | [Frost Wyvern](frost_wyvern) |
+| [Blood Rune](Runecrafting) | [Frost Giant](frost_giant), [Glacial Mage](glacial_mage), [Frost Wyvern](frost_wyvern) |
+| Coins | [Frost Giant](frost_giant), [Ice Golem](ice_golem), [Glacial Mage](glacial_mage), [Frost Wyvern](frost_wyvern) |
 | [Death Rune](Runecrafting) | [Glacial Mage](glacial_mage) |
-| Diamond | [Ice Golem](ice_golem), [Glacial Mage](glacial_mage) |
+| Diamond | [Ice Golem](ice_golem), [Glacial Mage](glacial_mage), [Frost Wyvern](frost_wyvern) |
 | [Ring Of Dragons Might](Equipment) | [Glacial Mage](glacial_mage) |
-| [Runite Ore](Mining) | [Frost Giant](frost_giant), [Ice Golem](ice_golem) |
+| [Runite Ore](Mining) | [Frost Giant](frost_giant), [Ice Golem](ice_golem), [Frost Wyvern](frost_wyvern) |
 
 <table class="footer-links">
     <thead>
@@ -41,7 +43,7 @@ A fortress entombed beneath a glacier for a thousand years. Its halls are preser
         </tr>
         <tr>
             <th><a href="Enemies">Enemies</a></th>
-            <td><a href="chicken">Chicken</a>, <a href="sheep">Sheep</a>, <a href="giant_rat">Giant Rat</a>, <a href="imp">Imp</a>, <a href="cow">Cow</a>, <a href="wild_dog">Wild Dog</a>, <a href="goblin">Goblin</a>, <a href="spider">Giant Spider</a>, <a href="skeleton">Skeleton</a>, <a href="zombie">Zombie</a>, <a href="mine_spider">Mine Spider</a>, <a href="rogue">Rogue</a>, <a href="dark_wizard">Dark Wizard</a>, <a href="bandit">Bandit</a>, <a href="sea_spirit">Sea Spirit</a>, <a href="cutpurse">Cutpurse</a>, <a href="drowned_cultist">Drowned Cultist</a>, <a href="guard">Guard</a>, <a href="cave_troll">Cave Troll</a>, <a href="corrupted_druid">Corrupted Druid</a>, <a href="cursed_fisherman">Cursed Fisherman</a>, <a href="forest_spirit">Forest Spirit</a>, <a href="orc_warrior">Orc Warrior</a>, <a href="knight">Knight</a>, <a href="vine_beast">Vine Beast</a>, <a href="storm_imp">Storm Imp</a>, <a href="assassin">Assassin</a>, <a href="hellhound">Hellhound</a>, <a href="rock_golem">Rock Golem</a>, <a href="abyssal_leech">Abyssal Leech</a>, <a href="troll">Mountain Troll</a>, <a href="dwarven_guardian">Dwarven Guardian</a>, <a href="corrupted_mage">Corrupted Mage</a>, <a href="sky_serpent">Sky Serpent</a>, <a href="forge_demon">Forge Demon</a>, <a href="demon">Lesser Demon</a>, <a href="void_guardian">Void Guardian</a>, <a href="shadow_beast">Shadow Beast</a>, <a href="arcane_construct">Arcane Construct</a>, <a href="iron_golem">Iron Golem</a>, <a href="deep_horror">Deep Horror</a>, <a href="twisted_treant">Twisted Treant</a>, <a href="lich">Lich</a>, <a href="dragon">Green Dragon</a>, <a href="fire_giant">Fire Giant</a>, <a href="shadow_assassin">Shadow Assassin</a>, <a href="guild_master">Guild Master</a>, <a href="cloud_giant">Cloud Giant</a>, <a href="vault_guardian">Vault Guardian</a>, <a href="ancient_guardian">Ancient Guardian</a>, <a href="void_stalker">Void Stalker</a>, <a href="chaos_elemental">Chaos Elemental</a>, <a href="rift_guardian">Rift Guardian</a>, <a href="glacial_mage">Glacial Mage</a>, <a href="frost_giant">Frost Giant</a>, <a href="void_archon">Void Archon</a>, <a href="ice_golem">Ice Golem</a>, <a href="abyssal_lord">Abyssal Lord</a>, <a href="eternal_sentinel">Eternal Sentinel</a></td>
+            <td><a href="chicken">Chicken</a>, <a href="sheep">Sheep</a>, <a href="giant_rat">Giant Rat</a>, <a href="imp">Imp</a>, <a href="cow">Cow</a>, <a href="wild_dog">Wild Dog</a>, <a href="goblin">Goblin</a>, <a href="spider">Giant Spider</a>, <a href="skeleton">Skeleton</a>, <a href="zombie">Zombie</a>, <a href="mine_spider">Mine Spider</a>, <a href="rogue">Rogue</a>, <a href="dark_wizard">Dark Wizard</a>, <a href="bandit">Bandit</a>, <a href="sea_spirit">Sea Spirit</a>, <a href="cutpurse">Cutpurse</a>, <a href="drowned_cultist">Drowned Cultist</a>, <a href="guard">Guard</a>, <a href="cave_troll">Cave Troll</a>, <a href="corrupted_druid">Corrupted Druid</a>, <a href="cursed_fisherman">Cursed Fisherman</a>, <a href="forest_spirit">Forest Spirit</a>, <a href="orc_warrior">Orc Warrior</a>, <a href="knight">Knight</a>, <a href="vine_beast">Vine Beast</a>, <a href="storm_imp">Storm Imp</a>, <a href="assassin">Assassin</a>, <a href="hellhound">Hellhound</a>, <a href="rock_golem">Rock Golem</a>, <a href="abyssal_leech">Abyssal Leech</a>, <a href="troll">Mountain Troll</a>, <a href="dwarven_guardian">Dwarven Guardian</a>, <a href="corrupted_mage">Corrupted Mage</a>, <a href="sky_serpent">Sky Serpent</a>, <a href="forge_demon">Forge Demon</a>, <a href="demon">Lesser Demon</a>, <a href="void_guardian">Void Guardian</a>, <a href="shadow_beast">Shadow Beast</a>, <a href="arcane_construct">Arcane Construct</a>, <a href="iron_golem">Iron Golem</a>, <a href="deep_horror">Deep Horror</a>, <a href="twisted_treant">Twisted Treant</a>, <a href="lich">Lich</a>, <a href="dragon">Green Dragon</a>, <a href="fire_giant">Fire Giant</a>, <a href="shadow_assassin">Shadow Assassin</a>, <a href="guild_master">Guild Master</a>, <a href="cloud_giant">Cloud Giant</a>, <a href="vault_guardian">Vault Guardian</a>, <a href="ancient_guardian">Ancient Guardian</a>, <a href="void_stalker">Void Stalker</a>, <a href="chaos_elemental">Chaos Elemental</a>, <a href="rift_guardian">Rift Guardian</a>, <a href="glacial_mage">Glacial Mage</a>, <a href="shadow_thief">Shadow Thief</a>, <a href="frost_wyvern">Frost Wyvern</a>, <a href="frost_giant">Frost Giant</a>, <a href="abyssal_guardian">Abyssal Guardian</a>, <a href="void_archon">Void Archon</a>, <a href="ice_golem">Ice Golem</a>, <a href="abyssal_lord">Abyssal Lord</a>, <a href="elder_lich">Elder Lich</a>, <a href="eternal_sentinel">Eternal Sentinel</a></td>
         </tr>
         <tr>
             <th>Miscellaneous</th>
