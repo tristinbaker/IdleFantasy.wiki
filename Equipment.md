@@ -191,6 +191,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Herblore Guild Cape | 0 | 0 | 5 | — | — |
 | Mages Guild Cape | 5 | 5 | 5 | — | — |
 | Magic Cape | 0 | 0 | 5 | — | — |
+| Mercantile Cape | 0 | 0 | 5 | — | — |
 | Merchants Guild Cape | 0 | 0 | 5 | — | — |
 | Mining Cape | 0 | 0 | 5 | — | — |
 | Mining Guild Cape | 0 | 0 | 5 | — | — |
