@@ -174,6 +174,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Archers Guild Cape | 5 | 5 | 5 | — | — |
 | Attack Cape | 5 | 0 | 5 | — | — |
 | Carnival Cape | 0 | 0 | 3 | — | — |
+| Construction Cape | 0 | 0 | 5 | — | — |
 | Cooking Cape | 0 | 0 | 5 | — | — |
 | Cooking Guild Cape | 0 | 0 | 5 | — | — |
 | Crafting Cape | 0 | 0 | 5 | — | — |
@@ -188,6 +189,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Fletching Cape | 0 | 0 | 5 | — | — |
 | Fletching Guild Cape | 0 | 0 | 5 | — | — |
 | HP Cape | 0 | 0 | 5 | — | — |
+| Herblore Cape | 0 | 0 | 5 | — | — |
 | Herblore Guild Cape | 0 | 0 | 5 | — | — |
 | Mages Guild Cape | 5 | 5 | 5 | — | — |
 | Magic Cape | 0 | 0 | 5 | — | — |
@@ -200,10 +202,12 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Ranged Cape | 0 | 0 | 5 | — | — |
 | Runecrafting Cape | 0 | 0 | 5 | — | — |
 | Runecrafting Guild Cape | 0 | 0 | 5 | — | — |
+| Slayer Cape | 0 | 0 | 5 | — | — |
 | Smithing Cape | 0 | 0 | 5 | — | — |
 | Smithing Guild Cape | 0 | 0 | 5 | — | — |
 | Strength Cape | 0 | 5 | 5 | — | — |
 | Thieves Guild Cape | 0 | 0 | 5 | — | — |
+| Thieving Cape | 0 | 0 | 5 | — | — |
 | Tower Cape | 14 | 14 | 14 | — | Attack 70 |
 | Warriors Guild Cape | 5 | 5 | 5 | — | — |
 | Woodcutting Cape | 0 | 0 | 5 | — | — |
