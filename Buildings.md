@@ -10,12 +10,12 @@ Buildings start at Tier 0 (no bonus) and can be upgraded to Tier 2 or 3. Higher 
 
 Increases the XP gained by both workers each session.
 
-| Tier | Construction Level | Coin Cost | Materials | Bonus |
+| Tier | Construction Level | Coin Cost | Materials | Bonuses |
 | --- | --- | --- | --- | --- |
 | 0 | — | — | — | No bonus |
-| 1 | 20 | 50,000 | 200x Plank, 100x Oak Plank, 500x Iron Nail | Worker XP x1.10 |
-| 2 | 45 | 250,000 | 500x Oak Plank, 200x Willow Plank, 1,500x Steel Nail | Worker XP x1.20 |
-| 3 | 70 | 1,000,000 | 1,000x Willow Plank, 1,000x Maple Plank, 3,000x Mithril Nail | Worker XP x1.30 |
+| 1 | 20 | 50,000 | 200× [Plank](Fletching), 100× [Oak Plank](Fletching), 500× [Iron Nail](Smithing) | +10% Worker XP Multiplier |
+| 2 | 45 | 250,000 | 500× [Oak Plank](Fletching), 200× [Willow Plank](Fletching), 1500× [Steel Nail](Smithing) | +20% Worker XP Multiplier |
+| 3 | 70 | 1,000,000 | 1000× [Willow Plank](Fletching), 1000× [Maple Plank](Fletching), 3000× [Mithril Nail](Smithing) | +30% Worker XP Multiplier |
 
 ---
 
@@ -23,12 +23,12 @@ Increases the XP gained by both workers each session.
 
 Reduces the quantity required for all guild quest targets.
 
-| Tier | Construction Level | Coin Cost | Materials | Bonus |
+| Tier | Construction Level | Coin Cost | Materials | Bonuses |
 | --- | --- | --- | --- | --- |
 | 0 | — | — | — | No bonus |
-| 1 | 25 | 75,000 | 300x Oak Plank, 600x Iron Nail | Quest req. -10% |
-| 2 | 50 | 350,000 | 600x Willow Plank, 1,500x Steel Nail | Quest req. -20% |
-| 3 | 75 | 1,500,000 | 1,500x Maple Plank, 500x Yew Plank, 3,000x Mithril Nail | Quest req. -30% |
+| 1 | 25 | 75,000 | 300× [Oak Plank](Fletching), 600× [Iron Nail](Smithing) | Quest req. -10% |
+| 2 | 50 | 350,000 | 600× [Willow Plank](Fletching), 1500× [Steel Nail](Smithing) | Quest req. -20% |
+| 3 | 75 | 1,500,000 | 1500× [Maple Plank](Fletching), 500× [Yew Plank](Fletching), 3000× [Mithril Nail](Smithing) | Quest req. -30% |
 
 ---
 
@@ -36,12 +36,12 @@ Reduces the quantity required for all guild quest targets.
 
 Extends the duration of the Prayer blessing activated from the [Prayer](Prayer) skill.
 
-| Tier | Construction Level | Coin Cost | Materials | Bonus |
+| Tier | Construction Level | Coin Cost | Materials | Bonuses |
 | --- | --- | --- | --- | --- |
 | 0 | — | — | — | No bonus |
-| 1 | 30 | 100,000 | 200x Oak Plank, 400x Carved Stone, 500x Steel Nail | Blessing 30h |
-| 2 | 55 | 500,000 | 500x Willow Plank, 600x Stone Block, 1,500x Steel Nail | Blessing 36h |
-| 3 | 80 | 2,000,000 | 800x Yew Plank, 1,000x Stone Block, 3,000x Mithril Nail | Blessing 48h |
+| 1 | 30 | 100,000 | 200× [Oak Plank](Fletching), 400× Carved Stone, 500× [Steel Nail](Smithing) | Blessing: 30h |
+| 2 | 55 | 500,000 | 500× [Willow Plank](Fletching), 600× Stone Block, 1500× [Steel Nail](Smithing) | Blessing: 36h |
+| 3 | 80 | 2,000,000 | 800× [Yew Plank](Fletching), 1000× Stone Block, 3000× [Mithril Nail](Smithing) | Blessing: 48h |
 
 ---
 
@@ -49,12 +49,12 @@ Extends the duration of the Prayer blessing activated from the [Prayer](Prayer) 
 
 Unlocks additional Carnival minigames, reduces minigame cooldowns, and increases idle ticket drop chance.
 
-| Tier | Construction Level | Coin Cost | Materials | Bonus |
+| Tier | Construction Level | Coin Cost | Materials | Bonuses |
 | --- | --- | --- | --- | --- |
 | 0 | — | — | — | No bonus |
-| 1 | 35 | 150,000 | 250x Oak Plank, 100x Willow Plank, 600x Steel Nail | Pick-a-Cup, 7.5 min cooldown, +5% idle tickets |
-| 2 | 55 | 600,000 | 600x Willow Plank, 200x Maple Plank, 1,500x Steel Nail | Higher or Lower, +10% idle tickets |
-| 3 | 75 | 1,500,000 | 800x Maple Plank, 400x Yew Plank, 2,500x Mithril Nail | 5 min cooldown, +15% idle tickets |
+| 1 | 35 | 150,000 | 250× [Oak Plank](Fletching), 100× [Willow Plank](Fletching), 600× [Steel Nail](Smithing) | Pick-a-Cup, 7.5 min cooldown, +5% idle ticket chance |
+| 2 | 55 | 600,000 | 600× [Willow Plank](Fletching), 200× [Maple Plank](Fletching), 1500× [Steel Nail](Smithing) | Higher or Lower, +10% idle ticket chance |
+| 3 | 75 | 1,500,000 | 800× [Maple Plank](Fletching), 400× [Yew Plank](Fletching), 2500× [Mithril Nail](Smithing) | 5 min cooldown, +15% idle ticket chance |
 
 ---
 
@@ -62,8 +62,8 @@ Unlocks additional Carnival minigames, reduces minigame cooldowns, and increases
 
 Grants extra [Farming](Farming) plots for growing crops.
 
-| Tier | Construction Level | Coin Cost | Materials | Bonus |
+| Tier | Construction Level | Coin Cost | Materials | Bonuses |
 | --- | --- | --- | --- | --- |
 | 0 | — | — | — | No bonus |
-| 1 | 30 | 80,000 | 100x Plank, 200x Oak Plank, 400x Iron Nail | +1 extra farm plot |
-| 2 | 55 | 400,000 | 400x Oak Plank, 200x Willow Plank, 1,000x Steel Nail | +2 extra farm plots |
+| 1 | 30 | 80,000 | 100× [Plank](Fletching), 200× [Oak Plank](Fletching), 400× [Iron Nail](Smithing) | +1 extra farming plot |
+| 2 | 55 | 400,000 | 400× [Oak Plank](Fletching), 200× [Willow Plank](Fletching), 1000× [Steel Nail](Smithing) | +2 extra farming plots |
