@@ -352,3 +352,47 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Mithril Hoe | 0 | 0 | 0 | 0.75 | Farming 35 |
 | Runite Hoe | 0 | 0 | 0 | 1.25 | Farming 65 |
 | Steel Hoe | 0 | 0 | 0 | 0.5 | Farming 20 |
+
+## Hammers
+
+| Item | Atk | Str | Def | Efficiency | Requirements |
+| --- | --- | --- | --- | --- | --- |
+| Adamantite Hammer | 0 | 0 | 0 | 2.0 | Smithing 70 |
+| Bronze Hammer | 0 | 0 | 0 | 1.0 | Smithing 1 |
+| Iron Hammer | 0 | 0 | 0 | 1.25 | Smithing 15 |
+| Mithril Hammer | 0 | 0 | 0 | 1.75 | Smithing 55 |
+| Runite Hammer | 0 | 0 | 0 | 2.25 | Smithing 85 |
+| Steel Hammer | 0 | 0 | 0 | 1.5 | Smithing 30 |
+
+## Tinderboxes
+
+| Item | Atk | Str | Def | Efficiency | Requirements |
+| --- | --- | --- | --- | --- | --- |
+| Adamantite Tinderbox | 0 | 0 | 0 | 2.0 | Firemaking 70 |
+| Bronze Tinderbox | 0 | 0 | 0 | 1.0 | Firemaking 1 |
+| Iron Tinderbox | 0 | 0 | 0 | 1.25 | Firemaking 15 |
+| Mithril Tinderbox | 0 | 0 | 0 | 1.75 | Firemaking 55 |
+| Runite Tinderbox | 0 | 0 | 0 | 2.25 | Firemaking 85 |
+| Steel Tinderbox | 0 | 0 | 0 | 1.5 | Firemaking 30 |
+
+## Grappling Hooks
+
+| Item | Atk | Str | Def | Efficiency | Requirements |
+| --- | --- | --- | --- | --- | --- |
+| Adamantite Grappling Hook | 0 | 0 | 0 | 2.0 | Agility 70 |
+| Bronze Grappling Hook | 0 | 0 | 0 | 1.0 | Agility 1 |
+| Iron Grappling Hook | 0 | 0 | 0 | 1.25 | Agility 15 |
+| Mithril Grappling Hook | 0 | 0 | 0 | 1.75 | Agility 55 |
+| Runite Grappling Hook | 0 | 0 | 0 | 2.25 | Agility 85 |
+| Steel Grappling Hook | 0 | 0 | 0 | 1.5 | Agility 30 |
+
+## Frying Pans
+
+| Item | Atk | Str | Def | Efficiency | Requirements |
+| --- | --- | --- | --- | --- | --- |
+| Adamantite Frying Pan | 0 | 0 | 0 | 2.0 | Cooking 70 |
+| Bronze Frying Pan | 0 | 0 | 0 | 1.0 | Cooking 1 |
+| Iron Frying Pan | 0 | 0 | 0 | 1.25 | Cooking 15 |
+| Mithril Frying Pan | 0 | 0 | 0 | 1.75 | Cooking 55 |
+| Runite Frying Pan | 0 | 0 | 0 | 2.25 | Cooking 85 |
+| Steel Frying Pan | 0 | 0 | 0 | 1.5 | Cooking 30 |

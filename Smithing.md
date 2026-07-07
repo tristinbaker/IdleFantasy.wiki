@@ -2,6 +2,65 @@
 
 Smelt ores into bars, then forge equipment. All smithing is done in sessions.
 
+## Armour
+
+| Item | Level | Materials | XP / Item |
+| --- | --- | --- | --- |
+| Bronze Med Helmet | 3 | 1× [Bronze Bar](Smithing) | 12.5 |
+| Bronze Boots | 4 | 1× [Bronze Bar](Smithing) | 12.5 |
+| Bronze Full Helmet | 7 | 2× [Bronze Bar](Smithing) | 25 |
+| Bronze Square Shield | 8 | 2× [Bronze Bar](Smithing) | 25 |
+| Bronze Chainbody | 11 | 3× [Bronze Bar](Smithing) | 37.5 |
+| Bronze Kiteshield | 12 | 3× [Bronze Bar](Smithing) | 37.5 |
+| Bronze Platelegs | 16 | 3× [Bronze Bar](Smithing) | 37.5 |
+| Bronze Plateskirt | 16 | 3× [Bronze Bar](Smithing) | 37.5 |
+| Iron Med Helmet | 18 | 1× [Iron Bar](Smithing) | 25 |
+| Bronze Platebody | 18 | 5× [Bronze Bar](Smithing) | 62.5 |
+| Iron Boots | 19 | 1× [Iron Bar](Smithing) | 25 |
+| Iron Full Helmet | 22 | 2× [Iron Bar](Smithing) | 50 |
+| Iron Square Shield | 23 | 2× [Iron Bar](Smithing) | 50 |
+| Iron Chainbody | 26 | 3× [Iron Bar](Smithing) | 75 |
+| Iron Kiteshield | 27 | 3× [Iron Bar](Smithing) | 75 |
+| Iron Platelegs | 31 | 3× [Iron Bar](Smithing) | 75 |
+| Iron Plateskirt | 31 | 3× [Iron Bar](Smithing) | 75 |
+| Steel Med Helmet | 33 | 1× [Steel Bar](Smithing) | 37.5 |
+| Iron Platebody | 33 | 5× [Iron Bar](Smithing) | 125 |
+| Steel Boots | 34 | 1× [Steel Bar](Smithing) | 37.5 |
+| Steel Full Helmet | 37 | 2× [Steel Bar](Smithing) | 75 |
+| Steel Square Shield | 38 | 2× [Steel Bar](Smithing) | 75 |
+| Steel Chainbody | 41 | 3× [Steel Bar](Smithing) | 112.5 |
+| Steel Kiteshield | 42 | 3× [Steel Bar](Smithing) | 112.5 |
+| Steel Platelegs | 46 | 3× [Steel Bar](Smithing) | 112.5 |
+| Steel Plateskirt | 46 | 3× [Steel Bar](Smithing) | 112.5 |
+| Steel Platebody | 48 | 5× [Steel Bar](Smithing) | 187.5 |
+| Mithril Med Helmet | 53 | 1× [Mithril Bar](Smithing) | 50.0 |
+| Mithril Boots | 54 | 1× [Mithril Bar](Smithing) | 50.0 |
+| Mithril Full Helmet | 57 | 2× [Mithril Bar](Smithing) | 115.0 |
+| Mithril Square Shield | 58 | 2× [Mithril Bar](Smithing) | 115.0 |
+| Mithril Chainbody | 61 | 3× [Mithril Bar](Smithing) | 232.5 |
+| Mithril Kiteshield | 62 | 3× [Mithril Bar](Smithing) | 232.5 |
+| Mithril Platelegs | 66 | 3× [Mithril Bar](Smithing) | 232.5 |
+| Mithril Plateskirt | 66 | 3× [Mithril Bar](Smithing) | 232.5 |
+| Mithril Platebody | 68 | 5× [Mithril Bar](Smithing) | 462.5 |
+| Adamantite Med Helmet | 73 | 1× [Adamantite Bar](Smithing) | 62.5 |
+| Adamantite Boots | 74 | 1× [Adamantite Bar](Smithing) | 62.5 |
+| Adamantite Full Helmet | 77 | 2× [Adamantite Bar](Smithing) | 143.8 |
+| Adamantite Square Shield | 78 | 2× [Adamantite Bar](Smithing) | 143.8 |
+| Adamantite Chainbody | 81 | 3× [Adamantite Bar](Smithing) | 290.6 |
+| Adamantite Kiteshield | 82 | 3× [Adamantite Bar](Smithing) | 290.6 |
+| Adamantite Platelegs | 86 | 3× [Adamantite Bar](Smithing) | 290.6 |
+| Adamantite Plateskirt | 86 | 3× [Adamantite Bar](Smithing) | 290.6 |
+| Runite Med Helmet | 88 | 1× [Runite Bar](Smithing) | 75.0 |
+| Adamantite Platebody | 88 | 5× [Adamantite Bar](Smithing) | 578.1 |
+| Runite Boots | 89 | 1× [Runite Bar](Smithing) | 75.0 |
+| Runite Full Helmet | 92 | 2× [Runite Bar](Smithing) | 172.5 |
+| Runite Square Shield | 93 | 2× [Runite Bar](Smithing) | 172.5 |
+| Runite Chainbody | 96 | 3× [Runite Bar](Smithing) | 348.8 |
+| Runite Kiteshield | 97 | 3× [Runite Bar](Smithing) | 348.8 |
+| Runite Platelegs | 99 | 3× [Runite Bar](Smithing) | 348.8 |
+| Runite Plateskirt | 99 | 3× [Runite Bar](Smithing) | 348.8 |
+| Runite Platebody | 99 | 5× [Runite Bar](Smithing) | 693.8 |
+
 ## Bars
 
 | Item | Level | Materials | XP / Item |
@@ -82,3 +141,50 @@ Smelt ores into bars, then forge equipment. All smithing is done in sessions.
 | Runite Axe | 85 | 2× [Runite Bar](Smithing) | 60 |
 | Runite Fishing Rod | 85 | 2× [Runite Bar](Smithing) | 60 |
 | Runite Hoe | 85 | 2× [Runite Bar](Smithing) | 60 |
+
+## Weapons
+
+| Item | Level | Materials | XP / Item |
+| --- | --- | --- | --- |
+| Bronze Dagger | 1 | 1× [Bronze Bar](Smithing) | 12.5 |
+| Bronze Sword | 4 | 1× [Bronze Bar](Smithing) | 12.5 |
+| Bronze Scimitar | 5 | 2× [Bronze Bar](Smithing) | 25 |
+| Bronze Longsword | 6 | 2× [Bronze Bar](Smithing) | 25 |
+| Bronze Warhammer | 9 | 3× [Bronze Bar](Smithing) | 37.5 |
+| Bronze Battleaxe | 10 | 3× [Bronze Bar](Smithing) | 37.5 |
+| Bronze 2H Sword | 14 | 3× [Bronze Bar](Smithing) | 37.5 |
+| Iron Dagger | 15 | 1× [Iron Bar](Smithing) | 25 |
+| Iron Sword | 19 | 1× [Iron Bar](Smithing) | 25 |
+| Iron Scimitar | 20 | 2× [Iron Bar](Smithing) | 50 |
+| Iron Longsword | 21 | 2× [Iron Bar](Smithing) | 50 |
+| Iron Warhammer | 24 | 3× [Iron Bar](Smithing) | 75 |
+| Iron Battleaxe | 25 | 3× [Iron Bar](Smithing) | 75 |
+| Iron 2H Sword | 29 | 3× [Iron Bar](Smithing) | 75 |
+| Steel Dagger | 30 | 1× [Steel Bar](Smithing) | 37.5 |
+| Steel Sword | 34 | 1× [Steel Bar](Smithing) | 37.5 |
+| Steel Scimitar | 35 | 2× [Steel Bar](Smithing) | 75 |
+| Steel Longsword | 36 | 2× [Steel Bar](Smithing) | 75 |
+| Steel Warhammer | 39 | 3× [Steel Bar](Smithing) | 112.5 |
+| Steel Battleaxe | 40 | 3× [Steel Bar](Smithing) | 112.5 |
+| Steel 2H Sword | 44 | 3× [Steel Bar](Smithing) | 112.5 |
+| Mithril Dagger | 50 | 1× [Mithril Bar](Smithing) | 50.0 |
+| Mithril Sword | 54 | 1× [Mithril Bar](Smithing) | 50.0 |
+| Mithril Scimitar | 55 | 2× [Mithril Bar](Smithing) | 115.0 |
+| Mithril Longsword | 56 | 2× [Mithril Bar](Smithing) | 115.0 |
+| Mithril Warhammer | 59 | 3× [Mithril Bar](Smithing) | 232.5 |
+| Mithril Battleaxe | 60 | 3× [Mithril Bar](Smithing) | 232.5 |
+| Mithril 2H Sword | 64 | 3× [Mithril Bar](Smithing) | 232.5 |
+| Adamantite Dagger | 70 | 1× [Adamantite Bar](Smithing) | 62.5 |
+| Adamantite Sword | 74 | 1× [Adamantite Bar](Smithing) | 62.5 |
+| Adamantite Scimitar | 75 | 2× [Adamantite Bar](Smithing) | 143.8 |
+| Adamantite Longsword | 76 | 2× [Adamantite Bar](Smithing) | 143.8 |
+| Adamantite Warhammer | 79 | 3× [Adamantite Bar](Smithing) | 290.6 |
+| Adamantite Battleaxe | 80 | 3× [Adamantite Bar](Smithing) | 290.6 |
+| Adamantite 2H Sword | 84 | 3× [Adamantite Bar](Smithing) | 290.6 |
+| Runite Dagger | 85 | 1× [Runite Bar](Smithing) | 75.0 |
+| Runite Sword | 89 | 1× [Runite Bar](Smithing) | 75.0 |
+| Runite Scimitar | 90 | 2× [Runite Bar](Smithing) | 172.5 |
+| Runite Longsword | 91 | 2× [Runite Bar](Smithing) | 172.5 |
+| Runite Warhammer | 94 | 3× [Runite Bar](Smithing) | 348.8 |
+| Runite Battleaxe | 95 | 3× [Runite Bar](Smithing) | 348.8 |
+| Runite 2H Sword | 99 | 3× [Runite Bar](Smithing) | 348.8 |
