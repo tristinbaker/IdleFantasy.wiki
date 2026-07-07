@@ -20,6 +20,7 @@ Pets are rare drops from dungeons and bosses. Each pet provides a permanent pass
 | 🗿 Rock Golem | Mining (1/1000 per session) | +10% Mining XP | A living rock formation that enhances your mining prowess. |
 | 🔮 Rune Sprite | Runecrafting (1/1000 per session) | +10% Runecrafting XP | A crystallised fragment of magical energy that escaped the Runecrafting altar. |
 | 🦊 Shadow Fox | Thieving (1/1000 per session) | +10% Thieving XP | A cunning fox that materialised from the shadows of a thousand pickpocket attempts. |
+| 🔥 Solstice Sprite | Sol Invictus raid (Sunspire Solstice event) | +5% Combat XP | A tiny ember spirit from the Sunspire Solstice event that boosts your combat prowess. |
 | 🗿 Stone Guardian | Infinite Tower milestone: Floor 100 | +5% Combat XP | An ancient stone golem that guards the tower's secrets. Boosts combat XP. |
 | 🌿 Tangleroot | Farming harvest (1/1000 per harvest) | +10% Farming XP | A magical plant creature that enhances your farming. |
 | 🪵 Timber Sprite | Construction (1/1000 per session) | +10% Construction XP | A wood spirit awakened from sawdust and lumber. It knows exactly where every nail should go. |

@@ -35,26 +35,50 @@ Smelt ores into bars, then forge equipment. All smithing is done in sessions.
 | Item | Level | Materials | XP / Item |
 | --- | --- | --- | --- |
 | Bronze Pickaxe | 1 | 2× [Bronze Bar](Smithing) | 10 |
+| Bronze Hammer | 1 | 2× [Bronze Bar](Smithing) | 10 |
+| Bronze Tinderbox | 1 | 2× [Bronze Bar](Smithing) | 10 |
+| Bronze Grappling Hook | 1 | 2× [Bronze Bar](Smithing) | 10 |
+| Bronze Frying Pan | 1 | 2× [Bronze Bar](Smithing) | 10 |
 | Bronze Axe | 1 | 2× [Bronze Bar](Smithing) | 10 |
 | Bronze Fishing Rod | 1 | 2× [Bronze Bar](Smithing) | 10 |
 | Bronze Hoe | 1 | 2× [Bronze Bar](Smithing) | 10 |
 | Iron Pickaxe | 15 | 2× [Iron Bar](Smithing) | 20 |
+| Iron Hammer | 15 | 2× [Iron Bar](Smithing) | 20 |
+| Iron Tinderbox | 15 | 2× [Iron Bar](Smithing) | 20 |
+| Iron Grappling Hook | 15 | 2× [Iron Bar](Smithing) | 20 |
+| Iron Frying Pan | 15 | 2× [Iron Bar](Smithing) | 20 |
 | Iron Axe | 15 | 2× [Iron Bar](Smithing) | 20 |
 | Iron Fishing Rod | 15 | 2× [Iron Bar](Smithing) | 20 |
 | Iron Hoe | 15 | 2× [Iron Bar](Smithing) | 20 |
 | Steel Pickaxe | 30 | 2× [Steel Bar](Smithing) | 30 |
+| Steel Hammer | 30 | 2× [Steel Bar](Smithing) | 30 |
+| Steel Tinderbox | 30 | 2× [Steel Bar](Smithing) | 30 |
+| Steel Grappling Hook | 30 | 2× [Steel Bar](Smithing) | 30 |
+| Steel Frying Pan | 30 | 2× [Steel Bar](Smithing) | 30 |
 | Steel Axe | 30 | 2× [Steel Bar](Smithing) | 30 |
 | Steel Fishing Rod | 30 | 2× [Steel Bar](Smithing) | 30 |
 | Steel Hoe | 30 | 2× [Steel Bar](Smithing) | 30 |
 | Mithril Pickaxe | 55 | 2× [Mithril Bar](Smithing) | 40 |
+| Mithril Hammer | 55 | 2× [Mithril Bar](Smithing) | 40 |
+| Mithril Tinderbox | 55 | 2× [Mithril Bar](Smithing) | 40 |
+| Mithril Grappling Hook | 55 | 2× [Mithril Bar](Smithing) | 40 |
+| Mithril Frying Pan | 55 | 2× [Mithril Bar](Smithing) | 40 |
 | Mithril Axe | 55 | 2× [Mithril Bar](Smithing) | 40 |
 | Mithril Fishing Rod | 55 | 2× [Mithril Bar](Smithing) | 40 |
 | Mithril Hoe | 55 | 2× [Mithril Bar](Smithing) | 40 |
 | Adamantite Pickaxe | 70 | 2× [Adamantite Bar](Smithing) | 50 |
+| Adamantite Hammer | 70 | 2× [Adamantite Bar](Smithing) | 50 |
+| Adamantite Tinderbox | 70 | 2× [Adamantite Bar](Smithing) | 50 |
+| Adamantite Grappling Hook | 70 | 2× [Adamantite Bar](Smithing) | 50 |
+| Adamantite Frying Pan | 70 | 2× [Adamantite Bar](Smithing) | 50 |
 | Adamantite Axe | 70 | 2× [Adamantite Bar](Smithing) | 50 |
 | Adamantite Fishing Rod | 70 | 2× [Adamantite Bar](Smithing) | 50 |
 | Adamantite Hoe | 70 | 2× [Adamantite Bar](Smithing) | 50 |
 | Runite Pickaxe | 85 | 2× [Runite Bar](Smithing) | 60 |
+| Runite Hammer | 85 | 2× [Runite Bar](Smithing) | 60 |
+| Runite Tinderbox | 85 | 2× [Runite Bar](Smithing) | 60 |
+| Runite Grappling Hook | 85 | 2× [Runite Bar](Smithing) | 60 |
+| Runite Frying Pan | 85 | 2× [Runite Bar](Smithing) | 60 |
 | Runite Axe | 85 | 2× [Runite Bar](Smithing) | 60 |
 | Runite Fishing Rod | 85 | 2× [Runite Bar](Smithing) | 60 |
 | Runite Hoe | 85 | 2× [Runite Bar](Smithing) | 60 |

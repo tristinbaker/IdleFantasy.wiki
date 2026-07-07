@@ -67,3 +67,16 @@ Grants extra [Farming](Farming) plots for growing crops.
 | 0 | — | — | — | No bonus |
 | 1 | 30 | 80,000 | 100× [Plank](Fletching), 200× [Oak Plank](Fletching), 400× [Iron Nail](Smithing) | +1 extra farming plot |
 | 2 | 55 | 400,000 | 400× [Oak Plank](Fletching), 200× [Willow Plank](Fletching), 1000× [Steel Nail](Smithing) | +2 extra farming plots |
+
+---
+
+## Queue Master
+
+No description provided
+
+| Tier | Construction Level | Coin Cost | Materials | Bonuses |
+| --- | --- | --- | --- | --- |
+| 0 | — | — | — | No bonus |
+| 1 | 40 | 200,000 | 300× [Oak Plank](Fletching), 100× [Willow Plank](Fletching), 800× [Steel Nail](Smithing) | +1 Queueslots |
+| 2 | 65 | 800,000 | 500× [Willow Plank](Fletching), 300× [Maple Plank](Fletching), 2000× [Mithril Nail](Smithing) | +2 Queueslots |
+| 3 | 90 | 3,000,000 | 1000× [Maple Plank](Fletching), 600× [Yew Plank](Fletching), 4000× [Mithril Nail](Smithing) | +3 Queueslots |
