@@ -52,3 +52,4 @@
 - [Expeditions](Expeditions)
 - [Pets](Pets)
 - [Quests](Quests)
+- [Titles](Titles)

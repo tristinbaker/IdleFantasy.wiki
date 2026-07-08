@@ -62,6 +62,7 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 - [Expeditions](Expeditions)
 - [Pets](Pets)
 - [Quests](Quests)
+- [Titles](Titles)
 
 ---
 *This wiki is auto-generated. To report errors, open an [issue](https://github.com/tristinbaker/IdleFantasy/issues).*
