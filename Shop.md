@@ -10,6 +10,7 @@ Raw materials for smithing and crafting
 | --- | --- | --- | --- |
 | Copper Ore | 5 | Unlimited | — |
 | Tin Ore | 5 | Unlimited | — |
+| Rune Essence | 5 | Unlimited | — |
 | Iron Ore | 15 | Unlimited | — |
 | Coal | 25 | Unlimited | — |
 | Silver Ore | 40 | Unlimited | — |
