@@ -188,3 +188,16 @@ Smelt ores into bars, then forge equipment. All smithing is done in sessions.
 | Runite Warhammer | 94 | 3× [Runite Bar](Smithing) | 348.8 |
 | Runite Battleaxe | 95 | 3× [Runite Bar](Smithing) | 348.8 |
 | Runite 2H Sword | 99 | 3× [Runite Bar](Smithing) | 348.8 |
+
+## Hammers
+
+Equip a hammer to multiply how many items you can smith per session. Higher-tier hammers require a higher Smithing level.
+
+| Tool | Level Required | Efficiency |
+| --- | --- | --- |
+| Bronze Hammer | 1 | 1.00× |
+| Iron Hammer | 15 | 1.25× |
+| Steel Hammer | 30 | 1.50× |
+| Mithril Hammer | 55 | 1.75× |
+| Adamantite Hammer | 70 | 2.00× |
+| Runite Hammer | 85 | 2.25× |

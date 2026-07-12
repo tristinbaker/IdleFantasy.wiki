@@ -23,3 +23,16 @@ Cook raw ingredients into food that restores HP in combat.
 | Manta Ray | 91 | [Raw Manta Ray](Fishing) | 216 | 22 |
 
 Cooked food is automatically used in dungeons via the **Equipped Food** system.
+
+## Frying Pans
+
+Equip a frying pan to multiply how many meals you can cook per session. Higher-tier frying pans require a higher Cooking level.
+
+| Tool | Level Required | Efficiency |
+| --- | --- | --- |
+| Bronze Frying Pan | 1 | 1.00× |
+| Iron Frying Pan | 15 | 1.25× |
+| Steel Frying Pan | 30 | 1.50× |
+| Mithril Frying Pan | 55 | 1.75× |
+| Adamantite Frying Pan | 70 | 2.00× |
+| Runite Frying Pan | 85 | 2.25× |

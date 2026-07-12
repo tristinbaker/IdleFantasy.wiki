@@ -11,3 +11,16 @@ Burn logs from your inventory to gain Firemaking XP. Each log burned produces **
 | Yew Log | 60 | 203 |
 | Magic Log | 75 | 303 |
 | Redwood Log | 90 | 455 |
+
+## Tinderboxes
+
+Equip a tinderbox to multiply how many logs you can burn per session. Higher-tier tinderboxes require a higher Firemaking level.
+
+| Tool | Level Required | Efficiency |
+| --- | --- | --- |
+| Bronze Tinderbox | 1 | 1.00× |
+| Iron Tinderbox | 15 | 1.25× |
+| Steel Tinderbox | 30 | 1.50× |
+| Mithril Tinderbox | 55 | 1.75× |
+| Adamantite Tinderbox | 70 | 2.00× |
+| Runite Tinderbox | 85 | 2.25× |

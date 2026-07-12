@@ -43,3 +43,16 @@ There are 15 courses. Success rate scales with how far your level exceeds the re
 | Transcendent Course | 90 | 1000 | ~1,800 | ~108,000 |
 
 > XP estimates assume ~90% success rate. At the exact level requirement success rate is 80%; it reaches 95% when your level is 8 above the requirement.
+
+## Grappling Hooks
+
+Equip a grappling hook to multiply how many laps you complete per session. Higher-tier grappling hooks require a higher Agility level.
+
+| Tool | Level Required | Efficiency |
+| --- | --- | --- |
+| Bronze Grappling Hook | 1 | 1.00× |
+| Iron Grappling Hook | 15 | 1.25× |
+| Steel Grappling Hook | 30 | 1.50× |
+| Mithril Grappling Hook | 55 | 1.75× |
+| Adamantite Grappling Hook | 70 | 2.00× |
+| Runite Grappling Hook | 85 | 2.25× |
