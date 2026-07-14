@@ -22,5 +22,7 @@ Equip a tinderbox to multiply how many logs you can burn per session. Higher-tie
 | Iron Tinderbox | 15 | 1.25× |
 | Steel Tinderbox | 30 | 1.50× |
 | Mithril Tinderbox | 55 | 1.75× |
+| Dwarven Tinderbox | 60 | 2.50× |
 | Adamantite Tinderbox | 70 | 2.00× |
 | Runite Tinderbox | 85 | 2.25× |
+| Divine Tinderbox | 85 | 3.00× |

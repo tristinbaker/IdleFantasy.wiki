@@ -35,6 +35,7 @@ Equip a hoe to increase your harvest yield. The bonus is applied on top of the b
 | Adamantite Hoe | 50 | +100% |
 | Dwarven Hoe | 60 | +175% |
 | Runite Hoe | 65 | +125% |
+| Divine Hoe | 85 | +100% |
 
 ## The Magic Bean
 

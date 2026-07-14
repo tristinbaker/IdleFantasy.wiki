@@ -303,7 +303,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Adamantite Pickaxe | 0 | 0 | 0 | 2.0 | Mining 70 |
 | Bronze Pickaxe | 0 | 0 | 0 | 1.0 | Mining 1 |
 | Deep Iron Pickaxe | 0 | 0 | 0 | 2.5 | Mining 40 |
-| Divine Pickaxe | 0 | 0 | 0 | 3.25 | Mining 85 |
+| Divine Pickaxe | 0 | 0 | 0 | 3.5 | Mining 85 |
 | Dwarven Pickaxe | 0 | 0 | 0 | 2.75 | Mining 60 |
 | Forge Pickaxe | 0 | 0 | 0 | 3.25 | Mining 70 |
 | Iron Pickaxe | 0 | 0 | 0 | 1.25 | Mining 15 |
@@ -317,7 +317,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | --- | --- | --- | --- | --- | --- |
 | Adamantite Axe | 0 | 0 | 0 | 2.0 | Woodcutting 60 |
 | Bronze Axe | 0 | 0 | 0 | 1.0 | Woodcutting 1 |
-| Divine Axe | 0 | 0 | 0 | 3.25 | Woodcutting 85 |
+| Divine Axe | 0 | 0 | 0 | 3.5 | Woodcutting 85 |
 | Dwarven Axe | 0 | 0 | 0 | 2.75 | Woodcutting 60 |
 | Iron Axe | 0 | 0 | 0 | 1.25 | Woodcutting 15 |
 | Ironwood Axe | 0 | 0 | 0 | 2.5 | Woodcutting 40 |
@@ -330,12 +330,12 @@ All wearable gear in Idle Fantasy, grouped by slot.
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
-| Abyssal Rod | 0 | 0 | 0 | 3.5 | Fishing 70 |
+| Abyssal Rod | 0 | 0 | 0 | 3.25 | Fishing 70 |
 | Adamantite Fishing Rod | 0 | 0 | 0 | 2.0 | Fishing 60 |
-| Blessed Fishing Rod | 0 | 0 | 0 | 2.6 | Fishing 40 |
+| Blessed Fishing Rod | 0 | 0 | 0 | 2.5 | Fishing 40 |
 | Bronze Fishing Rod | 0 | 0 | 0 | 1.0 | Fishing 1 |
 | Divine Fishing Rod | 0 | 0 | 0 | 3.5 | Fishing 85 |
-| Dwarven Fishing Rod | 0 | 0 | 0 | 3.0 | Fishing 60 |
+| Dwarven Fishing Rod | 0 | 0 | 0 | 2.75 | Fishing 60 |
 | Iron Fishing Rod | 0 | 0 | 0 | 1.25 | Fishing 15 |
 | Mithril Fishing Rod | 0 | 0 | 0 | 1.75 | Fishing 45 |
 | Runite Fishing Rod | 0 | 0 | 0 | 2.25 | Fishing 75 |
@@ -347,6 +347,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | --- | --- | --- | --- | --- | --- |
 | Adamantite Hoe | 0 | 0 | 0 | 1.0 | Farming 50 |
 | Bronze Hoe | 0 | 0 | 0 | — | — |
+| Divine Hoe | 0 | 0 | 0 | 1.0 | Farming 85 |
 | Dwarven Hoe | 0 | 0 | 0 | 1.75 | Farming 60 |
 | Iron Hoe | 0 | 0 | 0 | 0.25 | Farming 10 |
 | Mithril Hoe | 0 | 0 | 0 | 0.75 | Farming 35 |
@@ -359,6 +360,8 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | --- | --- | --- | --- | --- | --- |
 | Adamantite Hammer | 0 | 0 | 0 | 2.0 | Smithing 70 |
 | Bronze Hammer | 0 | 0 | 0 | 1.0 | Smithing 1 |
+| Divine Hammer | 0 | 0 | 0 | 3.0 | Smithing 85 |
+| Dwarven Hammer | 0 | 0 | 0 | 2.5 | Smithing 60 |
 | Iron Hammer | 0 | 0 | 0 | 1.25 | Smithing 15 |
 | Mithril Hammer | 0 | 0 | 0 | 1.75 | Smithing 55 |
 | Runite Hammer | 0 | 0 | 0 | 2.25 | Smithing 85 |
@@ -370,6 +373,8 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | --- | --- | --- | --- | --- | --- |
 | Adamantite Tinderbox | 0 | 0 | 0 | 2.0 | Firemaking 70 |
 | Bronze Tinderbox | 0 | 0 | 0 | 1.0 | Firemaking 1 |
+| Divine Tinderbox | 0 | 0 | 0 | 3.0 | Firemaking 85 |
+| Dwarven Tinderbox | 0 | 0 | 0 | 2.5 | Firemaking 60 |
 | Iron Tinderbox | 0 | 0 | 0 | 1.25 | Firemaking 15 |
 | Mithril Tinderbox | 0 | 0 | 0 | 1.75 | Firemaking 55 |
 | Runite Tinderbox | 0 | 0 | 0 | 2.25 | Firemaking 85 |
@@ -380,10 +385,14 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
 | Adamantite Grappling Hook | 0 | 0 | 0 | 2.0 | Agility 70 |
+| Arcane Grappling Hook | 0 | 0 | 0 | 3.0 | Agility 70 |
 | Bronze Grappling Hook | 0 | 0 | 0 | 1.0 | Agility 1 |
+| Divine Grappling Hook | 0 | 0 | 0 | 3.5 | Agility 85 |
+| Dwarven Grappling Hook | 0 | 0 | 0 | 2.75 | Agility 60 |
 | Iron Grappling Hook | 0 | 0 | 0 | 1.25 | Agility 15 |
 | Mithril Grappling Hook | 0 | 0 | 0 | 1.75 | Agility 55 |
 | Runite Grappling Hook | 0 | 0 | 0 | 2.25 | Agility 85 |
+| Shadow Grappling Hook | 0 | 0 | 0 | 2.5 | Agility 40 |
 | Steel Grappling Hook | 0 | 0 | 0 | 1.5 | Agility 30 |
 
 ## Frying Pans
@@ -392,6 +401,8 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | --- | --- | --- | --- | --- | --- |
 | Adamantite Frying Pan | 0 | 0 | 0 | 2.0 | Cooking 70 |
 | Bronze Frying Pan | 0 | 0 | 0 | 1.0 | Cooking 1 |
+| Divine Frying Pan | 0 | 0 | 0 | 3.0 | Cooking 85 |
+| Dwarven Frying Pan | 0 | 0 | 0 | 2.5 | Cooking 60 |
 | Iron Frying Pan | 0 | 0 | 0 | 1.25 | Cooking 15 |
 | Mithril Frying Pan | 0 | 0 | 0 | 1.75 | Cooking 55 |
 | Runite Frying Pan | 0 | 0 | 0 | 2.25 | Cooking 85 |

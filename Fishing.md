@@ -34,10 +34,10 @@ Equip a fishing rod to multiply how many fish you catch per session. Higher-tier
 | Bronze Fishing Rod | 1 | 1.00× |
 | Iron Fishing Rod | 15 | 1.25× |
 | Steel Fishing Rod | 30 | 1.50× |
-| Blessed Fishing Rod | 40 | 2.60× |
+| Blessed Fishing Rod | 40 | 2.50× |
 | Mithril Fishing Rod | 45 | 1.75× |
 | Adamantite Fishing Rod | 60 | 2.00× |
-| Dwarven Fishing Rod | 60 | 3.00× |
-| Abyssal Rod | 70 | 3.50× |
+| Dwarven Fishing Rod | 60 | 2.75× |
+| Abyssal Rod | 70 | 3.25× |
 | Runite Fishing Rod | 75 | 2.25× |
 | Divine Fishing Rod | 85 | 3.50× |

@@ -34,5 +34,7 @@ Equip a frying pan to multiply how many meals you can cook per session. Higher-t
 | Iron Frying Pan | 15 | 1.25× |
 | Steel Frying Pan | 30 | 1.50× |
 | Mithril Frying Pan | 55 | 1.75× |
+| Dwarven Frying Pan | 60 | 2.50× |
 | Adamantite Frying Pan | 70 | 2.00× |
 | Runite Frying Pan | 85 | 2.25× |
+| Divine Frying Pan | 85 | 3.00× |

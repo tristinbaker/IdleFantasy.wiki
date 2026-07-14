@@ -101,6 +101,7 @@ Smelt ores into bars, then forge equipment. All smithing is done in sessions.
 | Bronze Axe | 1 | 2× [Bronze Bar](Smithing) | 10 |
 | Bronze Fishing Rod | 1 | 2× [Bronze Bar](Smithing) | 10 |
 | Bronze Hoe | 1 | 2× [Bronze Bar](Smithing) | 10 |
+| Bronze Lockpick | 1 | 2× [Bronze Bar](Smithing) | 10 |
 | Iron Pickaxe | 15 | 2× [Iron Bar](Smithing) | 20 |
 | Iron Hammer | 15 | 2× [Iron Bar](Smithing) | 20 |
 | Iron Tinderbox | 15 | 2× [Iron Bar](Smithing) | 20 |
@@ -109,6 +110,7 @@ Smelt ores into bars, then forge equipment. All smithing is done in sessions.
 | Iron Axe | 15 | 2× [Iron Bar](Smithing) | 20 |
 | Iron Fishing Rod | 15 | 2× [Iron Bar](Smithing) | 20 |
 | Iron Hoe | 15 | 2× [Iron Bar](Smithing) | 20 |
+| Iron Lockpick | 15 | 2× [Iron Bar](Smithing) | 20 |
 | Steel Pickaxe | 30 | 2× [Steel Bar](Smithing) | 30 |
 | Steel Hammer | 30 | 2× [Steel Bar](Smithing) | 30 |
 | Steel Tinderbox | 30 | 2× [Steel Bar](Smithing) | 30 |
@@ -117,6 +119,7 @@ Smelt ores into bars, then forge equipment. All smithing is done in sessions.
 | Steel Axe | 30 | 2× [Steel Bar](Smithing) | 30 |
 | Steel Fishing Rod | 30 | 2× [Steel Bar](Smithing) | 30 |
 | Steel Hoe | 30 | 2× [Steel Bar](Smithing) | 30 |
+| Steel Lockpick | 30 | 2× [Steel Bar](Smithing) | 30 |
 | Mithril Pickaxe | 55 | 2× [Mithril Bar](Smithing) | 40 |
 | Mithril Hammer | 55 | 2× [Mithril Bar](Smithing) | 40 |
 | Mithril Tinderbox | 55 | 2× [Mithril Bar](Smithing) | 40 |
@@ -125,6 +128,7 @@ Smelt ores into bars, then forge equipment. All smithing is done in sessions.
 | Mithril Axe | 55 | 2× [Mithril Bar](Smithing) | 40 |
 | Mithril Fishing Rod | 55 | 2× [Mithril Bar](Smithing) | 40 |
 | Mithril Hoe | 55 | 2× [Mithril Bar](Smithing) | 40 |
+| Mithril Lockpick | 55 | 2× [Mithril Bar](Smithing) | 40 |
 | Adamantite Pickaxe | 70 | 2× [Adamantite Bar](Smithing) | 50 |
 | Adamantite Hammer | 70 | 2× [Adamantite Bar](Smithing) | 50 |
 | Adamantite Tinderbox | 70 | 2× [Adamantite Bar](Smithing) | 50 |
@@ -133,6 +137,7 @@ Smelt ores into bars, then forge equipment. All smithing is done in sessions.
 | Adamantite Axe | 70 | 2× [Adamantite Bar](Smithing) | 50 |
 | Adamantite Fishing Rod | 70 | 2× [Adamantite Bar](Smithing) | 50 |
 | Adamantite Hoe | 70 | 2× [Adamantite Bar](Smithing) | 50 |
+| Adamantite Lockpick | 70 | 2× [Adamantite Bar](Smithing) | 50 |
 | Runite Pickaxe | 85 | 2× [Runite Bar](Smithing) | 60 |
 | Runite Hammer | 85 | 2× [Runite Bar](Smithing) | 60 |
 | Runite Tinderbox | 85 | 2× [Runite Bar](Smithing) | 60 |
@@ -141,6 +146,7 @@ Smelt ores into bars, then forge equipment. All smithing is done in sessions.
 | Runite Axe | 85 | 2× [Runite Bar](Smithing) | 60 |
 | Runite Fishing Rod | 85 | 2× [Runite Bar](Smithing) | 60 |
 | Runite Hoe | 85 | 2× [Runite Bar](Smithing) | 60 |
+| Runite Lockpick | 85 | 2× [Runite Bar](Smithing) | 60 |
 
 ## Weapons
 
@@ -199,5 +205,7 @@ Equip a hammer to multiply how many items you can smith per session. Higher-tier
 | Iron Hammer | 15 | 1.25× |
 | Steel Hammer | 30 | 1.50× |
 | Mithril Hammer | 55 | 1.75× |
+| Dwarven Hammer | 60 | 2.50× |
 | Adamantite Hammer | 70 | 2.00× |
 | Runite Hammer | 85 | 2.25× |
+| Divine Hammer | 85 | 3.00× |

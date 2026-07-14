@@ -32,4 +32,4 @@ Equip a pickaxe to multiply how many ores you gather per session. Higher-tier pi
 | Adamantite Pickaxe | 70 | 2.00× |
 | Forge Pickaxe | 70 | 3.25× |
 | Runite Pickaxe | 85 | 2.25× |
-| Divine Pickaxe | 85 | 3.25× |
+| Divine Pickaxe | 85 | 3.50× |

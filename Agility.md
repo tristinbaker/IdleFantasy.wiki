@@ -53,6 +53,10 @@ Equip a grappling hook to multiply how many laps you complete per session. Highe
 | Bronze Grappling Hook | 1 | 1.00× |
 | Iron Grappling Hook | 15 | 1.25× |
 | Steel Grappling Hook | 30 | 1.50× |
+| Shadow Grappling Hook | 40 | 2.50× |
 | Mithril Grappling Hook | 55 | 1.75× |
+| Dwarven Grappling Hook | 60 | 2.75× |
 | Adamantite Grappling Hook | 70 | 2.00× |
+| Arcane Grappling Hook | 70 | 3.00× |
 | Runite Grappling Hook | 85 | 2.25× |
+| Divine Grappling Hook | 85 | 3.50× |
