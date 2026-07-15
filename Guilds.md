@@ -120,16 +120,16 @@ Each guild also offers a rotating daily quest. These refresh at 6 AM and award b
 
 | Quest | Guild Level | Target | Amount | Rewards |
 | --- | --- | --- | --- | --- |
-| First Laps | 0 | Agility | 3 | 1,000 coins, 3,000 XP, 250 rep, 60x Raw Trout, 50x Copper Ore |
-| Dedicated Runner | 1 | Agility | 6 | 2,500 coins, 6,000 XP, 500 rep, 60x Raw Salmon, 60x Iron Ore |
-| Endurance Run | 2 | Agility | 12 | 5,000 coins, 12,000 XP, 1,250 rep, 80x Raw Tuna, 80x Coal, 40x Oak Log |
-| Obstacle Expert | 3 | Agility | 20 | 8,000 coins, 20,000 XP, 2,500 rep, 60x Raw Lobster, 50x Mithril Ore |
-| Swift Feet | 4 | Agility | 35 | 15,000 coins, 35,000 XP, 5,500 rep, 60x Raw Swordfish, 40x Adamantite Ore |
-| Course Master | 5 | Agility | 55 | 25,000 coins, 55,000 XP, 10,000 rep, 60x Raw Monkfish, 30x Yew Log, 30x Gold Ore |
-| Elite Runner | 6 | Agility | 80 | 40,000 coins, 90,000 XP, 17,500 rep, 50x Raw Shark, 30x Platinum Ore, 20x Magic Log |
-| Relentless | 7 | Agility | 120 | 60,000 coins, 140,000 XP, 32,500 rep, 40x Raw Manta Ray, 30x Runite Ore |
-| Indomitable | 8 | Agility | 170 | 80,000 coins, 200,000 XP, 55,000 rep, 20x Raw Sea Turtle, 2x Diamond, 20x Redwood Log |
-| Master of Movement | 9 | Agility | 250 | 100,000 coins, 350,000 XP, 100,000 rep, 5x Diamond, 50x Runite Ore, 30x Raw Sea Turtle, 1x Agility Guild Cape |
+| First Laps | 0 | Beginner Course | 3 | 1,000 coins, 3,000 XP, 250 rep, 60x Raw Trout, 50x Copper Ore |
+| Dedicated Runner | 1 | Novice Course | 6 | 2,500 coins, 6,000 XP, 500 rep, 60x Raw Salmon, 60x Iron Ore |
+| Endurance Run | 2 | Apprentice Course | 12 | 5,000 coins, 12,000 XP, 1,250 rep, 80x Raw Tuna, 80x Coal, 40x Oak Log |
+| Obstacle Expert | 3 | Intermediate Course | 20 | 8,000 coins, 20,000 XP, 2,500 rep, 60x Raw Lobster, 50x Mithril Ore |
+| Swift Feet | 4 | Advanced Course | 35 | 15,000 coins, 35,000 XP, 5,500 rep, 60x Raw Swordfish, 40x Adamantite Ore |
+| Course Master | 5 | Expert Course | 55 | 25,000 coins, 55,000 XP, 10,000 rep, 60x Raw Monkfish, 30x Yew Log, 30x Gold Ore |
+| Elite Runner | 6 | Elite Course | 80 | 40,000 coins, 90,000 XP, 17,500 rep, 50x Raw Shark, 30x Platinum Ore, 20x Magic Log |
+| Relentless | 7 | Master Course | 120 | 60,000 coins, 140,000 XP, 32,500 rep, 40x Raw Manta Ray, 30x Runite Ore |
+| Indomitable | 8 | Veteran Course | 170 | 80,000 coins, 200,000 XP, 55,000 rep, 20x Raw Sea Turtle, 2x Diamond, 20x Redwood Log |
+| Master of Movement | 9 | Champion Course | 250 | 100,000 coins, 350,000 XP, 100,000 rep, 5x Diamond, 50x Runite Ore, 30x Raw Sea Turtle, 1x Agility Guild Cape |
 
 
 ## Smithing
@@ -296,14 +296,14 @@ Each guild also offers a rotating daily quest. These refresh at 6 AM and award b
 
 | Quest | Guild Level | Target | Amount | Rewards |
 | --- | --- | --- | --- | --- |
-| First Trade | 0 |  | 1 | 3,000 coins, 5,000 XP, 250 rep |
-| Budding Merchant | 1 |  | 5 | 10,000 coins, 15,000 XP, 500 rep |
-| River Trader | 2 |  | 10 | 25,000 coins, 40,000 XP, 1,250 rep |
-| Caravan Master | 3 |  | 20 | 60,000 coins, 90,000 XP, 2,500 rep |
-| Port Authority | 4 |  | 40 | 150,000 coins, 200,000 XP, 5,500 rep |
-| Merchant Prince | 5 |  | 75 | 400,000 coins, 500,000 XP, 10,000 rep |
-| Trade Baron | 6 |  | 120 | 800,000 coins, 1,000,000 XP, 17,500 rep |
-| Grand Merchant | 7 |  | 200 | 2,000,000 coins, 2,500,000 XP, 32,500 rep |
-| Legendary Trader | 8 |  | 350 | 5,000,000 coins, 6,000,000 XP, 55,000 rep |
-| Exchange Master | 9 |  | 500 | 10,000,000 coins, 12,000,000 XP, 100,000 rep, 1x Mercantile Guild Cape |
+| First Trade | 0 | Local Market | 1 | 3,000 coins, 5,000 XP, 250 rep |
+| Budding Merchant | 1 | River Trading Post | 5 | 10,000 coins, 15,000 XP, 500 rep |
+| River Trader | 2 | River Trading Post | 10 | 25,000 coins, 40,000 XP, 1,250 rep |
+| Caravan Master | 3 | Eastern Caravan | 20 | 60,000 coins, 90,000 XP, 2,500 rep |
+| Port Authority | 4 | Eastern Caravan | 40 | 150,000 coins, 200,000 XP, 5,500 rep |
+| Merchant Prince | 5 | Northern Ports | 75 | 400,000 coins, 500,000 XP, 10,000 rep |
+| Trade Baron | 6 | Northern Ports | 120 | 800,000 coins, 1,000,000 XP, 17,500 rep |
+| Grand Merchant | 7 | Merchants Quarter | 200 | 2,000,000 coins, 2,500,000 XP, 32,500 rep |
+| Legendary Trader | 8 | Merchants Quarter | 350 | 5,000,000 coins, 6,000,000 XP, 55,000 rep |
+| Exchange Master | 9 | Grand Exchange | 500 | 10,000,000 coins, 12,000,000 XP, 100,000 rep, 1x Mercantile Guild Cape |
 
