@@ -13,7 +13,6 @@
 - [Fishing](Fishing)
 - [Woodcutting](Woodcutting)
 - [Farming](Farming)
-- [Agility](Agility)
 - [Thieving](Thieving)
 
 ### Crafting
@@ -29,6 +28,7 @@
 ### Support
 - [Prayer](Prayer)
 - [Mercantile](Mercantile)
+- [Agility](Agility)
 
 ### Combat
 - [Slayer](Slayer)
@@ -37,6 +37,7 @@
 - [Equipment](Equipment)
 
 ## Combat
+- [Combat](Combat)
 - [Bosses](Bosses)
 - [Dungeons](Dungeons)
 - [Enemies](Enemies)
@@ -47,9 +48,11 @@
 - [Workers](Workers)
 - [Guilds](Guilds)
 - [Buildings](Buildings)
+- [Carnival](Carnival)
 
 ## Miscellaneous
 - [Expeditions](Expeditions)
 - [Pets](Pets)
 - [Quests](Quests)
 - [Titles](Titles)
+- [Seasonal Events](SeasonalEvents)

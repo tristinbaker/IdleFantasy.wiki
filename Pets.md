@@ -16,7 +16,7 @@ Pets are rare drops from dungeons and bosses. Each pet provides a permanent pass
 | 🧚 Graceling Sprite | Agility (1/1000 per session) | +10% Agility XP | A nimble fairy born from thousands of laps run in silence. Guides your feet with uncanny grace. |
 | 🌿 Herb Wisp | Herblore (1/1000 per session) | +10% Herblore XP | A spirit born from the vapour of a thousand brewed potions. Its presence sharpens the mind. |
 | 😈 Imp Pet | Demon Lord raid (1/100 per kill) | +5% Prayer XP | A mischievous imp that enhances your prayer training. |
-| 🤹 Juggling Imp | Carnival prize shop (2,000 tickets) | +3% All XP | A mischievous imp that juggles your worries away. Boosts all skill XP by 3%. |
+| 🤹 Juggling Imp | Carnival prize shop (4,000 tickets) | +3% All XP | A mischievous imp that juggles your worries away. Boosts all skill XP by 3%. |
 | 🗿 Rock Golem | Mining (1/1000 per session) | +10% Mining XP | A living rock formation that enhances your mining prowess. |
 | 🔮 Rune Sprite | Runecrafting (1/1000 per session) | +10% Runecrafting XP | A crystallised fragment of magical energy that escaped the Runecrafting altar. |
 | 🦊 Shadow Fox | Thieving (1/1000 per session) | +10% Thieving XP | A cunning fox that materialised from the shadows of a thousand pickpocket attempts. |

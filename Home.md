@@ -23,7 +23,6 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 - [Fishing](Fishing)
 - [Woodcutting](Woodcutting)
 - [Farming](Farming)
-- [Agility](Agility)
 - [Thieving](Thieving)
 
 #### Crafting
@@ -39,6 +38,7 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 #### Support
 - [Prayer](Prayer)
 - [Mercantile](Mercantile)
+- [Agility](Agility)
 
 #### Combat
 - [Slayer](Slayer)
@@ -47,6 +47,7 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 - [Equipment](Equipment)
 
 ### Combat
+- [Combat](Combat)
 - [Bosses](Bosses)
 - [Dungeons](Dungeons)
 - [Enemies](Enemies)
@@ -57,12 +58,14 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 - [Workers](Workers)
 - [Guilds](Guilds)
 - [Buildings](Buildings)
+- [Carnival](Carnival)
 
 ### Miscellaneous
 - [Expeditions](Expeditions)
 - [Pets](Pets)
 - [Quests](Quests)
 - [Titles](Titles)
+- [Seasonal Events](SeasonalEvents)
 
 ---
 *This wiki is auto-generated. To report errors, open an [issue](https://github.com/tristinbaker/IdleFantasy/issues).*
