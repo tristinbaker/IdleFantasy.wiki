@@ -1,4 +1,4 @@
-# Smithing
+# <img src='image_5.png' alt='' class='text'> Smithing
 
 Smelt ores into bars, then forge equipment. All smithing is done in sessions.
 

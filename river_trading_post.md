@@ -2,7 +2,7 @@
 
 | Minimum level | Coin cost |
 |---------------|-----------|
-| 20   | 10000    |
+| 20   | 10,000    |
 
 Move goods along the river trade route. Profits are unpredictable but often worthwhile.
 
@@ -12,9 +12,9 @@ The XP you receive doing the River Trading Post trading route depends on your me
 
 | Mercantile Level | XP range | Average xp |
 | --- | --- | --- |
-| 20-30 | 50-80 | 65 |
-| 30-40 | 60-95 | 77 |
-| >40 | 70-110 | 90 |
+| 20-30 | 3,000-4,800 | 3,900 |
+| 30-40 | 3,600-5,700 | 4,650 |
+| >40 | 4,200-6,600 | 5,400 |
 
 ## Coin returns
 
@@ -22,6 +22,6 @@ Like XP, the coins you receive depends on your mercantile level and are shown in
 
 | Mercantile Level | Coin range | Average coins |
 | --- | --- | --- |
-| 20-30 | 75-255 | 165 |
-| 30-40 | 88-278 | 183 |
-| >40 | 100-300 | 200 |
+| 20-30 | 4,500-15,300 | 9,900 |
+| 30-40 | 5,280-16,680 | 10,980 |
+| >40 | 6,000-18,000 | 12,000 |

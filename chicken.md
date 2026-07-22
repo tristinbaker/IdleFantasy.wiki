@@ -79,7 +79,7 @@ The Chicken can be found in the following dungeons:
         </tr>
         <tr>
             <th>Miscellaneous</th>
-            <td><a href="Spells">Spells</a>, <a href="Slayer">Slayer</a></td>
+            <td><a href="Combat">Combat</a>, <a href="Spells">Spells</a>, <a href="Slayer">Slayer</a></td>
         </tr>
     </tbody>
 </table>

@@ -1,4 +1,4 @@
-# Cooking
+# <img src='image_6.png' alt='' class='text'> Cooking
 
 Cook raw ingredients into food that restores HP in combat.
 

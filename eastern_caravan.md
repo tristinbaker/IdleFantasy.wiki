@@ -2,7 +2,7 @@
 
 | Minimum level | Coin cost |
 |---------------|-----------|
-| 40   | 40000    |
+| 40   | 40,000    |
 
 Join a merchant caravan heading east. The long journey pays well when the deal goes through.
 
@@ -12,9 +12,9 @@ The XP you receive doing the Eastern Caravan trading route depends on your merca
 
 | Mercantile Level | XP range | Average xp |
 | --- | --- | --- |
-| 40-50 | 140-215 | 177 |
-| 50-60 | 165-245 | 205 |
-| >60 | 195-280 | 237 |
+| 40-50 | 8,400-12,900 | 10,650 |
+| 50-60 | 9,900-14,700 | 12,300 |
+| >60 | 11,700-16,800 | 14,250 |
 
 ## Coin returns
 
@@ -22,6 +22,6 @@ Like XP, the coins you receive depends on your mercantile level and are shown in
 
 | Mercantile Level | Coin range | Average coins |
 | --- | --- | --- |
-| 40-50 | 295-995 | 645 |
-| 50-60 | 350-1070 | 710 |
-| >60 | 400-1150 | 775 |
+| 40-50 | 17,700-59,700 | 38,700 |
+| 50-60 | 21,000-64,200 | 42,600 |
+| >60 | 24,000-69,000 | 46,500 |

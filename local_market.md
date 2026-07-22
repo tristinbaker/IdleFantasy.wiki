@@ -2,7 +2,7 @@
 
 | Minimum level | Coin cost |
 |---------------|-----------|
-| 1   | 2000    |
+| 1   | 2,000    |
 
 Trade common goods at the local market. Returns are modest but variable.
 
@@ -12,9 +12,9 @@ The XP you receive doing the Local Market trading route depends on your mercanti
 
 | Mercantile Level | XP range | Average xp |
 | --- | --- | --- |
-| 1-10 | 15-25 | 20 |
-| 10-20 | 20-35 | 27 |
-| >20 | 25-40 | 32 |
+| 1-10 | 900-1,500 | 1,200 |
+| 10-20 | 1,200-2,100 | 1,650 |
+| >20 | 1,500-2,400 | 1,950 |
 
 ## Coin returns
 
@@ -22,6 +22,6 @@ Like XP, the coins you receive depends on your mercantile level and are shown in
 
 | Mercantile Level | Coin range | Average coins |
 | --- | --- | --- |
-| 1-10 | 10-66 | 38 |
-| 10-20 | 13-73 | 43 |
-| >20 | 14-78 | 46 |
+| 1-10 | 600-3,960 | 2,280 |
+| 10-20 | 780-4,380 | 2,580 |
+| >20 | 840-4,680 | 2,760 |

@@ -1,4 +1,4 @@
-# Fletching
+# <img src='image_7.png' alt='' class='text'> Fletching
 
 Craft bows and arrows from logs and metal components.
 

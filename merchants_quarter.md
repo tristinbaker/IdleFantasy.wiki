@@ -2,7 +2,7 @@
 
 | Minimum level | Coin cost |
 |---------------|-----------|
-| 80   | 500000    |
+| 80   | 500,000    |
 
 Trade rare commodities in the prestigious merchant district. Only experienced traders are welcome.
 
@@ -12,9 +12,9 @@ The XP you receive doing the Merchant's Quarter trading route depends on your me
 
 | Mercantile Level | XP range | Average xp |
 | --- | --- | --- |
-| 80-90 | 750-1050 | 900 |
-| 90-99 | 875-1250 | 1062 |
-| >99 | 1000-1450 | 1225 |
+| 80-90 | 45,000-63,000 | 54,000 |
+| 90-99 | 52,500-75,000 | 63,750 |
+| >99 | 60,000-87,000 | 73,500 |
 
 ## Coin returns
 
@@ -22,6 +22,6 @@ Like XP, the coins you receive depends on your mercantile level and are shown in
 
 | Mercantile Level | Coin range | Average coins |
 | --- | --- | --- |
-| 80-90 | 3700-12100 | 7900 |
-| 90-99 | 4300-13200 | 8750 |
-| >99 | 4600-15100 | 9850 |
+| 80-90 | 222,000-726,000 | 474,000 |
+| 90-99 | 258,000-792,000 | 525,000 |
+| >99 | 276,000-906,000 | 591,000 |

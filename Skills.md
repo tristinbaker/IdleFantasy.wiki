@@ -4,29 +4,29 @@ Idle Fantasy has 21 skills split across three categories.
 
 | Skill | Category | Description |
 | --- | --- | --- |
-| [Mining](Mining) | gathering | Extract ores and gems from the earth. |
-| [Fishing](Fishing) | gathering | Catch fish and aquatic creatures. |
-| [Woodcutting](Woodcutting) | gathering | Chop trees for logs. |
-| [Farming](Farming) | gathering | Plant seeds and harvest crops. |
-| [Firemaking](Firemaking) | gathering | Burn logs for XP. Produces ashes for Prayer. |
-| [Agility](Agility) | gathering | Reduces session time across all skills (60→40 min at level 99). |
-| [Thieving](Thieving) | gathering | Pickpocket NPCs in the Town for coins and loot. |
-| [Mercantile](Mercantile) | gathering | Send trade caravans and explore skilling expeditions for lore and dungeon unlocks. |
-| [Smithing](Smithing) | crafting | Smelt ores into bars and forge equipment. |
-| [Cooking](Cooking) | crafting | Cook raw food to restore HP in combat. |
-| [Fletching](Fletching) | crafting | Craft bows and arrows. |
-| [Crafting](Crafting) | crafting | Make jewellery and other items. |
-| [Runecrafting](Runecrafting) | crafting | Craft runes from rune essence. |
-| [Herblore](Herblore) | crafting | Brew potions for combat stat boosts. |
-| [Construction](Construction) | crafting | Build furniture used to upgrade town buildings (Inn, Guild Hall, Church). |
-| Attack | combat | Increases melee accuracy. |
-| Strength | combat | Increases max melee damage. |
-| Defense | combat | Reduces damage taken. |
-| Ranged | combat | Attack from a distance with a bow. |
-| Magic | combat | Cast spells using runes. |
-| Hitpoints | combat | Total health. Increases with combat. |
-| [Prayer](Prayer) | combat | Bury bones to unlock combat prayers. |
-| [Slayer](Slayer) | combat | Receive tasks from the Slayer Master to kill specific enemies for bonus XP and points. |
+| <img src='image_0.png' alt='' class='text'> [Mining](Mining) | gathering | Extract ores and gems from the earth. |
+| <img src='image_1.png' alt='' class='text'> [Fishing](Fishing) | gathering | Catch fish and aquatic creatures. |
+| <img src='image_2.png' alt='' class='text'> [Woodcutting](Woodcutting) | gathering | Chop trees for logs. |
+| <img src='image_3.png' alt='' class='text'> [Farming](Farming) | gathering | Plant seeds and harvest crops. |
+| <img src='image_9.png' alt='' class='text'> [Firemaking](Firemaking) | gathering | Burn logs for XP. Produces ashes for Prayer. |
+| <img src='image_15.png' alt='' class='text'> [Agility](Agility) | gathering | Reduces session time across all skills (60→40 min at level 99). |
+| <img src='image_4.png' alt='' class='text'> [Thieving](Thieving) | gathering | Pickpocket NPCs in the Town for coins and loot. |
+| <img src='image_14.png' alt='' class='text'> [Mercantile](Mercantile) | gathering | Send trade caravans and explore skilling expeditions for lore and dungeon unlocks. |
+| <img src='image_5.png' alt='' class='text'> [Smithing](Smithing) | crafting | Smelt ores into bars and forge equipment. |
+| <img src='image_6.png' alt='' class='text'> [Cooking](Cooking) | crafting | Cook raw food to restore HP in combat. |
+| <img src='image_7.png' alt='' class='text'> [Fletching](Fletching) | crafting | Craft bows and arrows. |
+| <img src='image_8.png' alt='' class='text'> [Crafting](Crafting) | crafting | Make jewellery and other items. |
+| <img src='image_10.png' alt='' class='text'> [Runecrafting](Runecrafting) | crafting | Craft runes from rune essence. |
+| <img src='image_11.png' alt='' class='text'> [Herblore](Herblore) | crafting | Brew potions for combat stat boosts. |
+| <img src='image_12.png' alt='' class='text'> [Construction](Construction) | crafting | Build furniture used to upgrade town buildings (Inn, Guild Hall, Church). |
+| <img src='image_17.png' alt='' class='text'> Attack | combat | Increases melee accuracy. |
+| <img src='image_18.png' alt='' class='text'> Strength | combat | Increases max melee damage. |
+| <img src='image_19.png' alt='' class='text'> Defense | combat | Reduces damage taken. |
+| <img src='image_20.png' alt='' class='text'> Ranged | combat | Attack from a distance with a bow. |
+| <img src='image_21.png' alt='' class='text'> Magic | combat | Cast spells using runes. |
+| <img src='image_22.png' alt='' class='text'> Hitpoints | combat | Total health. Increases with combat. |
+| <img src='image_13.png' alt='' class='text'> [Prayer](Prayer) | combat | Bury bones to unlock combat prayers. |
+| <img src='image_16.png' alt='' class='text'> [Slayer](Slayer) | combat | Receive tasks from the Slayer Master to kill specific enemies for bonus XP and points. |
 
 All skills cap at **level 99**.
 

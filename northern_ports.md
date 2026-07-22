@@ -2,7 +2,7 @@
 
 | Minimum level | Coin cost |
 |---------------|-----------|
-| 60   | 150000    |
+| 60   | 150,000    |
 
 Sail precious cargo to the northern port cities. High risk, high variance.
 
@@ -12,9 +12,9 @@ The XP you receive doing the Northern Ports trading route depends on your mercan
 
 | Mercantile Level | XP range | Average xp |
 | --- | --- | --- |
-| 60-70 | 300-450 | 375 |
-| 70-80 | 360-525 | 442 |
-| >80 | 425-625 | 525 |
+| 60-70 | 18,000-27,000 | 22,500 |
+| 70-80 | 21,600-31,500 | 26,550 |
+| >80 | 25,500-37,500 | 31,500 |
 
 ## Coin returns
 
@@ -22,6 +22,6 @@ Like XP, the coins you receive depends on your mercantile level and are shown in
 
 | Mercantile Level | Coin range | Average coins |
 | --- | --- | --- |
-| 60-70 | 950-3950 | 2450 |
-| 70-80 | 1200-4250 | 2725 |
-| >80 | 1400-4600 | 3000 |
+| 60-70 | 57,000-237,000 | 147,000 |
+| 70-80 | 72,000-255,000 | 163,500 |
+| >80 | 84,000-276,000 | 180,000 |

@@ -2,7 +2,7 @@
 
 | Minimum level | Coin cost |
 |---------------|-----------|
-| 99   | 2000000    |
+| 99   | 2,000,000    |
 
 Trade at the legendary Grand Exchange where fortunes are made and lost. Only the most skilled merchants dare attempt this.
 
@@ -12,7 +12,7 @@ The XP you receive doing the Grand Exchange trading route depends on your mercan
 
 | Mercantile Level | XP range | Average xp |
 | --- | --- | --- |
-| >99 | 2000-2750 | 2375 |
+| >99 | 120,000-165,000 | 142,500 |
 
 ## Coin returns
 
@@ -20,4 +20,4 @@ Like XP, the coins you receive depends on your mercantile level and are shown in
 
 | Mercantile Level | Coin range | Average coins |
 | --- | --- | --- |
-| >99 | 15000-65000 | 40000 |
+| >99 | 900,000-3,900,000 | 2,400,000 |
