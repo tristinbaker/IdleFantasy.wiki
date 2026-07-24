@@ -80,3 +80,16 @@ No description provided
 | 1 | 40 | 200,000 | 300× [Oak Plank](Fletching), 100× [Willow Plank](Fletching), 800× [Steel Nail](Smithing) | +1 Queueslots |
 | 2 | 65 | 800,000 | 500× [Willow Plank](Fletching), 300× [Maple Plank](Fletching), 2000× [Mithril Nail](Smithing) | +2 Queueslots |
 | 3 | 90 | 3,000,000 | 1000× [Maple Plank](Fletching), 600× [Yew Plank](Fletching), 4000× [Mithril Nail](Smithing) | +3 Queueslots |
+
+---
+
+## Cape Rack
+
+No description provided
+
+| Tier | Construction Level | Coin Cost | Materials | Bonuses |
+| --- | --- | --- | --- | --- |
+| 0 | — | — | — | No bonus |
+| 1 | 50 | 150,000 | 500× [Oak Plank](Fletching), 200× Carved Stone, 1000× [Steel Nail](Smithing) | +1 Passivecapecategory |
+| 2 | 75 | 600,000 | 800× [Willow Plank](Fletching), 400× Stone Block, 2000× [Steel Nail](Smithing) | +2 Passivecapecategory |
+| 3 | 90 | 2,000,000 | 1200× [Yew Plank](Fletching), 800× Stone Block, 3000× [Mithril Nail](Smithing) | +3 Passivecapecategory |
