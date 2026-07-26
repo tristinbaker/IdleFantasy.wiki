@@ -171,7 +171,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | --- | --- | --- | --- | --- | --- |
 | Agility Cape | 0 | 0 | 5 | — | — |
 | Agility Guild Cape | 0 | 0 | 5 | — | — |
-| Archers Guild Cape | 5 | 5 | 5 | — | — |
+| Archers Guild Cape | 0 | 0 | 5 | — | — |
 | Attack Cape | 5 | 0 | 5 | — | — |
 | Carnival Cape | 0 | 0 | 3 | — | — |
 | Construction Cape | 0 | 0 | 5 | — | — |
@@ -191,7 +191,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | HP Cape | 0 | 0 | 5 | — | — |
 | Herblore Cape | 0 | 0 | 5 | — | — |
 | Herblore Guild Cape | 0 | 0 | 5 | — | — |
-| Mages Guild Cape | 5 | 5 | 5 | — | — |
+| Mages Guild Cape | 0 | 0 | 5 | — | — |
 | Magic Cape | 0 | 0 | 5 | — | — |
 | Mercantile Cape | 0 | 0 | 5 | — | — |
 | Merchants Guild Cape | 0 | 0 | 5 | — | — |
