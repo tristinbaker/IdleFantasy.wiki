@@ -164,6 +164,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Mithril Boots | 0 | 0 | 20 | — | Defense 30 |
 | Runite Boots | 0 | 0 | 37 | — | Defense 50 |
 | Steel Boots | 0 | 0 | 14 | — | Defense 20 |
+| Tower Boots | 0 | 0 | 58 | — | Defense 70 |
 
 ## Capes
 
@@ -173,6 +174,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Agility Guild Cape | 0 | 0 | 5 | — | — |
 | Archers Guild Cape | 0 | 0 | 5 | — | — |
 | Attack Cape | 5 | 0 | 5 | — | — |
+| Builders Guild Cape | 0 | 0 | 5 | — | — |
 | Carnival Cape | 0 | 0 | 3 | — | — |
 | Construction Cape | 0 | 0 | 5 | — | — |
 | Cooking Cape | 0 | 0 | 5 | — | — |
