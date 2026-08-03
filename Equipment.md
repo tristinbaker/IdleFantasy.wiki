@@ -205,6 +205,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Runecrafting Cape | 0 | 0 | 5 | — | — |
 | Runecrafting Guild Cape | 0 | 0 | 5 | — | — |
 | Slayer Cape | 0 | 0 | 5 | — | — |
+| Slayers Guild Cape | 0 | 0 | 5 | — | — |
 | Smithing Cape | 0 | 0 | 5 | — | — |
 | Smithing Guild Cape | 0 | 0 | 5 | — | — |
 | Strength Cape | 0 | 5 | 5 | — | — |
