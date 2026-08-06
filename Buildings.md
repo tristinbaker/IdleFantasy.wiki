@@ -93,3 +93,29 @@ No description provided
 | 1 | 50 | 150,000 | 500× [Oak Plank](Fletching), 200× Carved Stone, 1000× [Steel Nail](Smithing) | +1 Passivecapecategory |
 | 2 | 75 | 600,000 | 800× [Willow Plank](Fletching), 400× Stone Block, 2000× [Steel Nail](Smithing) | +2 Passivecapecategory |
 | 3 | 90 | 2,000,000 | 1200× [Yew Plank](Fletching), 800× Stone Block, 3000× [Mithril Nail](Smithing) | +3 Passivecapecategory |
+
+---
+
+## Artisans Workshop
+
+No description provided
+
+| Tier | Construction Level | Coin Cost | Materials | Bonuses |
+| --- | --- | --- | --- | --- |
+| 0 | — | — | — | No bonus |
+| 1 | 80 | 2,000,000 | 1000× [Yew Plank](Fletching), 800× Stone Block, 3000× [Mithril Nail](Smithing) | +0.05 Secondarymaterialsavechance |
+| 2 | 90 | 5,000,000 | 1500× [Magic Plank](Fletching), 1500× Stone Block, 5000× [Mithril Nail](Smithing) | +0.1 Secondarymaterialsavechance |
+| 3 | 99 | 10,000,000 | 3000× [Magic Plank](Fletching), 3000× Stone Block, 10000× [Mithril Nail](Smithing) | +0.15 Secondarymaterialsavechance |
+
+---
+
+## Chronos Spire
+
+No description provided
+
+| Tier | Construction Level | Coin Cost | Materials | Bonuses |
+| --- | --- | --- | --- | --- |
+| 0 | — | — | — | No bonus |
+| 1 | 82 | 3,000,000 | 800× [Magic Plank](Fletching), 1000× Stone Block, 3000× [Mithril Nail](Smithing) | +0.02 Playersessionspeedreduction |
+| 2 | 92 | 7,500,000 | 1800× [Magic Plank](Fletching), 2000× Stone Block, 6000× [Mithril Nail](Smithing) | +0.04 Playersessionspeedreduction |
+| 3 | 99 | 15,000,000 | 4000× [Magic Plank](Fletching), 4000× Stone Block, 12000× [Mithril Nail](Smithing) | +0.06 Playersessionspeedreduction |

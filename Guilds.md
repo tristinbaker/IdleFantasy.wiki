@@ -312,12 +312,12 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | --- | --- | --- | --- | --- |
 | First Laps | 0 | Beginner Course | 3 | 1,000 coins, 3,000 XP, 60× [Raw Trout](Fishing), 50× [Copper Ore](Mining) |
 | Dedicated Runner | 1 | Novice Course | 6 | 2,500 coins, 6,000 XP, 60× [Raw Salmon](Fishing), 60× [Iron Ore](Mining) |
-| Endurance Run | 2 | Apprentice Course | 12 | 5,000 coins, 12,000 XP, 80× [Raw Tuna](Fishing), 80× [Coal](Mining), 40× [Oak Log](Woodcutting) |
-| Obstacle Expert | 3 | Intermediate Course | 20 | 8,000 coins, 20,000 XP, 60× [Raw Lobster](Fishing), 50× [Mithril Ore](Mining) |
-| Swift Feet | 4 | Advanced Course | 35 | 15,000 coins, 35,000 XP, 60× [Raw Swordfish](Fishing), 40× [Adamantite Ore](Mining) |
-| Course Master | 5 | Expert Course | 55 | 25,000 coins, 55,000 XP, 60× [Raw Monkfish](Fishing), 30× [Yew Log](Woodcutting), 30× [Gold Ore](Mining) |
-| Elite Runner | 6 | Elite Course | 80 | 40,000 coins, 90,000 XP, 50× [Raw Shark](Fishing), 30× [Platinum Ore](Mining), 20× [Magic Log](Woodcutting) |
-| Relentless | 7 | Master Course | 120 | 60,000 coins, 140,000 XP, 40× [Raw Manta Ray](Fishing), 30× [Runite Ore](Mining) |
-| Indomitable | 8 | Veteran Course | 170 | 80,000 coins, 200,000 XP, 20× [Raw Sea Turtle](Fishing), 2× Diamond, 20× [Redwood Log](Woodcutting) |
-| Master of Movement | 9 | Champion Course | 250 | 100,000 coins, 350,000 XP, 5× Diamond, 50× [Runite Ore](Mining), 30× [Raw Sea Turtle](Fishing), 1× [Agility Guild Cape](Equipment) |
+| Endurance Run | 2 | Intermediate Course | 12 | 5,000 coins, 12,000 XP, 80× [Raw Tuna](Fishing), 80× [Coal](Mining), 40× [Oak Log](Woodcutting) |
+| Obstacle Expert | 3 | Expert Course | 20 | 8,000 coins, 20,000 XP, 60× [Raw Lobster](Fishing), 50× [Mithril Ore](Mining) |
+| Swift Feet | 4 | Master Course | 35 | 15,000 coins, 35,000 XP, 60× [Raw Swordfish](Fishing), 40× [Adamantite Ore](Mining) |
+| Course Master | 5 | Champion Course | 55 | 25,000 coins, 55,000 XP, 60× [Raw Monkfish](Fishing), 30× [Yew Log](Woodcutting), 30× [Gold Ore](Mining) |
+| Elite Runner | 6 | Legendary Course | 80 | 40,000 coins, 90,000 XP, 50× [Raw Shark](Fishing), 30× [Platinum Ore](Mining), 20× [Magic Log](Woodcutting) |
+| Relentless | 7 | Mythic Course | 120 | 60,000 coins, 140,000 XP, 40× [Raw Manta Ray](Fishing), 30× [Runite Ore](Mining) |
+| Indomitable | 8 | Divine Course | 170 | 80,000 coins, 200,000 XP, 20× [Raw Sea Turtle](Fishing), 2× Diamond, 20× [Redwood Log](Woodcutting) |
+| Master of Movement | 9 | Transcendent Course | 250 | 100,000 coins, 350,000 XP, 5× Diamond, 50× [Runite Ore](Mining), 30× [Raw Sea Turtle](Fishing), 1× [Agility Guild Cape](Equipment) |
 
