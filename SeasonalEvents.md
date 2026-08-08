@@ -15,3 +15,20 @@ Seasonal Events are limited-time events with their own tasks and rewards. Comple
 | --- | --- |
 | 100 | Sunspire Solstice 2026 banner |
 
+
+---
+
+## Gloomharvest
+
+**September 1, 2026 – November 30, 2026**
+
+| Tokens Needed | Reward |
+| --- | --- |
+| 25 | Coin purse (50,000 coins) |
+| 60 | Wraithbone Ring |
+| 100 | Free 48h XP Boost |
+| 150 | Reaper's Scythe |
+| 200 | Coin purse (250,000 coins) |
+| 250 | Grave Sprout pet |
+| 300 | Gloomharvest 2026 banner |
+

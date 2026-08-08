@@ -40,7 +40,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Iron Scimitar | 9 | 12 | 0 | — | Attack 10 |
 | Iron Sword | 10 | 9 | 0 | — | Attack 10 |
 | Iron Warhammer | 12 | 16 | 0 | — | Strength 10 |
-| Magic Longbow | 80 | 0 | 0 | — | Ranged 60 |
+| Magic Longbow | 92 | 0 | 0 | — | Ranged 60 |
 | Magic Shortbow | 69 | 0 | 0 | — | Ranged 50 |
 | Maple Shortbow | 29 | 0 | 0 | — | Ranged 30 |
 | Mithril 2H Sword | 40 | 40 | 0 | — | Attack 30 |
@@ -52,6 +52,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Mithril Warhammer | 28 | 36 | 0 | — | Strength 30 |
 | Oak Bow | 9 | 0 | 0 | — | Ranged 5 |
 | Oak Shortbow | 14 | 0 | 0 | — | Ranged 5 |
+| Reaper's Scythe | 58 | 75 | 0 | — | Strength 55 |
 | Runite 2H Sword | 75 | 75 | 0 | — | Attack 50 |
 | Runite Battleaxe | 60 | 60 | 0 | — | Strength 50 |
 | Runite Dagger | 37 | 30 | 0 | — | Attack 50 |
@@ -83,7 +84,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Void Staff | 0 | 0 | 0 | — | Magic 75 |
 | Willow Shortbow | 20 | 0 | 0 | — | Ranged 20 |
 | Wooden Bow | 4 | 0 | 0 | — | — |
-| Yew Longbow | 58 | 0 | 0 | — | Ranged 50 |
+| Yew Longbow | 70 | 0 | 0 | — | Ranged 50 |
 | Yew Shortbow | 47 | 0 | 0 | — | Ranged 40 |
 
 ## Helmets
@@ -96,6 +97,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Bronze Med Helmet | 0 | 0 | 4 | — | — |
 | Divine Helm | 0 | 0 | 73 | — | Defense 85 |
 | Dwarven Helm | 0 | 0 | 58 | — | Defense 60 |
+| Gilded Full Helmet | 0 | 0 | 48 | — | Defense 60 |
 | Iron Full Helmet | 0 | 0 | 10 | — | Defense 10 |
 | Iron Med Helmet | 0 | 0 | 7 | — | Defense 10 |
 | Mithril Full Helmet | 0 | 0 | 24 | — | Defense 30 |
@@ -119,6 +121,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Bronze Platebody | 0 | 0 | 12 | — | — |
 | Divine Platebody | 0 | 0 | 150 | — | Defense 85 |
 | Dwarven Platebody | 0 | 0 | 120 | — | Defense 60 |
+| Gilded Platebody | 0 | 0 | 95 | — | Defense 60 |
 | Iron Chainbody | 0 | 0 | 14 | — | Defense 10 |
 | Iron Platebody | 0 | 0 | 21 | — | Defense 10 |
 | Mithril Chainbody | 0 | 0 | 32 | — | Defense 30 |
@@ -190,6 +193,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Fishing Guild Cape | 0 | 0 | 5 | — | — |
 | Fletching Cape | 0 | 0 | 5 | — | — |
 | Fletching Guild Cape | 0 | 0 | 5 | — | — |
+| Gloomweave Cape | 3 | 3 | 8 | — | — |
 | HP Cape | 0 | 0 | 5 | — | — |
 | Herblore Cape | 0 | 0 | 5 | — | — |
 | Herblore Guild Cape | 0 | 0 | 5 | — | — |
@@ -248,6 +252,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Silver Sapphire Ring | 1 | 0 | 2 | — | — |
 | Strongman's Sigil | 0 | 8 | 0 | — | Strength 30 |
 | Tower Ring | 6 | 6 | 0 | — | Attack 30 |
+| Wraithbone Ring | 8 | 8 | 8 | — | Defense 40 |
 
 ## Necklaces
 
@@ -289,6 +294,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Bronze Square Shield | 0 | 0 | 7 | — | — |
 | Divine Shield | 0 | 0 | 85 | — | Defense 85 |
 | Dwarven Shield | 0 | 0 | 68 | — | Defense 60 |
+| Gilded Kiteshield | 0 | 0 | 71 | — | Defense 60 |
 | Iron Kiteshield | 0 | 0 | 16 | — | Defense 10 |
 | Iron Square Shield | 0 | 0 | 12 | — | Defense 10 |
 | Mithril Kiteshield | 0 | 0 | 36 | — | Defense 30 |
