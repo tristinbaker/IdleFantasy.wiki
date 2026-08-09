@@ -2,7 +2,7 @@
 
 **Recommended Level:** 55
 
-A vast dwarven forge that has burned for centuries without tending. Iron golems and forge demons guard its secrets, and dwarven guardians stand ready to repel any intruder.
+A vast dwarven forge that has burned for centuries without stopping. Fire elementals and forge guardians protect its secrets.
 
 ## Enemies
 
@@ -40,7 +40,7 @@ A vast dwarven forge that has burned for centuries without tending. Iron golems 
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><a href="king_black_dragon">King Black Dragon</a>, <a href="sol_invictus">Sol Invictus, the Sundered Flame</a>, <a href="demon_lord">Demon Lord</a>, <a href="the_hollow_king">The Hollow King</a>, <a href="kraken">Kraken</a>, <a href="balrog">Balrog, Ancient Flame of Udûn</a>, <a href="vault_guardian">Vault Guardian</a>, <a href="void_sovereign">The Void Sovereign</a></td>
+            <td>🐉 <a href="king_black_dragon">King Black Dragon</a>, ☀️ <a href="sol_invictus">Sol Invictus, the Sundered Flame</a>, 😈 <a href="demon_lord">Demon Lord</a>, 🎃 <a href="the_hollow_king">The Hollow King</a>, 🦑 <a href="kraken">Kraken</a>, 🔥 <a href="balrog">Balrog</a>, 🏆 <a href="the_vault_guardian">The Vault Guardian</a>, 🌑 <a href="void_sovereign">The Void Sovereign</a></td>
         </tr>
         <tr>
             <th><a href="Enemies">Enemies</a></th>

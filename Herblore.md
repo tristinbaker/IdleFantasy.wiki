@@ -1,4 +1,4 @@
-# <img src='image_11.png' alt='' class='text'> Herblore
+# <img src='image_12.png' alt='' class='text'> Herblore
 
 Brew potions from farming crops and dungeon reagents. Potions give flat combat stat boosts and can be selected before entering a dungeon or boss fight.
 

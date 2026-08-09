@@ -1,10 +1,10 @@
 # Copper Caverns
 
-**Skill:** Mining
+**Skill:** [Mining](Mining)
 **Level Required:** 1
 **Unlocks:** [Collapsed Mine](collapsed_mine)
 
-A long-abandoned mine beneath the foothills. Its copper veins were all but exhausted before the miners departed, though iron, coal, and stranger ores were left behind in the deeper shafts.
+A long-abandoned mine beneath the foothills. Its copper veins still glitter in the dark.
 
 ## XP Per Minute
 

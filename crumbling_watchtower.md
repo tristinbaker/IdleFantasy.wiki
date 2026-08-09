@@ -1,10 +1,10 @@
 # Crumbling Watchtower
 
-**Skill:** Agility
+**Skill:** [Agility](Agility)
 **Level Required:** 1
 **Unlocks:** [Shadow Den](shadow_den)
 
-A decrepit stone tower perched at the edge of the foothills. The stairways are treacherous, the floors unstable. Agile explorers have found more than crumbling masonry within its walls.
+A decrepit stone tower perched at the edge of the foothills. Something still guards what was once stored inside.
 
 ## XP Per Minute
 

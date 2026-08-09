@@ -1,11 +1,11 @@
 # Dwarven Depths
 
-**Skill:** Mining
+**Skill:** [Mining](Mining)
 **Level Required:** 40
 **Requires:** [Collapsed Mine](collapsed_mine) unlocked first
 **Unlocks:** [Ancient Forge](ancient_forge)
 
-The deepest level of an ancient dwarven excavation. Rich veins of adamantite and runite ore line the walls, but something slumbers in the forge chamber below.
+The deepest level of an ancient dwarven excavation. Rich veins of rare metal hide behind the bones of its builders.
 
 ## XP Per Minute
 

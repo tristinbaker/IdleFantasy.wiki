@@ -1,4 +1,4 @@
-# <img src='image_2.png' alt='' class='text'> Woodcutting
+# <img src='image_3.png' alt='' class='text'> Woodcutting
 
 Chop trees to gather logs used in Fletching and Firemaking.
 

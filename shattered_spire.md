@@ -1,11 +1,11 @@
 # Shattered Spire
 
-**Skill:** Agility
+**Skill:** [Agility](Agility)
 **Level Required:** 40
 **Requires:** [Shadow Den](shadow_den) unlocked first
 **Unlocks:** [Arcane Ruins](arcane_ruins)
 
-The remains of a wizard's tower reduced to a field of rubble and warped stone. Magical energy still crackles through the debris. Only the most agile can navigate the unstable wreckage without being buried.
+The remains of a wizard's tower reduced to a field of rubble. The air still crackles with residual magic.
 
 ## XP Per Minute
 

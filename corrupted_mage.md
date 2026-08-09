@@ -50,7 +50,7 @@ When you defeat a Corrupted Mage, the simulator first rolls to check if you meet
 | Coins | 65% | 70–200 |
 | Nature Rune | 40% | 5–12 |
 | [Chaos Rune](Runecrafting) | 35% | 3–8 |
-| [Magic Log](Woodcutting) | 20% | 1–3 |
+| [Magic Logs](Woodcutting) | 20% | 1–3 |
 
 ## Dungeons
 
@@ -74,7 +74,7 @@ The Corrupted Mage can be found in the following dungeons:
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><a href="king_black_dragon">King Black Dragon</a>, <a href="sol_invictus">Sol Invictus, the Sundered Flame</a>, <a href="demon_lord">Demon Lord</a>, <a href="the_hollow_king">The Hollow King</a>, <a href="kraken">Kraken</a>, <a href="balrog">Balrog, Ancient Flame of Udûn</a>, <a href="vault_guardian">Vault Guardian</a>, <a href="void_sovereign">The Void Sovereign</a></td>
+            <td>🐉 <a href="king_black_dragon">King Black Dragon</a>, ☀️ <a href="sol_invictus">Sol Invictus, the Sundered Flame</a>, 😈 <a href="demon_lord">Demon Lord</a>, 🎃 <a href="the_hollow_king">The Hollow King</a>, 🦑 <a href="kraken">Kraken</a>, 🔥 <a href="balrog">Balrog</a>, 🏆 <a href="the_vault_guardian">The Vault Guardian</a>, 🌑 <a href="void_sovereign">The Void Sovereign</a></td>
         </tr>
         <tr>
             <th><a href="Enemies">Enemies</a></th>

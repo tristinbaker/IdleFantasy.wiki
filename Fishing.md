@@ -1,4 +1,4 @@
-# <img src='image_1.png' alt='' class='text'> Fishing
+# <img src='image_2.png' alt='' class='text'> Fishing
 
 Fish from the waters. XP and drops scale with your Fishing level.
 

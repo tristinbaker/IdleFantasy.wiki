@@ -1,4 +1,4 @@
-# <img src='image_13.png' alt='' class='text'> Prayer
+# <img src='image_14.png' alt='' class='text'> Prayer
 
 Bury bones to earn Prayer XP. Higher-tier bones give more XP. Ashes from Firemaking can also be scattered.
 

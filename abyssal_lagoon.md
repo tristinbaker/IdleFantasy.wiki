@@ -1,11 +1,11 @@
 # Abyssal Lagoon
 
-**Skill:** Fishing
+**Skill:** [Fishing](Fishing)
 **Level Required:** 40
 **Requires:** [Drowned Temple](drowned_temple) unlocked first
 **Unlocks:** [Abyssal Ruins](abyssal_ruins)
 
-A still black lagoon with no visible bottom. The fish here glow faintly and dissolve within minutes of being caught. Experienced anglers speak of this place in whispers.
+A still black lagoon with no visible bottom. The fish here glow faintly and dissolve within minutes of being caught.
 
 ## XP Per Minute
 

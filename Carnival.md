@@ -30,7 +30,7 @@ The Carnival is a Town minigame hub where you earn Carnival Tickets and spend th
 | --- | --- | --- |
 | Small XP Lamp | 200 | Grants 10,000 XP to a chosen skill. |
 | Large XP Lamp | 800 | Grants 50,000 XP to a chosen skill. |
-| Trickster's Amulet | 1,000 | A lucky charm worn by carnival performers. Grants a small combat edge. |
-| Strongman's Sigil | 1,600 | A heavy iron ring etched with the mark of the strongman champion. Boosts Strength. |
-| Carnival Cape | 2,000 | A vibrant cape worn by carnival champions. Grants 5% more tickets from Carnival sessions. |
-| Juggling Imp | 4,000 | A mischievous imp that juggles your worries away. Boosts all skill XP by 3%. |
+| [Trickster's Amulet](Equipment) | 1,000 | A lucky charm worn by carnival performers. Grants a small combat edge. |
+| [Strongman's Sigil](Equipment) | 1,600 | A heavy iron ring etched with the mark of the strongman champion. Boosts Strength. |
+| [Carnival Cape](Equipment) | 2,000 | A vibrant cape worn by carnival champions. Grants 5% more tickets from Carnival sessions. |
+| [Juggling Imp](Pets) | 4,000 | A mischievous imp that juggles your worries away. Boosts all skill XP by 3%. |

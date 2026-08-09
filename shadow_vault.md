@@ -1,11 +1,11 @@
 # Shadow Vault
 
-**Skill:** Thieving
+**Skill:** [Thieving](Thieving)
 **Level Required:** 40
 **Requires:** [Rogue Sanctum](rogue_sanctum) unlocked first
 **Unlocks:** [Guild of Shadows](guild_of_shadows)
 
-A hidden vault beneath the Rogue Sanctum where the guild's most valuable stolen goods are kept. The further you go, the more dangerous the secrets become.
+A hidden vault beneath the Rogue Sanctum where the guild's most valuable stolen goods are kept.
 
 ## XP Per Minute
 

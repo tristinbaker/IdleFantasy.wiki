@@ -40,9 +40,9 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Iron Scimitar | 9 | 12 | 0 | — | Attack 10 |
 | Iron Sword | 10 | 9 | 0 | — | Attack 10 |
 | Iron Warhammer | 12 | 16 | 0 | — | Strength 10 |
-| Magic Longbow | 92 | 0 | 0 | — | Ranged 60 |
-| Magic Shortbow | 69 | 0 | 0 | — | Ranged 50 |
-| Maple Shortbow | 29 | 0 | 0 | — | Ranged 30 |
+| Magic Longbow | 0 | 0 | 0 | — | Ranged 60 |
+| Magic Shortbow | 0 | 0 | 0 | — | Ranged 50 |
+| Maple Shortbow | 0 | 0 | 0 | — | Ranged 30 |
 | Mithril 2H Sword | 40 | 40 | 0 | — | Attack 30 |
 | Mithril Battleaxe | 32 | 32 | 0 | — | Strength 30 |
 | Mithril Dagger | 20 | 16 | 0 | — | Attack 30 |
@@ -50,8 +50,8 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Mithril Scimitar | 20 | 28 | 0 | — | Attack 30 |
 | Mithril Sword | 24 | 20 | 0 | — | Attack 30 |
 | Mithril Warhammer | 28 | 36 | 0 | — | Strength 30 |
-| Oak Bow | 9 | 0 | 0 | — | Ranged 5 |
-| Oak Shortbow | 14 | 0 | 0 | — | Ranged 5 |
+| Oak Bow | 0 | 0 | 0 | — | Ranged 5 |
+| Oak Shortbow | 0 | 0 | 0 | — | Ranged 5 |
 | Reaper's Scythe | 58 | 75 | 0 | — | Strength 55 |
 | Runite 2H Sword | 75 | 75 | 0 | — | Attack 50 |
 | Runite Battleaxe | 60 | 60 | 0 | — | Strength 50 |
@@ -61,7 +61,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Runite Sword | 45 | 37 | 0 | — | Attack 50 |
 | Runite Warhammer | 52 | 67 | 0 | — | Strength 50 |
 | Shadow Dagger | 16 | 24 | 0 | — | Attack 15 |
-| Shortbow | 8 | 0 | 0 | — | — |
+| Shortbow | 0 | 0 | 0 | — | — |
 | Staff of Air | 5 | 0 | 2 | — | Magic 1 |
 | Staff of Blood | 40 | 0 | 12 | — | Magic 65 |
 | Staff of Chaos | 25 | 0 | 8 | — | Magic 35 |
@@ -82,10 +82,10 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Trident of the Seas | 55 | 0 | 15 | — | Magic 85 |
 | Void Reaver | 120 | 130 | 0 | — | Attack 90, Strength 90 |
 | Void Staff | 0 | 0 | 0 | — | Magic 75 |
-| Willow Shortbow | 20 | 0 | 0 | — | Ranged 20 |
-| Wooden Bow | 4 | 0 | 0 | — | — |
-| Yew Longbow | 70 | 0 | 0 | — | Ranged 50 |
-| Yew Shortbow | 47 | 0 | 0 | — | Ranged 40 |
+| Willow Shortbow | 0 | 0 | 0 | — | Ranged 20 |
+| Wooden Bow | 0 | 0 | 0 | — | — |
+| Yew Longbow | 0 | 0 | 0 | — | Ranged 50 |
+| Yew Shortbow | 0 | 0 | 0 | — | Ranged 40 |
 
 ## Helmets
 
@@ -354,14 +354,14 @@ All wearable gear in Idle Fantasy, grouped by slot.
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
-| Adamantite Hoe | 0 | 0 | 0 | 1.0 | Farming 50 |
+| Adamantite Hoe | 0 | 0 | 0 | 2.0 | Farming 50 |
 | Bronze Hoe | 0 | 0 | 0 | — | — |
-| Divine Hoe | 0 | 0 | 0 | 2.0 | Farming 85 |
-| Dwarven Hoe | 0 | 0 | 0 | 1.75 | Farming 60 |
-| Iron Hoe | 0 | 0 | 0 | 0.25 | Farming 10 |
-| Mithril Hoe | 0 | 0 | 0 | 0.75 | Farming 35 |
-| Runite Hoe | 0 | 0 | 0 | 1.25 | Farming 65 |
-| Steel Hoe | 0 | 0 | 0 | 0.5 | Farming 20 |
+| Divine Hoe | 0 | 0 | 0 | 3.0 | Farming 85 |
+| Dwarven Hoe | 0 | 0 | 0 | 2.75 | Farming 60 |
+| Iron Hoe | 0 | 0 | 0 | 1.25 | Farming 10 |
+| Mithril Hoe | 0 | 0 | 0 | 1.75 | Farming 35 |
+| Runite Hoe | 0 | 0 | 0 | 2.25 | Farming 65 |
+| Steel Hoe | 0 | 0 | 0 | 1.5 | Farming 20 |
 
 ## Hammers
 

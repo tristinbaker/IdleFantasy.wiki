@@ -2,7 +2,7 @@
 
 **Recommended Level:** 55
 
-A shadow-drenched sanctum at the heart of the corrupted canopy. Shadow beasts stalk the halls, twisted treants block the passages, and corrupted mages channel the darkness.
+A shadow-drenched sanctum at the heart of the corrupted canopy. Dark priests and corrupted beasts guard an ancient evil.
 
 ## Enemies
 
@@ -20,10 +20,10 @@ A shadow-drenched sanctum at the heart of the corrupted canopy. Shadow beasts st
 | [Chaos Rune](Runecrafting) | [Corrupted Mage](corrupted_mage) |
 | Coins | [Shadow Beast](shadow_beast), [Twisted Treant](twisted_treant), [Corrupted Mage](corrupted_mage) |
 | [Death Rune](Runecrafting) | [Shadow Beast](shadow_beast) |
-| [Magic Log](Woodcutting) | [Shadow Beast](shadow_beast), [Twisted Treant](twisted_treant), [Corrupted Mage](corrupted_mage) |
+| [Magic Logs](Woodcutting) | [Shadow Beast](shadow_beast), [Twisted Treant](twisted_treant), [Corrupted Mage](corrupted_mage) |
 | Mahogany Log | [Twisted Treant](twisted_treant) |
 | Nature Rune | [Corrupted Mage](corrupted_mage) |
-| [Yew Log](Woodcutting) | [Twisted Treant](twisted_treant) |
+| [Yew Logs](Woodcutting) | [Twisted Treant](twisted_treant) |
 
 <table class="footer-links">
     <thead>
@@ -38,7 +38,7 @@ A shadow-drenched sanctum at the heart of the corrupted canopy. Shadow beasts st
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><a href="king_black_dragon">King Black Dragon</a>, <a href="sol_invictus">Sol Invictus, the Sundered Flame</a>, <a href="demon_lord">Demon Lord</a>, <a href="the_hollow_king">The Hollow King</a>, <a href="kraken">Kraken</a>, <a href="balrog">Balrog, Ancient Flame of Udûn</a>, <a href="vault_guardian">Vault Guardian</a>, <a href="void_sovereign">The Void Sovereign</a></td>
+            <td>🐉 <a href="king_black_dragon">King Black Dragon</a>, ☀️ <a href="sol_invictus">Sol Invictus, the Sundered Flame</a>, 😈 <a href="demon_lord">Demon Lord</a>, 🎃 <a href="the_hollow_king">The Hollow King</a>, 🦑 <a href="kraken">Kraken</a>, 🔥 <a href="balrog">Balrog</a>, 🏆 <a href="the_vault_guardian">The Vault Guardian</a>, 🌑 <a href="void_sovereign">The Void Sovereign</a></td>
         </tr>
         <tr>
             <th><a href="Enemies">Enemies</a></th>

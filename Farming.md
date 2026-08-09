@@ -1,4 +1,4 @@
-# <img src='image_3.png' alt='' class='text'> Farming
+# <img src='image_4.png' alt='' class='text'> Farming
 
 Plant seeds in up to **5 patches** and return after the growth time to harvest.
 
@@ -29,13 +29,13 @@ Equip a hoe to increase your harvest yield. The bonus is applied on top of the b
 
 | Hoe | Level Required | Yield Bonus |
 | --- | --- | --- |
-| Iron Hoe | 10 | +25% |
-| Steel Hoe | 20 | +50% |
-| Mithril Hoe | 35 | +75% |
-| Adamantite Hoe | 50 | +100% |
-| Dwarven Hoe | 60 | +175% |
-| Runite Hoe | 65 | +125% |
-| Divine Hoe | 85 | +200% |
+| Iron Hoe | 10 | +125% |
+| Steel Hoe | 20 | +150% |
+| Mithril Hoe | 35 | +175% |
+| Adamantite Hoe | 50 | +200% |
+| Dwarven Hoe | 60 | +275% |
+| Runite Hoe | 65 | +225% |
+| Divine Hoe | 85 | +300% |
 
 ## The Magic Bean
 

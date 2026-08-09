@@ -15,8 +15,8 @@ More information about specific bosses can be found on their particular pages
 | [Demon Lord](demon_lord) | 70 | An ancient demon from the abyss, master of dark magic. |
 | [The Hollow King](the_hollow_king) | 70 | The headless sovereign of the Gloomharvest, riding out from the Blightwood to reap what the living have sown. |
 | [Kraken](kraken) | 90 | The terror of the deep seas, a colossal sea monster. |
-| [Balrog, Ancient Flame of Udûn](balrog) | 100 | An ancient demon of flame and shadow, awakened from its slumber deep beneath the earth. |
-| [Vault Guardian](vault_guardian) | 100 | A colossus of living gold, woken by the lighting of the Eternal Flame. Only patrons of the Grand Monument may face it. |
+| [Balrog](balrog) | 100 | An ancient demon of flame and shadow, awakened from its slumber deep beneath the earth. |
+| [The Vault Guardian](the_vault_guardian) | 100 | A colossus of living gold, woken by the lighting of the Eternal Flame. Only patrons of the Grand Monument may face it. |
 | [The Void Sovereign](void_sovereign) | 110 | The primordial entity behind the void rifts. Ancient beyond reckoning, it regards mortal challengers with contempt. |
 
 <table class="footer-links">
@@ -32,7 +32,7 @@ More information about specific bosses can be found on their particular pages
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><a href="king_black_dragon">King Black Dragon</a>, <a href="sol_invictus">Sol Invictus, the Sundered Flame</a>, <a href="demon_lord">Demon Lord</a>, <a href="the_hollow_king">The Hollow King</a>, <a href="kraken">Kraken</a>, <a href="balrog">Balrog, Ancient Flame of Udûn</a>, <a href="vault_guardian">Vault Guardian</a>, <a href="void_sovereign">The Void Sovereign</a></td>
+            <td>🐉 <a href="king_black_dragon">King Black Dragon</a>, ☀️ <a href="sol_invictus">Sol Invictus, the Sundered Flame</a>, 😈 <a href="demon_lord">Demon Lord</a>, 🎃 <a href="the_hollow_king">The Hollow King</a>, 🦑 <a href="kraken">Kraken</a>, 🔥 <a href="balrog">Balrog</a>, 🏆 <a href="the_vault_guardian">The Vault Guardian</a>, 🌑 <a href="void_sovereign">The Void Sovereign</a></td>
         </tr>
         <tr>
             <th><a href="Enemies">Enemies</a></th>

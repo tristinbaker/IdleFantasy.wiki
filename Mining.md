@@ -1,4 +1,4 @@
-# <img src='image_0.png' alt='' class='text'> Mining
+# <img src='image_1.png' alt='' class='text'> Mining
 
 Mine ores from the earth. Gems have a small chance to drop alongside any ore.
 

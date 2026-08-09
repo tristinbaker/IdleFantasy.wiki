@@ -12,29 +12,29 @@ More information about specific dungeons can be found on their particular pages.
 | [Spider Den](spider_den) | 6 | A web-filled cavern crawling with venomous spiders. Bring antivenom! |
 | [Bandit Camp](bandit_camp) | 8 | A hideout of thieves and rogues in the wilderness. Watch your coin purse! |
 | [Undead Crypt](undead_crypt) | 12 | An ancient burial ground where the dead refuse to rest. Beware the dark magic! |
-| [Shadow Den](shadow_den) | 15 | A network of underground chambers used by the region's thieves and cutpurses as a base of operations. The rogues here are well-armed and very hostile to uninvited guests. |
+| [Shadow Den](shadow_den) | 15 | A network of underground chambers used by the region's thieves guild. Rogues, assassins, and shadow creatures lurk in every corner. |
 | [Fortress Ruins](fortress_ruins) | 18 | The crumbling remains of an ancient castle, now guarded by knights and soldiers. |
-| [Drowned Temple](drowned_temple) | 20 | A sunken temple beneath the sea grotto, its halls filled with brine and ancient sorrow. Drowned cultists drift through the corridors alongside sea spirits and cursed fishermen. |
+| [Drowned Temple](drowned_temple) | 20 | A sunken temple beneath the sea grotto, its halls filled with water and sea creatures that have made it their home. |
 | [Collapsed Mine](collapsed_mine) | 20 | A vast cavern beneath the copper mines. Cave trolls and rock golems haunt the rubble, and giant spiders spin webs across the collapsed shafts. |
-| [Ancient Forest Ruins](ancient_forest_ruins) | 20 | Stone ruins swallowed by the primeval forest, now haunted by corrupted druids, vine beasts, and forest spirits who guard the grove's ancient secrets. |
+| [Ancient Forest Ruins](ancient_forest_ruins) | 20 | Stone ruins swallowed by the primeval forest, now haunted by feral creatures and vengeful spirits of druids. |
 | [Orc Stronghold](orc_stronghold) | 22 | A fortified orc settlement deep in the mountains. Only the brave dare enter. |
-| [Rogue Sanctum](rogue_sanctum) | 25 | The guild's inner refuge — a fortified hideout accessible only to proven members. Trespassers are dealt with swiftly and without mercy. |
+| [Rogue Sanctum](rogue_sanctum) | 25 | The guild's inner refuge, accessible only to proven members. |
 | [Volcanic Depths](volcanic_depths) | 28 | A scorching cavern inhabited by hellhounds and lesser demons. The heat is unbearable! |
 | [The Sunspire](sunspire) | 40 | A sun-tower ruin cracked open by the solstice, spilling heat spirits into the region. Part of the Sunspire Solstice event. |
 | [Dragon's Lair](dragon_lair) | 40 | The legendary home of green dragons. Only master warriors survive this challenge. |
 | [The Hollowfen](hollowfen) | 45 | A mist-drowned marsh of sunken barrows where the harvest dead walk. Part of the Gloomharvest event. |
 | [Infernal Stronghold](infernal_stronghold) | 50 | A fortress of fire and brimstone, ruled by demons and hellhounds. The heat alone can kill the unprepared. |
 | [Cloud Kingdom](cloud_kingdom) | 55 | A realm above the clouds, reached by climbing a legendary beanstalk. Giants roam vast floating islands, sky serpents drift between the cloudbanks, and storm imps crackle with restless energy. Few have seen it. Fewer still have returned to speak of it. |
-| [Ancient Forge](ancient_forge) | 55 | A vast dwarven forge that has burned for centuries without tending. Iron golems and forge demons guard its secrets, and dwarven guardians stand ready to repel any intruder. |
-| [Abyssal Ruins](abyssal_ruins) | 55 | Ancient ruins that exist simultaneously above and below the water's surface. Abyssal leeches, deep horrors, and void guardians protect whatever the ruins were built to contain. |
-| [Arcane Ruins](arcane_ruins) | 55 | The functional underground chambers of a destroyed wizard's tower. Arcane constructs follow their last orders with no master left to countermand them. Corrupted mages drawn to the residual magic make the ruins doubly dangerous. |
-| [Corrupted Sanctum](corrupted_sanctum) | 55 | A shadow-drenched sanctum at the heart of the corrupted canopy. Shadow beasts stalk the halls, twisted treants block the passages, and corrupted mages channel the darkness. |
-| [Guild of Shadows](guild_of_shadows) | 58 | The innermost sanctum of the thieves' guild — a place few have found and fewer have left. The guild's most elite enforcers protect its deepest secrets. |
+| [Ancient Forge](ancient_forge) | 55 | A vast dwarven forge that has burned for centuries without stopping. Fire elementals and forge guardians protect its secrets. |
+| [Abyssal Ruins](abyssal_ruins) | 55 | Ancient ruins that exist simultaneously above and below the mortal plane. Strange abyssal creatures phase in and out of reality. |
+| [Arcane Ruins](arcane_ruins) | 55 | The functional underground chambers of a destroyed wizard's tower. Magical constructs and enchanted guardians still patrol its halls. |
+| [Corrupted Sanctum](corrupted_sanctum) | 55 | A shadow-drenched sanctum at the heart of the corrupted canopy. Dark priests and corrupted beasts guard an ancient evil. |
+| [Guild of Shadows](guild_of_shadows) | 58 | The innermost sanctum of the thieves' guild, guarded by its most elite enforcers. |
 | [The Blightwood](blightwood) | 62 | A rotting forest deep past the Hollowfen, where the Gloomharvest's strongest horrors gather. Part of the Gloomharvest event. |
 | [Ancient Temple](ancient_temple) | 65 | An ancient temple guarded by the most powerful creatures in the realm. Only the strongest warriors dare enter. |
-| [Void Rift](void_rift) | 72 | A tear in reality that bleeds void creatures into the mortal world. The air crackles with chaotic energy and the ground shimmers with otherworldly light. |
-| [Frozen Citadel](frozen_citadel) | 82 | A fortress entombed beneath a glacier for a thousand years. Its halls are preserved in perfect silence, and the ancient defenders still patrol their posts. |
-| [Abyssal Throne](abyssal_throne) | 92 | The deepest point in the known world — a vast cavern where void lords have held dominion since before recorded history. Few have entered. Fewer have returned. |
+| [Void Rift](void_rift) | 72 | A tear in reality where void creatures spill into the mortal world. |
+| [Frozen Citadel](frozen_citadel) | 82 | An ancient fortress encased in a glacier, its defenders frozen in eternal vigil. |
+| [Abyssal Throne](abyssal_throne) | 92 | The deepest point in the known world, ruled by void lords since the dawn of time. |
 
 <table class="footer-links">
     <thead>
@@ -49,7 +49,7 @@ More information about specific dungeons can be found on their particular pages.
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><a href="king_black_dragon">King Black Dragon</a>, <a href="sol_invictus">Sol Invictus, the Sundered Flame</a>, <a href="demon_lord">Demon Lord</a>, <a href="the_hollow_king">The Hollow King</a>, <a href="kraken">Kraken</a>, <a href="balrog">Balrog, Ancient Flame of Udûn</a>, <a href="vault_guardian">Vault Guardian</a>, <a href="void_sovereign">The Void Sovereign</a></td>
+            <td>🐉 <a href="king_black_dragon">King Black Dragon</a>, ☀️ <a href="sol_invictus">Sol Invictus, the Sundered Flame</a>, 😈 <a href="demon_lord">Demon Lord</a>, 🎃 <a href="the_hollow_king">The Hollow King</a>, 🦑 <a href="kraken">Kraken</a>, 🔥 <a href="balrog">Balrog</a>, 🏆 <a href="the_vault_guardian">The Vault Guardian</a>, 🌑 <a href="void_sovereign">The Void Sovereign</a></td>
         </tr>
         <tr>
             <th><a href="Enemies">Enemies</a></th>

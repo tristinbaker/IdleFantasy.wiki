@@ -2,7 +2,7 @@
 
 **Recommended Level:** 20
 
-Stone ruins swallowed by the primeval forest, now haunted by corrupted druids, vine beasts, and forest spirits who guard the grove's ancient secrets.
+Stone ruins swallowed by the primeval forest, now haunted by feral creatures and vengeful spirits of druids.
 
 ## Enemies
 
@@ -19,9 +19,9 @@ Stone ruins swallowed by the primeval forest, now haunted by corrupted druids, v
 | [Bones](Prayer) | [Corrupted Druid](corrupted_druid) |
 | Coins | [Corrupted Druid](corrupted_druid), [Vine Beast](vine_beast), [Forest Spirit](forest_spirit) |
 | Herb | [Corrupted Druid](corrupted_druid) |
-| [Log](Woodcutting) | [Vine Beast](vine_beast) |
+| [Logs](Woodcutting) | [Vine Beast](vine_beast) |
 | Nature Rune | [Corrupted Druid](corrupted_druid), [Forest Spirit](forest_spirit) |
-| [Oak Log](Woodcutting) | [Vine Beast](vine_beast), [Forest Spirit](forest_spirit) |
+| [Oak Logs](Woodcutting) | [Vine Beast](vine_beast), [Forest Spirit](forest_spirit) |
 
 <table class="footer-links">
     <thead>
@@ -36,7 +36,7 @@ Stone ruins swallowed by the primeval forest, now haunted by corrupted druids, v
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><a href="king_black_dragon">King Black Dragon</a>, <a href="sol_invictus">Sol Invictus, the Sundered Flame</a>, <a href="demon_lord">Demon Lord</a>, <a href="the_hollow_king">The Hollow King</a>, <a href="kraken">Kraken</a>, <a href="balrog">Balrog, Ancient Flame of Udûn</a>, <a href="vault_guardian">Vault Guardian</a>, <a href="void_sovereign">The Void Sovereign</a></td>
+            <td>🐉 <a href="king_black_dragon">King Black Dragon</a>, ☀️ <a href="sol_invictus">Sol Invictus, the Sundered Flame</a>, 😈 <a href="demon_lord">Demon Lord</a>, 🎃 <a href="the_hollow_king">The Hollow King</a>, 🦑 <a href="kraken">Kraken</a>, 🔥 <a href="balrog">Balrog</a>, 🏆 <a href="the_vault_guardian">The Vault Guardian</a>, 🌑 <a href="void_sovereign">The Void Sovereign</a></td>
         </tr>
         <tr>
             <th><a href="Enemies">Enemies</a></th>

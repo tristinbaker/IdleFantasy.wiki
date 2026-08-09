@@ -1,4 +1,4 @@
-# <img src='image_15.png' alt='' class='text'> Agility
+# <img src='image_16.png' alt='' class='text'> Agility
 
 Agility reduces session time across **all skills**. Higher levels mean faster sessions everywhere.
 

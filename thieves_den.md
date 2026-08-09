@@ -1,10 +1,10 @@
 # Thieves' Den
 
-**Skill:** Thieving
+**Skill:** [Thieving](Thieving)
 **Level Required:** 1
 **Unlocks:** [Rogue Sanctum](rogue_sanctum)
 
-A labyrinth of tunnels and hideouts beneath the city streets, used by an organised ring of thieves. Someone has left a trail of notes — and they lead somewhere far more dangerous.
+A labyrinth of tunnels beneath the city streets, used by an organised ring of thieves.
 
 ## XP Per Minute
 

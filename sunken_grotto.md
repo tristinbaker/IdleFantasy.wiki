@@ -1,10 +1,10 @@
 # Sunken Grotto
 
-**Skill:** Fishing
+**Skill:** [Fishing](Fishing)
 **Level Required:** 1
 **Unlocks:** [Drowned Temple](drowned_temple)
 
-A sea cave carved by centuries of tides. Strange stone pillars rise from the water — older than any known civilization — and something ancient lurks in the depths.
+A sea cave carved by centuries of tides. Strange stone pillars rise from the water.
 
 ## XP Per Minute
 

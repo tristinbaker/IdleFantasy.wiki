@@ -4,7 +4,7 @@
 |---------------|-----------|
 | 99   | 2,000,000    |
 
-Trade at the legendary Grand Exchange where fortunes are made and lost. Only the most skilled merchants dare attempt this.
+Trade at the legendary Grand Exchange where fortunes are made and lost.
 
 ## XP ranges
 

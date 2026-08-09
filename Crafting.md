@@ -1,4 +1,4 @@
-# <img src='image_8.png' alt='' class='text'> Crafting
+# <img src='image_9.png' alt='' class='text'> Crafting
 
 Create jewellery and other items from precious materials.
 

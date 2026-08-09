@@ -1,11 +1,11 @@
 # Corrupted Canopy
 
-**Skill:** Woodcutting
+**Skill:** [Woodcutting](Woodcutting)
 **Level Required:** 40
 **Requires:** [Ancient Forest Ruins](ancient_forest_ruins) unlocked first
 **Unlocks:** [Corrupted Sanctum](corrupted_sanctum)
 
-A forest where shadow has replaced sunlight. The trees bleed darkness where cut, and the wood writhes in your hands. Only the most experienced woodcutters dare work here.
+A forest where shadow has replaced sunlight. The trees bleed black sap and the air tastes of old magic.
 
 ## XP Per Minute
 
@@ -30,11 +30,11 @@ Drops scale with your skill level within the expedition.
 
 | Level | Possible Drops |
 | --- | --- |
-| Level 40+ | 40% [Maple Log](Woodcutting), 35% [Yew Log](Woodcutting), 25% Teak Log |
-| Level 50+ | 40% [Yew Log](Woodcutting), 30% Teak Log, 20% Mahogany Log, 10% Bird Nest |
-| Level 60+ | 35% [Yew Log](Woodcutting), 30% Mahogany Log, 20% [Magic Log](Woodcutting), 15% Bird Nest |
-| Level 70+ | 35% Mahogany Log, 45% [Magic Log](Woodcutting), 20% Bird Nest |
-| Level 85+ | 25% Mahogany Log, 60% [Magic Log](Woodcutting), 15% Bird Nest |
+| Level 40+ | 40% [Maple Logs](Woodcutting), 35% [Yew Logs](Woodcutting), 25% Teak Log |
+| Level 50+ | 40% [Yew Logs](Woodcutting), 30% Teak Log, 20% Mahogany Log, 10% Bird Nest |
+| Level 60+ | 35% [Yew Logs](Woodcutting), 30% Mahogany Log, 20% [Magic Logs](Woodcutting), 15% Bird Nest |
+| Level 70+ | 35% Mahogany Log, 45% [Magic Logs](Woodcutting), 20% Bird Nest |
+| Level 85+ | 25% Mahogany Log, 60% [Magic Logs](Woodcutting), 15% Bird Nest |
 
 ## Lore Notes
 

@@ -4,7 +4,7 @@
 |---------------|-----------|
 | 80   | 500,000    |
 
-Trade rare commodities in the prestigious merchant district. Only experienced traders are welcome.
+Trade rare commodities in the prestigious merchant district.
 
 ## XP ranges
 

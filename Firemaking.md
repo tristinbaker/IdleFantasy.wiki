@@ -1,4 +1,4 @@
-# <img src='image_9.png' alt='' class='text'> Firemaking
+# <img src='image_10.png' alt='' class='text'> Firemaking
 
 Burn logs from your inventory to gain Firemaking XP. Each log burned produces **ashes** which can be scattered for bonus Prayer XP.
 

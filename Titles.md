@@ -8,20 +8,20 @@ Awarded for completing every quest in a skill's full quest chain. Combat, Agilit
 
 | Title | Requirement |
 | --- | --- |
-| Master Smith | Complete all Smithing quests |
-| Head Chef | Complete all Cooking quests |
-| Master Miner | Complete all Mining quests |
-| Master Angler | Complete all Fishing quests |
-| Master Woodcutter | Complete all Woodcutting quests |
-| Master Fletcher | Complete all Fletching quests |
-| Master Artisan | Complete all Crafting quests |
-| Runemaster | Complete all Runecrafting quests |
-| Master Herbalist | Complete all Herblore quests |
-| Master Builder | Complete all Construction quests |
-| Devout | Complete all Prayer quests |
-| Master Thief | Complete all Thieving quests |
-| Flamekeeper | Complete all Firemaking quests |
-| Slayer | Complete all Slayer quests |
+| Master Smith | Complete all [Smithing](Quests) quests |
+| Head Chef | Complete all [Cooking](Quests) quests |
+| Master Miner | Complete all [Mining](Quests) quests |
+| Master Angler | Complete all [Fishing](Quests) quests |
+| Master Woodcutter | Complete all [Woodcutting](Quests) quests |
+| Master Fletcher | Complete all [Fletching](Quests) quests |
+| Master Artisan | Complete all [Crafting](Quests) quests |
+| Runemaster | Complete all [Runecrafting](Quests) quests |
+| Master Herbalist | Complete all [Herblore](Quests) quests |
+| Master Builder | Complete all [Construction](Quests) quests |
+| Devout | Complete all [Prayer](Quests) quests |
+| Master Thief | Complete all [Thieving](Quests) quests |
+| Flamekeeper | Complete all [Firemaking](Quests) quests |
+| Slayer | Complete all [Slayer](Quests) quests |
 
 ## Guild Mastery
 
@@ -32,7 +32,7 @@ Awarded for reaching the maximum level (10) in a Town guild that has no quest ch
 | Warlord | Reach max level (10) in the Warriors Guild |
 | Marksman | Reach max level (10) in the Archers Guild |
 | Archmage | Reach max level (10) in the Mages Guild |
-| Merchant Prince | Reach max level (10) in the Mercantile Guild |
+| Merchant Prince | Reach max level (10) in the Merchants Guild |
 | Pathfinder | Reach max level (10) in the Agility Guild |
 | Master Farmer | Reach max level (10) in the Farming Guild |
 

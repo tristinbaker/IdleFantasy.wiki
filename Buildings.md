@@ -13,9 +13,9 @@ Increases the XP gained by both workers each session.
 | Tier | Construction Level | Coin Cost | Materials | Bonuses |
 | --- | --- | --- | --- | --- |
 | 0 | — | — | — | No bonus |
-| 1 | 20 | 50,000 | 200× [Plank](Fletching), 100× [Oak Plank](Fletching), 500× [Iron Nail](Smithing) | +10% Worker XP Multiplier |
-| 2 | 45 | 250,000 | 500× [Oak Plank](Fletching), 200× [Willow Plank](Fletching), 1500× [Steel Nail](Smithing) | +20% Worker XP Multiplier |
-| 3 | 70 | 1,000,000 | 1000× [Willow Plank](Fletching), 1000× [Maple Plank](Fletching), 3000× [Mithril Nail](Smithing) | +30% Worker XP Multiplier |
+| 1 | 20 | 50,000 | 200× [Plank](Fletching), 100× [Oak Plank](Fletching), 500× [Iron Nail](Smithing) | +10% Worker XP per session |
+| 2 | 45 | 250,000 | 500× [Oak Plank](Fletching), 200× [Willow Plank](Fletching), 1,500× [Steel Nail](Smithing) | +20% Worker XP per session |
+| 3 | 70 | 1,000,000 | 1,000× [Willow Plank](Fletching), 1,000× [Maple Plank](Fletching), 3,000× [Mithril Nail](Smithing) | +30% Worker XP per session |
 
 ---
 
@@ -26,9 +26,9 @@ Reduces the quantity required for all guild quest targets.
 | Tier | Construction Level | Coin Cost | Materials | Bonuses |
 | --- | --- | --- | --- | --- |
 | 0 | — | — | — | No bonus |
-| 1 | 25 | 75,000 | 300× [Oak Plank](Fletching), 600× [Iron Nail](Smithing) | Quest req. -10% |
-| 2 | 50 | 350,000 | 600× [Willow Plank](Fletching), 1500× [Steel Nail](Smithing) | Quest req. -20% |
-| 3 | 75 | 1,500,000 | 1500× [Maple Plank](Fletching), 500× [Yew Plank](Fletching), 3000× [Mithril Nail](Smithing) | Quest req. -30% |
+| 1 | 25 | 75,000 | 300× [Oak Plank](Fletching), 600× [Iron Nail](Smithing) | -10% guild quest requirements |
+| 2 | 50 | 350,000 | 600× [Willow Plank](Fletching), 1,500× [Steel Nail](Smithing) | -20% guild quest requirements |
+| 3 | 75 | 1,500,000 | 1,500× [Maple Plank](Fletching), 500× [Yew Plank](Fletching), 3,000× [Mithril Nail](Smithing) | -30% guild quest requirements |
 
 ---
 
@@ -40,8 +40,8 @@ Extends the duration of the Prayer blessing activated from the [Prayer](Prayer) 
 | --- | --- | --- | --- | --- |
 | 0 | — | — | — | No bonus |
 | 1 | 30 | 100,000 | 200× [Oak Plank](Fletching), 400× Carved Stone, 500× [Steel Nail](Smithing) | Blessing: 30h |
-| 2 | 55 | 500,000 | 500× [Willow Plank](Fletching), 600× Stone Block, 1500× [Steel Nail](Smithing) | Blessing: 36h |
-| 3 | 80 | 2,000,000 | 800× [Yew Plank](Fletching), 1000× Stone Block, 3000× [Mithril Nail](Smithing) | Blessing: 48h |
+| 2 | 55 | 500,000 | 500× [Willow Plank](Fletching), 600× Stone Block, 1,500× [Steel Nail](Smithing) | Blessing: 36h |
+| 3 | 80 | 2,000,000 | 800× [Yew Plank](Fletching), 1,000× Stone Block, 3,000× [Mithril Nail](Smithing) | Blessing: 48h |
 
 ---
 
@@ -52,9 +52,9 @@ Unlocks additional Carnival minigames, reduces minigame cooldowns, and increases
 | Tier | Construction Level | Coin Cost | Materials | Bonuses |
 | --- | --- | --- | --- | --- |
 | 0 | — | — | — | No bonus |
-| 1 | 35 | 150,000 | 250× [Oak Plank](Fletching), 100× [Willow Plank](Fletching), 600× [Steel Nail](Smithing) | Pick-a-Cup, 7.5 min cooldown, +5% idle ticket chance |
-| 2 | 55 | 600,000 | 600× [Willow Plank](Fletching), 200× [Maple Plank](Fletching), 1500× [Steel Nail](Smithing) | Higher or Lower, +10% idle ticket chance |
-| 3 | 75 | 1,500,000 | 800× [Maple Plank](Fletching), 400× [Yew Plank](Fletching), 2500× [Mithril Nail](Smithing) | 5 min cooldown, +15% idle ticket chance |
+| 1 | 35 | 150,000 | 250× [Oak Plank](Fletching), 100× [Willow Plank](Fletching), 600× [Steel Nail](Smithing) | Unlocks Pick-a-Cup, cooldowns reduced to 7.5 minutes, +5% idle ticket chance |
+| 2 | 55 | 600,000 | 600× [Willow Plank](Fletching), 200× [Maple Plank](Fletching), 1,500× [Steel Nail](Smithing) | Unlocks Higher or Lower, +10% idle ticket chance |
+| 3 | 75 | 1,500,000 | 800× [Maple Plank](Fletching), 400× [Yew Plank](Fletching), 2,500× [Mithril Nail](Smithing) | Cooldowns reduced to 5 minutes, +15% idle ticket chance |
 
 ---
 
@@ -65,57 +65,57 @@ Grants extra [Farming](Farming) plots for growing crops.
 | Tier | Construction Level | Coin Cost | Materials | Bonuses |
 | --- | --- | --- | --- | --- |
 | 0 | — | — | — | No bonus |
-| 1 | 30 | 80,000 | 100× [Plank](Fletching), 200× [Oak Plank](Fletching), 400× [Iron Nail](Smithing) | +1 extra farming plot |
-| 2 | 55 | 400,000 | 400× [Oak Plank](Fletching), 200× [Willow Plank](Fletching), 1000× [Steel Nail](Smithing) | +2 extra farming plots |
+| 1 | 30 | 80,000 | 100× [Plank](Fletching), 200× [Oak Plank](Fletching), 400× [Iron Nail](Smithing) | +1 extra farm plot |
+| 2 | 55 | 400,000 | 400× [Oak Plank](Fletching), 200× [Willow Plank](Fletching), 1,000× [Steel Nail](Smithing) | +2 extra farm plots |
 
 ---
 
 ## Queue Master
 
-No description provided
+Grants extra queue slots allowing you to queue more items than the default 3 slots.
 
 | Tier | Construction Level | Coin Cost | Materials | Bonuses |
 | --- | --- | --- | --- | --- |
 | 0 | — | — | — | No bonus |
-| 1 | 40 | 200,000 | 300× [Oak Plank](Fletching), 100× [Willow Plank](Fletching), 800× [Steel Nail](Smithing) | +1 Queueslots |
-| 2 | 65 | 800,000 | 500× [Willow Plank](Fletching), 300× [Maple Plank](Fletching), 2000× [Mithril Nail](Smithing) | +2 Queueslots |
-| 3 | 90 | 3,000,000 | 1000× [Maple Plank](Fletching), 600× [Yew Plank](Fletching), 4000× [Mithril Nail](Smithing) | +3 Queueslots |
+| 1 | 40 | 200,000 | 300× [Oak Plank](Fletching), 100× [Willow Plank](Fletching), 800× [Steel Nail](Smithing) | +1 extra queue slot |
+| 2 | 65 | 800,000 | 500× [Willow Plank](Fletching), 300× [Maple Plank](Fletching), 2,000× [Mithril Nail](Smithing) | +2 extra queue slots |
+| 3 | 90 | 3,000,000 | 1,000× [Maple Plank](Fletching), 600× [Yew Plank](Fletching), 4,000× [Mithril Nail](Smithing) | +3 extra queue slots |
 
 ---
 
 ## Cape Rack
 
-No description provided
+Enables effects from specific capes even when not equipped.
 
 | Tier | Construction Level | Coin Cost | Materials | Bonuses |
 | --- | --- | --- | --- | --- |
 | 0 | — | — | — | No bonus |
-| 1 | 50 | 150,000 | 500× [Oak Plank](Fletching), 200× Carved Stone, 1000× [Steel Nail](Smithing) | +1 Passivecapecategory |
-| 2 | 75 | 600,000 | 800× [Willow Plank](Fletching), 400× Stone Block, 2000× [Steel Nail](Smithing) | +2 Passivecapecategory |
-| 3 | 90 | 2,000,000 | 1200× [Yew Plank](Fletching), 800× Stone Block, 3000× [Mithril Nail](Smithing) | +3 Passivecapecategory |
+| 1 | 50 | 150,000 | 500× [Oak Plank](Fletching), 200× Carved Stone, 1,000× [Steel Nail](Smithing) | Passive bonuses from Tier 1 (Gathering) capes are active |
+| 2 | 75 | 600,000 | 800× [Willow Plank](Fletching), 400× Stone Block, 2,000× [Steel Nail](Smithing) | Passive bonuses from Tier 1 & 2 (Gathering, Artisan) capes are active |
+| 3 | 90 | 2,000,000 | 1,200× [Yew Plank](Fletching), 800× Stone Block, 3,000× [Mithril Nail](Smithing) | Passive bonuses from all owned capes (Gathering, Artisan, Combat & Guild) are active |
 
 ---
 
-## Artisans Workshop
+## Artisan's Workshop
 
-No description provided
+Allows you to present secondary crafting materials such as ashes during crafting.
 
 | Tier | Construction Level | Coin Cost | Materials | Bonuses |
 | --- | --- | --- | --- | --- |
 | 0 | — | — | — | No bonus |
-| 1 | 80 | 2,000,000 | 1000× [Yew Plank](Fletching), 800× Stone Block, 3000× [Mithril Nail](Smithing) | +0.05 Secondarymaterialsavechance |
-| 2 | 90 | 5,000,000 | 1500× [Magic Plank](Fletching), 1500× Stone Block, 5000× [Mithril Nail](Smithing) | +0.1 Secondarymaterialsavechance |
-| 3 | 99 | 10,000,000 | 3000× [Magic Plank](Fletching), 3000× Stone Block, 10000× [Mithril Nail](Smithing) | +0.15 Secondarymaterialsavechance |
+| 1 | 80 | 2,000,000 | 1,000× [Yew Plank](Fletching), 800× Stone Block, 3,000× [Mithril Nail](Smithing) | 5% chance to preserve secondary crafting materials |
+| 2 | 90 | 5,000,000 | 1,500× [Magic Plank](Fletching), 1,500× Stone Block, 5,000× [Mithril Nail](Smithing) | 10% chance to preserve secondary crafting materials |
+| 3 | 99 | 10,000,000 | 3,000× [Magic Plank](Fletching), 3,000× Stone Block, 10,000× [Mithril Nail](Smithing) | 15% chance to preserve secondary crafting materials |
 
 ---
 
 ## Chronos Spire
 
-No description provided
+Provides further reductions to the session time (excludes Inn workers).
 
 | Tier | Construction Level | Coin Cost | Materials | Bonuses |
 | --- | --- | --- | --- | --- |
 | 0 | — | — | — | No bonus |
-| 1 | 82 | 3,000,000 | 800× [Magic Plank](Fletching), 1000× Stone Block, 3000× [Mithril Nail](Smithing) | +0.02 Playersessionspeedreduction |
-| 2 | 92 | 7,500,000 | 1800× [Magic Plank](Fletching), 2000× Stone Block, 6000× [Mithril Nail](Smithing) | +0.04 Playersessionspeedreduction |
-| 3 | 99 | 15,000,000 | 4000× [Magic Plank](Fletching), 4000× Stone Block, 12000× [Mithril Nail](Smithing) | +0.06 Playersessionspeedreduction |
+| 1 | 82 | 3,000,000 | 800× [Magic Plank](Fletching), 1,000× Stone Block, 3,000× [Mithril Nail](Smithing) | 2% reduction to player session durations |
+| 2 | 92 | 7,500,000 | 1,800× [Magic Plank](Fletching), 2,000× Stone Block, 6,000× [Mithril Nail](Smithing) | 4% reduction to player session durations |
+| 3 | 99 | 15,000,000 | 4,000× [Magic Plank](Fletching), 4,000× Stone Block, 12,000× [Mithril Nail](Smithing) | 6% reduction to player session durations |

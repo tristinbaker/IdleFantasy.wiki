@@ -2,7 +2,7 @@
 
 **Recommended Level:** 55
 
-The functional underground chambers of a destroyed wizard's tower. Arcane constructs follow their last orders with no master left to countermand them. Corrupted mages drawn to the residual magic make the ruins doubly dangerous.
+The functional underground chambers of a destroyed wizard's tower. Magical constructs and enchanted guardians still patrol its halls.
 
 ## Enemies
 
@@ -22,7 +22,7 @@ The functional underground chambers of a destroyed wizard's tower. Arcane constr
 | [Chaos Rune](Runecrafting) | [Arcane Construct](arcane_construct), [Corrupted Mage](corrupted_mage) |
 | Coins | [Arcane Construct](arcane_construct), [Corrupted Mage](corrupted_mage), [Void Guardian](void_guardian) |
 | [Death Rune](Runecrafting) | [Arcane Construct](arcane_construct), [Void Guardian](void_guardian) |
-| [Magic Log](Woodcutting) | [Corrupted Mage](corrupted_mage) |
+| [Magic Logs](Woodcutting) | [Corrupted Mage](corrupted_mage) |
 | Nature Rune | [Corrupted Mage](corrupted_mage) |
 
 <table class="footer-links">
@@ -38,7 +38,7 @@ The functional underground chambers of a destroyed wizard's tower. Arcane constr
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><a href="king_black_dragon">King Black Dragon</a>, <a href="sol_invictus">Sol Invictus, the Sundered Flame</a>, <a href="demon_lord">Demon Lord</a>, <a href="the_hollow_king">The Hollow King</a>, <a href="kraken">Kraken</a>, <a href="balrog">Balrog, Ancient Flame of Udûn</a>, <a href="vault_guardian">Vault Guardian</a>, <a href="void_sovereign">The Void Sovereign</a></td>
+            <td>🐉 <a href="king_black_dragon">King Black Dragon</a>, ☀️ <a href="sol_invictus">Sol Invictus, the Sundered Flame</a>, 😈 <a href="demon_lord">Demon Lord</a>, 🎃 <a href="the_hollow_king">The Hollow King</a>, 🦑 <a href="kraken">Kraken</a>, 🔥 <a href="balrog">Balrog</a>, 🏆 <a href="the_vault_guardian">The Vault Guardian</a>, 🌑 <a href="void_sovereign">The Void Sovereign</a></td>
         </tr>
         <tr>
             <th><a href="Enemies">Enemies</a></th>

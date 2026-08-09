@@ -1,4 +1,4 @@
-# <img src='image_10.png' alt='' class='text'> Runecrafting
+# <img src='image_11.png' alt='' class='text'> Runecrafting
 
 Craft runes from Rune Essence. Higher Runecrafting levels unlock stronger runes. At level 50+ you produce 2 runes per essence; at level 75+ you produce 3.
 

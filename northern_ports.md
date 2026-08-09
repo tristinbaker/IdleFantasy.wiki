@@ -4,7 +4,7 @@
 |---------------|-----------|
 | 60   | 150,000    |
 
-Sail precious cargo to the northern port cities. High risk, high variance.
+Sail precious cargo to the northern port cities. High risk, high reward.
 
 ## XP ranges
 
