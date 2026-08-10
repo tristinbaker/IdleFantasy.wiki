@@ -47,7 +47,7 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Adamantite Order | 6 | Mine 2500 Adamantite Ore for the Mining Guild. | 40,000 coins, 90,000 XP, 40× [Mithril Bar](Smithing), 80× [Raw Monkfish](Fishing), 30× [Yew Logs](Woodcutting) |
 | Platinum Haul | 7 | Mine 2000 Platinum Ore for the Mining Guild. | 60,000 coins, 140,000 XP, 30× [Adamantite Bar](Smithing), 60× [Raw Shark](Fishing), 20× [Magic Logs](Woodcutting) |
 | Runite Reserve | 8 | Mine 3500 Runite Ore for the Mining Guild. | 80,000 coins, 200,000 XP, 20× [Runite Bar](Smithing), 40× [Raw Manta Ray](Fishing), 15× [Redwood Logs](Woodcutting) |
-| Master Miner | 9 | Mine 5000 Platinum Ore for the Mining Guild. | 100,000 coins, 350,000 XP, 40× [Runite Bar](Smithing), 20× [Raw Sea Turtle](Fishing), 3× Diamond, 1× [Mining Guild Cape](Equipment) |
+| Master Miner | 9 | Mine 5000 Platinum Ore for the Mining Guild. | 100,000 coins, 350,000 XP, 40× [Runite Bar](Smithing), 20× [Raw Sea Turtle](Fishing), 3× Diamond |
 
 
 ## Fishing Guild
@@ -63,7 +63,7 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Monkfish Order | 6 | Catch 2000 Raw Monkfish for the Fishing Guild. | 40,000 coins, 90,000 XP, 60× [Adamantite Ore](Mining), 30× [Yew Logs](Woodcutting) |
 | Shark Hunt | 7 | Catch 2000 Raw Shark for the Fishing Guild. | 60,000 coins, 140,000 XP, 50× [Platinum Ore](Mining), 20× [Magic Logs](Woodcutting), 3× Ruby |
 | Manta Ray Reserve | 8 | Catch 3000 Raw Manta Ray for the Fishing Guild. | 80,000 coins, 200,000 XP, 40× [Runite Ore](Mining), 15× [Redwood Logs](Woodcutting), 2× Diamond |
-| Master Fisher | 9 | Catch 1500 Raw Sea Turtle for the Fishing Guild. | 100,000 coins, 350,000 XP, 60× [Runite Ore](Mining), 4× Diamond, 25× [Redwood Logs](Woodcutting), 1× [Fishing Guild Cape](Equipment) |
+| Master Fisher | 9 | Catch 1500 Raw Sea Turtle for the Fishing Guild. | 100,000 coins, 350,000 XP, 60× [Runite Ore](Mining), 4× Diamond, 25× [Redwood Logs](Woodcutting) |
 
 
 ## Woodcutting Guild
@@ -79,7 +79,7 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Redwood Stockpile | 6 | Chop 1200 Redwood Logs for the Woodcutting Guild. | 40,000 coins, 90,000 XP, 50× [Raw Shark](Fishing), 30× [Platinum Ore](Mining) |
 | Ancient Timber | 7 | Chop 2500 Magic Logs for the Woodcutting Guild. | 60,000 coins, 140,000 XP, 40× [Raw Manta Ray](Fishing), 30× [Runite Ore](Mining) |
 | Redwood Legacy | 8 | Chop 3500 Redwood Logs for the Woodcutting Guild. | 80,000 coins, 200,000 XP, 20× [Raw Sea Turtle](Fishing), 2× Diamond |
-| Master Woodcutter | 9 | Chop 5000 Redwood Logs for the Woodcutting Guild. | 100,000 coins, 350,000 XP, 50× [Runite Ore](Mining), 4× Diamond, 30× [Raw Sea Turtle](Fishing), 1× [Woodcutting Guild Cape](Equipment) |
+| Master Woodcutter | 9 | Chop 5000 Redwood Logs for the Woodcutting Guild. | 100,000 coins, 350,000 XP, 50× [Runite Ore](Mining), 4× Diamond, 30× [Raw Sea Turtle](Fishing) |
 
 
 ## Farming Guild
@@ -95,7 +95,7 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Dragon Fruit Yield | 6 | Harvest 30 Dragon Fruit for the Farming Guild. | 40,000 coins, 90,000 XP, 50× [Raw Shark](Fishing), 20× [Magic Logs](Woodcutting) |
 | Golden Wheat | 7 | Harvest 50 Golden Wheat for the Farming Guild. | 60,000 coins, 140,000 XP, 40× [Raw Manta Ray](Fishing), 30× [Runite Ore](Mining), 15× [Redwood Logs](Woodcutting) |
 | Spirit Herbs | 8 | Harvest 30 Spirit Herb for the Farming Guild. | 80,000 coins, 200,000 XP, 20× [Raw Sea Turtle](Fishing), 2× Diamond, 40× [Runite Ore](Mining) |
-| Master Farmer | 9 | Harvest 15 Void Lotus for the Farming Guild. | 100,000 coins, 350,000 XP, 50× [Runite Ore](Mining), 25× [Redwood Logs](Woodcutting), 4× Diamond, 1× [Farming Guild Cape](Equipment) |
+| Master Farmer | 9 | Harvest 15 Void Lotus for the Farming Guild. | 100,000 coins, 350,000 XP, 50× [Runite Ore](Mining), 25× [Redwood Logs](Woodcutting), 4× Diamond |
 
 
 ## Thieves Guild
@@ -111,7 +111,7 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Armed and Nimble | 6 | Pickpocket the Royal Guard 300 times for the Thieves Guild. | 40,000 coins, 90,000 XP, 40× [Blood Rune](Runecrafting), 1× Diamond |
 | Knights Folly | 7 | Pickpocket the Knight 250 times for the Thieves Guild. | 60,000 coins, 140,000 XP, 3× Diamond, 60× [Blood Rune](Runecrafting) |
 | Sacred Pockets | 8 | Pickpocket the Bishop 200 times for the Thieves Guild. | 80,000 coins, 200,000 XP, 5× Diamond, 80× [Blood Rune](Runecrafting) |
-| Master Thief | 9 | Pickpocket the High Priest 350 times for the Thieves Guild. | 100,000 coins, 350,000 XP, 10× Diamond, 100× [Blood Rune](Runecrafting), 1× [Thieving Guild Cape](Equipment) |
+| Master Thief | 9 | Pickpocket the High Priest 350 times for the Thieves Guild. | 100,000 coins, 350,000 XP, 10× Diamond, 100× [Blood Rune](Runecrafting) |
 
 
 ## Smithing Guild
@@ -127,7 +127,7 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Runite Smelter | 6 | Smith 150 Runite Bar for the Smithing Guild. | 40,000 coins, 90,000 XP, 120× [Runite Ore](Mining), 400× [Coal](Mining) |
 | Weapons Cache | 7 | Smith 700 Mithril Bar for the Smithing Guild. | 60,000 coins, 140,000 XP, 400× [Mithril Ore](Mining), 600× [Coal](Mining), 30× [Raw Shark](Fishing) |
 | Armour Vault | 8 | Smith 500 Adamantite Bar for the Smithing Guild. | 80,000 coins, 200,000 XP, 400× [Adamantite Ore](Mining), 50× [Runite Ore](Mining), 3× Diamond |
-| Master Smith | 9 | Smith 350 Runite Bar for the Smithing Guild. | 100,000 coins, 350,000 XP, 250× [Runite Ore](Mining), 5× Diamond, 30× [Raw Manta Ray](Fishing), 1× [Smithing Guild Cape](Equipment) |
+| Master Smith | 9 | Smith 350 Runite Bar for the Smithing Guild. | 100,000 coins, 350,000 XP, 250× [Runite Ore](Mining), 5× Diamond, 30× [Raw Manta Ray](Fishing) |
 
 
 ## Cooks Guild
@@ -143,7 +143,7 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Shark Special | 6 | Cook 1000 Cooked Shark for the Cooks Guild. | 40,000 coins, 90,000 XP, 200× [Raw Shark](Fishing), 25× [Platinum Ore](Mining) |
 | Mutton Marathon | 7 | Cook 2500 Cooked Mutton for the Cooks Guild. | 60,000 coins, 140,000 XP, 2,800× Raw Mutton, 25× [Runite Ore](Mining) |
 | Sea Turtle Feast | 8 | Cook 2000 Cooked Sea Turtle for the Cooks Guild. | 80,000 coins, 200,000 XP, 100× [Raw Sea Turtle](Fishing), 2× Diamond |
-| Master Chef | 9 | Cook 1000 Cooked Sea Turtle for the Cooks Guild. | 100,000 coins, 350,000 XP, 250× [Raw Sea Turtle](Fishing), 5× Diamond, 40× [Runite Ore](Mining), 1× [Cooking Guild Cape](Equipment) |
+| Master Chef | 9 | Cook 1000 Cooked Sea Turtle for the Cooks Guild. | 100,000 coins, 350,000 XP, 250× [Raw Sea Turtle](Fishing), 5× Diamond, 40× [Runite Ore](Mining) |
 
 
 ## Fletchers Guild
@@ -159,7 +159,7 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Runite Quiver | 6 | Fletch 3000 Runite Arrows for the Fletchers Guild. | 40,000 coins, 90,000 XP, 50× [Magic Logs](Woodcutting), 30× [Runite Ore](Mining) |
 | Yew Longbows | 7 | Fletch 150 Yew Longbow for the Fletchers Guild. | 60,000 coins, 140,000 XP, 120× [Yew Logs](Woodcutting), 30× [Raw Shark](Fishing) |
 | Magic Longbows | 8 | Fletch 120 Magic Longbow for the Fletchers Guild. | 80,000 coins, 200,000 XP, 100× [Magic Logs](Woodcutting), 2× Diamond |
-| Master Fletcher | 9 | Fletch 5000 Runite Arrows for the Fletchers Guild. | 100,000 coins, 350,000 XP, 50× [Runite Ore](Mining), 80× [Magic Logs](Woodcutting), 4× Diamond, 1× [Fletching Guild Cape](Equipment) |
+| Master Fletcher | 9 | Fletch 5000 Runite Arrows for the Fletchers Guild. | 100,000 coins, 350,000 XP, 50× [Runite Ore](Mining), 80× [Magic Logs](Woodcutting), 4× Diamond |
 
 
 ## Crafting Guild
@@ -175,7 +175,7 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Platinum Jewels | 6 | Craft 200 Platinum Ring for the Crafting Guild. | 40,000 coins, 90,000 XP, 120× [Platinum Ore](Mining), 40× [Raw Shark](Fishing) |
 | Platinum Necklaces | 7 | Craft 300 Platinum Necklace for the Crafting Guild. | 60,000 coins, 140,000 XP, 150× [Platinum Ore](Mining), 30× [Raw Manta Ray](Fishing) |
 | Gem Hoard | 8 | Craft 200 Platinum Diamond Ring for the Crafting Guild. | 80,000 coins, 200,000 XP, 100× [Platinum Ore](Mining), 100× Diamond, 20× [Raw Sea Turtle](Fishing) |
-| Master Crafter | 9 | Craft 400 Platinum Diamond Necklace for the Crafting Guild. | 100,000 coins, 350,000 XP, 150× Diamond, 40× [Runite Ore](Mining), 30× [Raw Sea Turtle](Fishing), 1× [Crafting Guild Cape](Equipment) |
+| Master Crafter | 9 | Craft 400 Platinum Diamond Necklace for the Crafting Guild. | 100,000 coins, 350,000 XP, 150× Diamond, 40× [Runite Ore](Mining), 30× [Raw Sea Turtle](Fishing) |
 
 
 ## Runecrafters Guild
@@ -191,7 +191,7 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Blood Reserve | 6 | Craft 2000 Blood Rune for the Runecrafters Guild. | 40,000 coins, 90,000 XP, 600× [Rune Essence](Mining), 40× [Raw Shark](Fishing) |
 | Rune Vault | 7 | Craft 5000 Blood Rune for the Runecrafters Guild. | 60,000 coins, 140,000 XP, 1,200× [Rune Essence](Mining), 30× [Raw Manta Ray](Fishing) |
 | Arcane Stockpile | 8 | Craft 8000 Blood Rune for the Runecrafters Guild. | 80,000 coins, 200,000 XP, 2,400× [Rune Essence](Mining), 2× Diamond, 20× [Raw Sea Turtle](Fishing) |
-| Master Runecraftsman | 9 | Craft 12000 Blood Rune for the Runecrafters Guild. | 100,000 coins, 350,000 XP, 5,000× [Rune Essence](Mining), 5× Diamond, 40× [Runite Ore](Mining), 1× [Runecrafting Guild Cape](Equipment) |
+| Master Runecraftsman | 9 | Craft 12000 Blood Rune for the Runecrafters Guild. | 100,000 coins, 350,000 XP, 5,000× [Rune Essence](Mining), 5× Diamond, 40× [Runite Ore](Mining) |
 
 
 ## Herblorists Guild
@@ -207,7 +207,7 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Super Ranging | 6 | Brew 300 Super Ranging Potion for the Herblorists Guild. | 40,000 coins, 90,000 XP, 40× [Raw Shark](Fishing), 25× [Platinum Ore](Mining) |
 | Super Magic | 7 | Brew 350 Super Magic Potion for the Herblorists Guild. | 60,000 coins, 140,000 XP, 30× [Raw Manta Ray](Fishing), 25× [Runite Ore](Mining) |
 | Overload Stockpile | 8 | Brew 200 Overload Potion for the Herblorists Guild. | 80,000 coins, 200,000 XP, 20× [Raw Sea Turtle](Fishing), 2× Diamond, 30× [Runite Ore](Mining) |
-| Master Herbalist | 9 | Brew 500 Overload Potion for the Herblorists Guild. | 100,000 coins, 350,000 XP, 5× Diamond, 50× [Runite Ore](Mining), 30× [Raw Sea Turtle](Fishing), 1× [Herblore Guild Cape](Equipment) |
+| Master Herbalist | 9 | Brew 500 Overload Potion for the Herblorists Guild. | 100,000 coins, 350,000 XP, 5× Diamond, 50× [Runite Ore](Mining), 30× [Raw Sea Turtle](Fishing) |
 
 
 ## Firemakers Guild
@@ -223,7 +223,7 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Redwood Bonfire | 6 | Burn 600 Redwood Logs for the Firemakers Guild. | 40,000 coins, 90,000 XP, 60× [Redwood Logs](Woodcutting), 40× [Raw Shark](Fishing) |
 | Ancient Flame | 7 | Burn 2000 Magic Logs for the Firemakers Guild. | 60,000 coins, 140,000 XP, 30× [Runite Ore](Mining), 30× [Raw Manta Ray](Fishing) |
 | Redwood Legacy | 8 | Burn 3000 Redwood Logs for the Firemakers Guild. | 80,000 coins, 200,000 XP, 3× Diamond, 20× [Raw Sea Turtle](Fishing) |
-| Master Firemaker | 9 | Burn 5000 Redwood Logs for the Firemakers Guild. | 100,000 coins, 350,000 XP, 150× [Redwood Logs](Woodcutting), 5× Diamond, 40× [Runite Ore](Mining), 1× [Firemaking Guild Cape](Equipment) |
+| Master Firemaker | 9 | Burn 5000 Redwood Logs for the Firemakers Guild. | 100,000 coins, 350,000 XP, 150× [Redwood Logs](Woodcutting), 5× Diamond, 40× [Runite Ore](Mining) |
 
 
 ## Builders Guild
@@ -239,7 +239,7 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Cabinet Meeting | 6 | Build 240 Willow Cabinet for the Builders Guild. | 40,000 coins, 180,000 XP, 250× [Willow Plank](Fletching), 300× [Steel Nail](Smithing) |
 | Dressed to Impress | 7 | Build 240 Maple Dresser for the Builders Guild. | 60,000 coins, 280,000 XP, 250× [Maple Plank](Fletching), 250× [Mithril Nail](Smithing) |
 | Wardrobe Change | 8 | Build 270 Yew Wardrobe for the Builders Guild. | 80,000 coins, 400,000 XP, 300× [Yew Plank](Fletching), 300× [Mithril Nail](Smithing) |
-| Fit for a King | 9 | Build 300 Magic Throne for the Builders Guild. | 100,000 coins, 700,000 XP, 300× [Magic Plank](Fletching), 400× [Mithril Nail](Smithing), 4× Diamond, 1× [Construction Guild Cape](Equipment) |
+| Fit for a King | 9 | Build 300 Magic Throne for the Builders Guild. | 100,000 coins, 700,000 XP, 300× [Magic Plank](Fletching), 400× [Mithril Nail](Smithing), 4× Diamond |
 
 
 ## Warriors Guild
@@ -255,7 +255,7 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Champion | 6 | Defeat 12000 enemies using melee combat. | 40,000 coins, 90,000 XP, 40× [Platinum Ore](Mining), 50× [Raw Shark](Fishing), 15× [Redwood Logs](Woodcutting) |
 | Warlord | 7 | Defeat 18000 enemies using melee combat. | 60,000 coins, 140,000 XP, 35× [Runite Ore](Mining), 40× [Raw Manta Ray](Fishing), 5× Emerald |
 | Conqueror | 8 | Defeat 25000 enemies using melee combat. | 80,000 coins, 200,000 XP, 50× [Runite Ore](Mining), 20× [Raw Sea Turtle](Fishing), 5× Ruby |
-| Master Warrior | 9 | Defeat 35000 enemies using melee combat. | 100,000 coins, 350,000 XP, 80× [Runite Ore](Mining), 5× Diamond, 30× [Raw Sea Turtle](Fishing), 1× [Warriors Guild Cape](Equipment) |
+| Master Warrior | 9 | Defeat 35000 enemies using melee combat. | 100,000 coins, 350,000 XP, 80× [Runite Ore](Mining), 5× Diamond, 30× [Raw Sea Turtle](Fishing) |
 
 
 ## Archers Guild
@@ -271,7 +271,7 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Sniper | 6 | Defeat 12000 enemies using ranged combat. | 40,000 coins, 90,000 XP, 25× [Redwood Logs](Woodcutting), 50× [Raw Shark](Fishing), 10× Sapphire |
 | Hawkeye | 7 | Defeat 18000 enemies using ranged combat. | 60,000 coins, 140,000 XP, 35× [Runite Ore](Mining), 40× [Raw Manta Ray](Fishing), 5× Emerald |
 | Phantom | 8 | Defeat 25000 enemies using ranged combat. | 80,000 coins, 200,000 XP, 50× [Runite Ore](Mining), 20× [Raw Sea Turtle](Fishing), 5× Ruby |
-| Master Archer | 9 | Defeat 35000 enemies using ranged combat. | 100,000 coins, 350,000 XP, 60× [Magic Logs](Woodcutting), 5× Diamond, 30× [Raw Sea Turtle](Fishing), 1× [Archers Guild Cape](Equipment) |
+| Master Archer | 9 | Defeat 35000 enemies using ranged combat. | 100,000 coins, 350,000 XP, 60× [Magic Logs](Woodcutting), 5× Diamond, 30× [Raw Sea Turtle](Fishing) |
 
 
 ## Mages Guild
@@ -287,7 +287,7 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Archmage | 6 | Defeat 12000 enemies using magic combat. | 40,000 coins, 90,000 XP, 400× [Blood Rune](Runecrafting), 50× [Raw Shark](Fishing), 25× [Platinum Ore](Mining) |
 | Lich | 7 | Defeat 18000 enemies using magic combat. | 60,000 coins, 140,000 XP, 600× [Blood Rune](Runecrafting), 40× [Raw Manta Ray](Fishing), 25× [Runite Ore](Mining) |
 | Spellweaver | 8 | Defeat 25000 enemies using magic combat. | 80,000 coins, 200,000 XP, 1,000× [Blood Rune](Runecrafting), 20× [Raw Sea Turtle](Fishing), 2× Diamond |
-| Grand Magus | 9 | Defeat 35000 enemies using magic combat. | 100,000 coins, 350,000 XP, 2,000× [Blood Rune](Runecrafting), 5× Diamond, 30× [Raw Sea Turtle](Fishing), 1× [Mages Guild Cape](Equipment) |
+| Grand Magus | 9 | Defeat 35000 enemies using magic combat. | 100,000 coins, 350,000 XP, 2,000× [Blood Rune](Runecrafting), 5× Diamond, 30× [Raw Sea Turtle](Fishing) |
 
 
 ## Slayers Guild
@@ -303,7 +303,7 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Veteran Slayer | 6 | Complete 22 slayer tasks for the Slayers Guild. | 45,000 coins, 250,000 XP, 40× [Dragon Bone](Prayer) |
 | A Thousand Fangs | 7 | Defeat 1500 enemies while on a slayer task. | 60,000 coins, 400,000 XP, 80× [Dragon Bone](Prayer) |
 | Master of the Hunt | 8 | Complete 38 slayer tasks for the Slayers Guild. | 80,000 coins, 550,000 XP, 120× [Dragon Bone](Prayer) |
-| Deathbringer | 9 | Complete 60 slayer tasks for the Slayers Guild. | 100,000 coins, 700,000 XP, 200× [Dragon Bone](Prayer), 1× [Slayer Guild Cape](Equipment) |
+| Deathbringer | 9 | Complete 60 slayer tasks for the Slayers Guild. | 100,000 coins, 700,000 XP, 200× [Dragon Bone](Prayer) |
 
 
 ## Prayer Guild
@@ -319,7 +319,7 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Blessed | 6 | Bury 8000 bones for the Prayer Guild. | 40,000 coins, 90,000 XP, 50× [Raw Shark](Fishing), 30× [Platinum Ore](Mining), 15× [Redwood Logs](Woodcutting) |
 | Divine | 7 | Bury 12000 bones for the Prayer Guild. | 60,000 coins, 140,000 XP, 40× [Raw Manta Ray](Fishing), 30× [Runite Ore](Mining), 5× Emerald |
 | Transcendent | 8 | Bury 18000 bones for the Prayer Guild. | 80,000 coins, 200,000 XP, 20× [Raw Sea Turtle](Fishing), 2× Diamond, 40× [Runite Ore](Mining) |
-| High Priest | 9 | Bury 25000 bones for the Prayer Guild. | 100,000 coins, 350,000 XP, 5× Diamond, 60× [Runite Ore](Mining), 30× [Raw Sea Turtle](Fishing), 1× [Prayer Guild Cape](Equipment) |
+| High Priest | 9 | Bury 25000 bones for the Prayer Guild. | 100,000 coins, 350,000 XP, 5× Diamond, 60× [Runite Ore](Mining), 30× [Raw Sea Turtle](Fishing) |
 
 
 ## Merchants Guild
@@ -335,7 +335,7 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Trade Baron | 6 | Complete 120 Northern Ports trades for the Merchants Guild. | 800,000 coins, 1,000,000 XP,  |
 | Grand Merchant | 7 | Complete 200 Merchant's Quarter trades for the Merchants Guild. | 2,000,000 coins, 2,500,000 XP,  |
 | Legendary Trader | 8 | Complete 350 Merchant's Quarter trades for the Merchants Guild. | 5,000,000 coins, 6,000,000 XP,  |
-| Exchange Master | 9 | Complete 500 Grand Exchange trades for the Merchants Guild. | 10,000,000 coins, 12,000,000 XP, 1× [Mercantile Guild Cape](Equipment) |
+| Exchange Master | 9 | Complete 500 Grand Exchange trades for the Merchants Guild. | 10,000,000 coins, 12,000,000 XP,  |
 
 
 ## Agility Guild
@@ -351,5 +351,5 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Elite Runner | 6 | Complete 80 Legendary Course sessions for the Agility Guild. | 40,000 coins, 90,000 XP, 50× [Raw Shark](Fishing), 30× [Platinum Ore](Mining), 20× [Magic Logs](Woodcutting) |
 | Relentless | 7 | Complete 120 Mythic Course sessions for the Agility Guild. | 60,000 coins, 140,000 XP, 40× [Raw Manta Ray](Fishing), 30× [Runite Ore](Mining) |
 | Indomitable | 8 | Complete 170 Divine Course sessions for the Agility Guild. | 80,000 coins, 200,000 XP, 20× [Raw Sea Turtle](Fishing), 2× Diamond, 20× [Redwood Logs](Woodcutting) |
-| Master of Movement | 9 | Complete 250 Transcendent Course sessions for the Agility Guild. | 100,000 coins, 350,000 XP, 5× Diamond, 50× [Runite Ore](Mining), 30× [Raw Sea Turtle](Fishing), 1× [Agility Guild Cape](Equipment) |
+| Master of Movement | 9 | Complete 250 Transcendent Course sessions for the Agility Guild. | 100,000 coins, 350,000 XP, 5× Diamond, 50× [Runite Ore](Mining), 30× [Raw Sea Turtle](Fishing) |
 
