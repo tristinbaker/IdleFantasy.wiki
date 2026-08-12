@@ -327,29 +327,29 @@ Each guild also offers a rotating daily quest, refreshed at 6 AM, that counts to
 | Quest | Guild Level | Goal | Rewards |
 | --- | --- | --- | --- |
 | First Trade | 0 | Complete 1 Local Market trades for the Merchants Guild. | 3,000 coins, 5,000 XP,  |
-| Budding Merchant | 1 | Complete 5 River Trading Post trades for the Merchants Guild. | 10,000 coins, 15,000 XP,  |
-| River Trader | 2 | Complete 10 River Trading Post trades for the Merchants Guild. | 25,000 coins, 40,000 XP,  |
-| Caravan Master | 3 | Complete 20 Eastern Caravan trades for the Merchants Guild. | 60,000 coins, 90,000 XP,  |
-| Port Authority | 4 | Complete 40 Eastern Caravan trades for the Merchants Guild. | 150,000 coins, 200,000 XP,  |
-| Merchant Prince | 5 | Complete 75 Northern Ports trades for the Merchants Guild. | 400,000 coins, 500,000 XP,  |
-| Trade Baron | 6 | Complete 120 Northern Ports trades for the Merchants Guild. | 800,000 coins, 1,000,000 XP,  |
-| Grand Merchant | 7 | Complete 200 Merchant's Quarter trades for the Merchants Guild. | 2,000,000 coins, 2,500,000 XP,  |
-| Legendary Trader | 8 | Complete 350 Merchant's Quarter trades for the Merchants Guild. | 5,000,000 coins, 6,000,000 XP,  |
-| Exchange Master | 9 | Complete 500 Grand Exchange trades for the Merchants Guild. | 10,000,000 coins, 12,000,000 XP,  |
+| Budding Merchant | 1 | Complete 4 River Trading Post trades for the Merchants Guild. | 10,000 coins, 15,000 XP,  |
+| River Trader | 2 | Complete 8 River Trading Post trades for the Merchants Guild. | 25,000 coins, 40,000 XP,  |
+| Caravan Master | 3 | Complete 12 Eastern Caravan trades for the Merchants Guild. | 60,000 coins, 90,000 XP,  |
+| Port Authority | 4 | Complete 18 Eastern Caravan trades for the Merchants Guild. | 150,000 coins, 200,000 XP,  |
+| Merchant Prince | 5 | Complete 25 Northern Ports trades for the Merchants Guild. | 400,000 coins, 500,000 XP,  |
+| Trade Baron | 6 | Complete 34 Northern Ports trades for the Merchants Guild. | 800,000 coins, 1,000,000 XP,  |
+| Grand Merchant | 7 | Complete 45 Merchant's Quarter trades for the Merchants Guild. | 2,000,000 coins, 2,500,000 XP,  |
+| Legendary Trader | 8 | Complete 60 Merchant's Quarter trades for the Merchants Guild. | 5,000,000 coins, 6,000,000 XP,  |
+| Exchange Master | 9 | Complete 75 Grand Exchange trades for the Merchants Guild. | 10,000,000 coins, 12,000,000 XP,  |
 
 
 ## Agility Guild
 
 | Quest | Guild Level | Goal | Rewards |
 | --- | --- | --- | --- |
-| First Laps | 0 | Complete 3 Beginner Course sessions for the Agility Guild. | 1,000 coins, 3,000 XP, 60× [Raw Trout](Fishing), 50× [Copper Ore](Mining) |
-| Dedicated Runner | 1 | Complete 6 Novice Course sessions for the Agility Guild. | 2,500 coins, 6,000 XP, 60× [Raw Salmon](Fishing), 60× [Iron Ore](Mining) |
-| Endurance Run | 2 | Complete 12 Intermediate Course sessions for the Agility Guild. | 5,000 coins, 12,000 XP, 80× [Raw Tuna](Fishing), 80× [Coal](Mining), 40× [Oak Logs](Woodcutting) |
-| Obstacle Expert | 3 | Complete 20 Expert Course sessions for the Agility Guild. | 8,000 coins, 20,000 XP, 60× [Raw Lobster](Fishing), 50× [Mithril Ore](Mining) |
-| Swift Feet | 4 | Complete 35 Master Course sessions for the Agility Guild. | 15,000 coins, 35,000 XP, 60× [Raw Swordfish](Fishing), 40× [Adamantite Ore](Mining) |
-| Course Master | 5 | Complete 55 Champion Course sessions for the Agility Guild. | 25,000 coins, 55,000 XP, 60× [Raw Monkfish](Fishing), 30× [Yew Logs](Woodcutting), 30× [Gold Ore](Mining) |
-| Elite Runner | 6 | Complete 80 Legendary Course sessions for the Agility Guild. | 40,000 coins, 90,000 XP, 50× [Raw Shark](Fishing), 30× [Platinum Ore](Mining), 20× [Magic Logs](Woodcutting) |
-| Relentless | 7 | Complete 120 Mythic Course sessions for the Agility Guild. | 60,000 coins, 140,000 XP, 40× [Raw Manta Ray](Fishing), 30× [Runite Ore](Mining) |
-| Indomitable | 8 | Complete 170 Divine Course sessions for the Agility Guild. | 80,000 coins, 200,000 XP, 20× [Raw Sea Turtle](Fishing), 2× Diamond, 20× [Redwood Logs](Woodcutting) |
-| Master of Movement | 9 | Complete 250 Transcendent Course sessions for the Agility Guild. | 100,000 coins, 350,000 XP, 5× Diamond, 50× [Runite Ore](Mining), 30× [Raw Sea Turtle](Fishing) |
+| First Laps | 0 | Complete 1 Beginner Course sessions for the Agility Guild. | 1,000 coins, 3,000 XP, 60× [Raw Trout](Fishing), 50× [Copper Ore](Mining) |
+| Dedicated Runner | 1 | Complete 4 Novice Course sessions for the Agility Guild. | 2,500 coins, 6,000 XP, 60× [Raw Salmon](Fishing), 60× [Iron Ore](Mining) |
+| Endurance Run | 2 | Complete 8 Intermediate Course sessions for the Agility Guild. | 5,000 coins, 12,000 XP, 80× [Raw Tuna](Fishing), 80× [Coal](Mining), 40× [Oak Logs](Woodcutting) |
+| Obstacle Expert | 3 | Complete 12 Expert Course sessions for the Agility Guild. | 8,000 coins, 20,000 XP, 60× [Raw Lobster](Fishing), 50× [Mithril Ore](Mining) |
+| Swift Feet | 4 | Complete 18 Master Course sessions for the Agility Guild. | 15,000 coins, 35,000 XP, 60× [Raw Swordfish](Fishing), 40× [Adamantite Ore](Mining) |
+| Course Master | 5 | Complete 25 Champion Course sessions for the Agility Guild. | 25,000 coins, 55,000 XP, 60× [Raw Monkfish](Fishing), 30× [Yew Logs](Woodcutting), 30× [Gold Ore](Mining) |
+| Elite Runner | 6 | Complete 34 Legendary Course sessions for the Agility Guild. | 40,000 coins, 90,000 XP, 50× [Raw Shark](Fishing), 30× [Platinum Ore](Mining), 20× [Magic Logs](Woodcutting) |
+| Relentless | 7 | Complete 45 Mythic Course sessions for the Agility Guild. | 60,000 coins, 140,000 XP, 40× [Raw Manta Ray](Fishing), 30× [Runite Ore](Mining) |
+| Indomitable | 8 | Complete 60 Divine Course sessions for the Agility Guild. | 80,000 coins, 200,000 XP, 20× [Raw Sea Turtle](Fishing), 2× Diamond, 20× [Redwood Logs](Woodcutting) |
+| Master of Movement | 9 | Complete 75 Transcendent Course sessions for the Agility Guild. | 100,000 coins, 350,000 XP, 5× Diamond, 50× [Runite Ore](Mining), 30× [Raw Sea Turtle](Fishing) |
 
