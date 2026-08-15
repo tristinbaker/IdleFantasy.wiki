@@ -16,3 +16,6 @@ Construction is session-based — each item takes 60 seconds to craft per unit.
 | Maple Dresser | 55 | 6× [Maple Plank](Fletching), 12× [Steel Nail](Smithing) | 220 |
 | Yew Wardrobe | 65 | 6× [Yew Plank](Fletching), 12× [Mithril Nail](Smithing) | 285 |
 | Magic Throne | 75 | 8× [Magic Plank](Fletching), 15× [Mithril Nail](Smithing) | 360 |
+| Redwood Bench | 80 | 6× [Redwood Plank](Fletching), 10× [Runite Nail](Smithing) | 450 |
+| Redwood Bookcase | 88 | 8× [Redwood Plank](Fletching), 12× [Runite Nail](Smithing) | 560 |
+| Redwood Grand Bed | 95 | 10× [Redwood Plank](Fletching), 15× [Runite Nail](Smithing) | 700 |

@@ -16,7 +16,6 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Adamantite Warhammer | 38 | 49 | 0 | — | Strength 40 |
 | Apprentice Staff | 8 | 0 | 2 | — | Magic 5 |
 | Arcane Staff | 38 | 0 | 12 | — | Magic 55 |
-| Balrog's Flaming Whip | 85 | 95 | 0 | — | Attack 80, Strength 80 |
 | Basic Staff | 3 | 0 | 1 | — | — |
 | Bronze 2H Sword | 10 | 10 | 0 | — | — |
 | Bronze Battleaxe | 8 | 8 | 0 | — | — |
@@ -32,6 +31,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Dwarven Scimitar | 60 | 58 | 0 | — | Attack 60 |
 | Dwarven Sword | 65 | 52 | 0 | — | Attack 60 |
 | Dwarven Warhammer | 55 | 70 | 0 | — | Strength 60 |
+| Gothic Ember's Flaming Whip | 85 | 95 | 0 | — | Attack 80, Strength 80 |
 | Hellfire Staff | 48 | 0 | 12 | — | Magic 70 |
 | Iron 2H Sword | 18 | 18 | 0 | — | Attack 10 |
 | Iron Battleaxe | 14 | 14 | 0 | — | Strength 10 |
@@ -116,12 +116,12 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | --- | --- | --- | --- | --- | --- |
 | Adamantite Chainbody | 0 | 0 | 44 | — | Defense 40 |
 | Adamantite Platebody | 0 | 0 | 66 | — | Defense 40 |
-| Balrog Wings | 10 | 15 | 150 | — | Defense 80, Strength 75 |
 | Bronze Chainbody | 0 | 0 | 8 | — | — |
 | Bronze Platebody | 0 | 0 | 12 | — | — |
 | Divine Platebody | 0 | 0 | 150 | — | Defense 85 |
 | Dwarven Platebody | 0 | 0 | 120 | — | Defense 60 |
 | Gilded Platebody | 0 | 0 | 95 | — | Defense 60 |
+| Gothic Ember Wings | 10 | 15 | 150 | — | Defense 80, Strength 75 |
 | Iron Chainbody | 0 | 0 | 14 | — | Defense 10 |
 | Iron Platebody | 0 | 0 | 21 | — | Defense 10 |
 | Mithril Chainbody | 0 | 0 | 32 | — | Defense 30 |

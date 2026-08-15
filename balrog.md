@@ -1,4 +1,4 @@
-# Balrog
+# Gothic Ember
 
 <table class="summary">
     <thead>
@@ -37,7 +37,7 @@ Effective attack: 178
 
 ## Loot
 
-If you defeat the Balrog, you'll receive all xp rewards as described and a random quantity of additional loot described in the loot table below
+If you defeat the Gothic Ember, you'll receive all xp rewards as described and a random quantity of additional loot described in the loot table below
 
 **XP Rewards**: Attack 10,000, Strength 10,000, Defense 10,000, Hitpoints 8,000, Magic 12,000, Ranged 5,000, Prayer 5,000
 
@@ -53,15 +53,15 @@ If you defeat the Balrog, you'll receive all xp rewards as described and a rando
 
 ### Rare drops
 
-Rare drops give you an opportunity to get items only available by fighting the Balrog.
+Rare drops give you an opportunity to get items only available by fighting the Gothic Ember.
 
 | Item | Chance |
 | --- | --- |
-| [Balrog Whip](Equipment) | 0.3% |
+| [Gothic Ember's Flaming Whip](Equipment) | 0.3% |
 | [Flame Heart Amulet](Equipment) | 0.3% |
 | [Ring Of Flame](Equipment) | 0.3% |
-| [Balrog Wings](Equipment) | 0.2% |
-| [🔥 Baby Balrog](Pets) | 0.5% |
+| [Gothic Ember Wings](Equipment) | 0.2% |
+| [🔥 Gothic Emberling](Pets) | 0.5% |
 
 <table class="footer-links">
     <thead>
@@ -76,7 +76,7 @@ Rare drops give you an opportunity to get items only available by fighting the B
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td>🐉 <a href="king_black_dragon">King Black Dragon</a>, ☀️ <a href="sol_invictus">Sol Invictus, the Sundered Flame</a>, 😈 <a href="demon_lord">Demon Lord</a>, 🎃 <a href="the_hollow_king">The Hollow King</a>, 🦑 <a href="kraken">Kraken</a>, 🔥 <a href="balrog">Balrog</a>, 🏆 <a href="the_vault_guardian">The Vault Guardian</a>, 🌑 <a href="void_sovereign">The Void Sovereign</a></td>
+            <td>🐉 <a href="king_black_dragon">King Black Dragon</a>, ☀️ <a href="sol_invictus">Sol Invictus, the Sundered Flame</a>, 😈 <a href="demon_lord">Demon Lord</a>, 🎃 <a href="the_hollow_king">The Hollow King</a>, 🦑 <a href="kraken">Kraken</a>, 🔥 <a href="balrog">Gothic Ember</a>, 🏆 <a href="the_vault_guardian">The Vault Guardian</a>, 🌑 <a href="void_sovereign">The Void Sovereign</a></td>
         </tr>
         <tr>
             <th><a href="Enemies">Enemies</a></th>

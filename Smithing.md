@@ -87,6 +87,7 @@ Smelt ores into bars, then forge equipment. All smithing is done in sessions.
 | Mithril Arrow Tips | 55 | 1× [Mithril Bar](Smithing) | 28.0 |
 | Mithril Nails | 55 | 1× [Mithril Bar](Smithing) | 25.0 |
 | Adamantite Arrow Tips | 75 | 1× [Adamantite Bar](Smithing) | 36.0 |
+| Runite Nails | 85 | 1× [Runite Bar](Smithing) | 45.0 |
 | Runite Arrow Tips | 90 | 1× [Runite Bar](Smithing) | 45.0 |
 
 ## Tools

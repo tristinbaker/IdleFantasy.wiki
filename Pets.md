@@ -4,7 +4,6 @@ Pets are rare drops from dungeons and bosses. Each pet provides a permanent pass
 
 | Pet | Source | Bonus | Description |
 | --- | --- | --- | --- |
-| 🔥 Baby Balrog | Balrog raid (1/200 per kill) | +5% Magic XP | A tiny demon of fire and shadow that enhances your magic. |
 | 🦑 Baby Kraken | Kraken raid (1/100 per kill) | +5% [Cooking](Cooking) XP | A tiny kraken that improves your cooking abilities. |
 | 🪙 Coin Drake | Mercantile (1/1000 per craft) | +10% [Mercantile](Mercantile) XP | A dragon hatchling raised on a diet of gold coins. It has an uncanny nose for profit. |
 | 🐉 Dragon Whelp | King Black Dragon raid (1/100 per kill) | +5% [Combat](Combat) XP | A young dragon that boosts your combat prowess. |
@@ -14,6 +13,7 @@ Pets are rare drops from dungeons and bosses. Each pet provides a permanent pass
 | ⚒️ Forge Imp | Smithing (1/1000 per craft) | +10% [Smithing](Smithing) XP | A mischievous imp that lives inside the forge. Its heat-hardened hide is impervious to burns. |
 | 💎 Gem Golem | Crafting (1/1000 per craft) | +10% [Crafting](Crafting) XP | A tiny creature sculpted from gem shards and polishing dust. Keeps your tools sharp. |
 | 🪿 Golden Goose | Grand Monument stage 4 (Gilded) | +10% Coins XP | A regal goose that roosts atop the gilded Monument. Coins simply seem to find its keeper. |
+| 🔥 Gothic Emberling | Gothic Ember raid (1/200 per kill) | +5% Magic XP | A tiny demon of fire and shadow that enhances your magic. |
 | 🧚 Graceling Sprite | Agility (6% chance per session) | +10% [Agility](Agility) XP | A nimble fairy born from thousands of laps run in silence. Guides your feet with uncanny grace. |
 | 🌱 Grave Sprout | Gloomharvest event reward (125 tokens) | +5% [Farming](Farming) XP | A stubborn little seedling that took root in a barrow mound. It knows a thing or two about growing. |
 | 🌿 Herb Wisp | Herblore (1/1000 per craft) | +10% [Herblore](Herblore) XP | A spirit born from the vapour of a thousand brewed potions. Its presence sharpens the mind. |

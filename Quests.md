@@ -8,10 +8,6 @@ Quests are permanent objectives grouped by skill. Each chain must be completed i
 | --- | --- | --- |
 | Ancient Guardian Slayer I | Defeat 10 Ancient Guardians | 15,000 coins, 20,000 XP |
 | Ancient Guardian Slayer II | Defeat 20 Ancient Guardians | 30,000 coins, 40,000 XP, 1× [Dragon Scimitar](Equipment) |
-| Balrog Bane I | Defeat the Balrog | 150,000 coins, 150,000 XP |
-| Balrog Bane II | Defeat the Balrog 5 times | 300,000 coins, 400,000 XP |
-| Balrog Bane III | Defeat the Balrog 25 times | 750,000 coins, 1,000,000 XP |
-| Balrog Bane IV | Defeat the Balrog 50 times | 1,500,000 coins, 1,500,000 XP |
 | Bandit Hunter I | Defeat 30 Bandits | 3,000 coins, 5,000 XP |
 | Bandit Hunter II | Defeat 60 Bandits | 6,000 coins, 10,000 XP, 1× [Mithril Sword](Equipment) |
 | Demon Slayer I | Defeat the Demon Lord | 75,000 coins, 75,000 XP |
@@ -36,6 +32,10 @@ Quests are permanent objectives grouped by skill. Each chain must be completed i
 | Fire Giant Slayer II | Defeat 30 Fire Giants | 16,000 coins, 24,000 XP, 1× [Runite Scimitar](Equipment) |
 | Goblin Slayer I | Defeat 50 Goblins | 1,500 coins, 2,500 XP |
 | Goblin Slayer II | Defeat 100 Goblins | 3,000 coins, 5,000 XP, 1× [Steel Sword](Equipment) |
+| Gothic Ember Bane I | Defeat the Gothic Ember | 150,000 coins, 150,000 XP |
+| Gothic Ember Bane II | Defeat the Gothic Ember 5 times | 300,000 coins, 400,000 XP |
+| Gothic Ember Bane III | Defeat the Gothic Ember 25 times | 750,000 coins, 1,000,000 XP |
+| Gothic Ember Bane IV | Defeat the Gothic Ember 50 times | 1,500,000 coins, 1,500,000 XP |
 | Hellhound Slayer I | Defeat 25 Hellhounds | 5,000 coins, 8,000 XP |
 | Hellhound Slayer II | Defeat 50 Hellhounds | 10,000 coins, 15,000 XP, 1× [Adamantite Scimitar](Equipment) |
 | Iron Stomach I | Complete the Spider Den without using food | 5,000 coins, 8,000 XP |
