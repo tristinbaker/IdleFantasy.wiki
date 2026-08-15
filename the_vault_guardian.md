@@ -3,7 +3,7 @@
 <table class="summary">
     <thead>
         <tr>
-            <th colspan="2" style="text-align: center; vertical-align: middle; font-size: 8em;">🏆</th>
+            <th colspan="2" style="text-align: center; vertical-align: middle; font-size: 8em;"><img src='image_30.png' alt='The Vault Guardian' width='192'></th>
         </tr>
     </thead>
     <tbody>

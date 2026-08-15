@@ -7,7 +7,7 @@ Seasonal Events are limited-time events with their own tasks and rewards. Comple
 - **Boss** — defeating the event's featured boss earns a token.
 - **Minigame** — winning the event's featured minigame earns a token; it has its own cooldown between attempts, shorter on Hard difficulty.
 
-## <img src='image_24.png' alt='' class='text'> Sunspire Solstice
+## <img src='image_32.png' alt='' class='text'> Sunspire Solstice
 
 **June 1, 2026 – August 31, 2026**
 
@@ -18,7 +18,7 @@ Seasonal Events are limited-time events with their own tasks and rewards. Comple
 
 ---
 
-## <img src='image_25.png' alt='' class='text'> Gloomharvest
+## <img src='image_33.png' alt='' class='text'> Gloomharvest
 
 **September 1, 2026 – November 30, 2026**
 
