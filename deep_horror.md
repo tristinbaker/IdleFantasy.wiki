@@ -72,7 +72,14 @@ The Deep Horror can be found in the following dungeons:
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td>🐉 <a href="king_black_dragon">King Black Dragon</a>, ☀️ <a href="sol_invictus">Sol Invictus, the Sundered Flame</a>, 😈 <a href="demon_lord">Demon Lord</a>, 🎃 <a href="the_hollow_king">The Hollow King</a>, 🦑 <a href="kraken">Kraken</a>, 🔥 <a href="balrog">Gothic Ember</a>, 🏆 <a href="the_vault_guardian">The Vault Guardian</a>, 🌑 <a href="void_sovereign">The Void Sovereign</a></td>
+            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon'> <a href="king_black_dragon">King Black Dragon</a></div>
+<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
+<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord'> <a href="demon_lord">Demon Lord</a></div>
+<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King'> <a href="the_hollow_king">The Hollow King</a></div>
+<div class="footer-image-link"><img src='image_28.png' alt='Kraken'> <a href="kraken">Kraken</a></div>
+<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember'> <a href="balrog">Gothic Ember</a></div>
+<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian'> <a href="the_vault_guardian">The Vault Guardian</a></div>
+<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign'> <a href="void_sovereign">The Void Sovereign</a></div></td>
         </tr>
         <tr>
             <th><a href="Enemies">Enemies</a></th>
