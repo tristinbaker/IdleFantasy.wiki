@@ -150,9 +150,11 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Runite Platelegs | 0 | 0 | 75 | — | Defense 50 |
 | Runite Plateskirt | 0 | 0 | 75 | — | Defense 50 |
 | Slayer Platelegs | 0 | 0 | 65 | — | Defense 45 |
+| Slayer Plateskirt | 0 | 0 | 65 | — | Defense 45 |
 | Steel Platelegs | 0 | 0 | 28 | — | Defense 20 |
 | Steel Plateskirt | 0 | 0 | 28 | — | Defense 20 |
 | Tower Greaves | 0 | 0 | 125 | — | Defense 70 |
+| Tower Plateskirt | 0 | 0 | 125 | — | Defense 70 |
 
 ## Boots
 

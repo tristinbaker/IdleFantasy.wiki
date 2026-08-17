@@ -1,6 +1,6 @@
 # Skills
 
-Idle Fantasy has 21 skills split across three categories.
+Idle Fantasy has 23 skills split across four categories: gathering, crafting, support, and combat.
 
 | Skill | Category | Description |
 | --- | --- | --- |
@@ -8,10 +8,10 @@ Idle Fantasy has 21 skills split across three categories.
 | <img src='image_2.png' alt='' class='text'> [Fishing](Fishing) | gathering | Catch fish and aquatic creatures. |
 | <img src='image_3.png' alt='' class='text'> [Woodcutting](Woodcutting) | gathering | Chop trees for logs. |
 | <img src='image_4.png' alt='' class='text'> [Farming](Farming) | gathering | Plant seeds and harvest crops. |
-| <img src='image_10.png' alt='' class='text'> [Firemaking](Firemaking) | gathering | Burn logs for XP. Produces ashes for Prayer. |
-| <img src='image_16.png' alt='' class='text'> [Agility](Agility) | gathering | Reduces session time across all skills (60→40 min at level 99). |
+| <img src='image_10.png' alt='' class='text'> [Firemaking](Firemaking) | crafting | Burn logs for XP. Produces ashes for Prayer. |
+| <img src='image_16.png' alt='' class='text'> [Agility](Agility) | support | Reduces session time across all skills (60→40 min at level 99). |
 | <img src='image_5.png' alt='' class='text'> [Thieving](Thieving) | gathering | Pickpocket NPCs in the Town for coins and loot. |
-| <img src='image_15.png' alt='' class='text'> [Mercantile](Mercantile) | gathering | Send trade caravans and explore skilling expeditions for lore and dungeon unlocks. |
+| <img src='image_15.png' alt='' class='text'> [Mercantile](Mercantile) | support | Send trade caravans and explore skilling expeditions for lore and dungeon unlocks. |
 | <img src='image_6.png' alt='' class='text'> [Smithing](Smithing) | crafting | Smelt ores into bars and forge equipment. |
 | <img src='image_7.png' alt='' class='text'> [Cooking](Cooking) | crafting | Cook raw food to restore HP in combat. |
 | <img src='image_8.png' alt='' class='text'> [Fletching](Fletching) | crafting | Craft bows and arrows. |
@@ -25,14 +25,14 @@ Idle Fantasy has 21 skills split across three categories.
 | <img src='image_21.png' alt='' class='text'> Ranged | combat | Attack from a distance with a bow. |
 | <img src='image_22.png' alt='' class='text'> Magic | combat | Cast spells using runes. |
 | <img src='image_23.png' alt='' class='text'> Hitpoints | combat | Total health. Increases with combat. |
-| <img src='image_14.png' alt='' class='text'> [Prayer](Prayer) | combat | Bury bones to unlock combat prayers. |
+| <img src='image_14.png' alt='' class='text'> [Prayer](Prayer) | support | Bury bones to unlock combat prayers. |
 | <img src='image_17.png' alt='' class='text'> [Slayer](Slayer) | combat | Receive tasks from the Slayer Master to kill specific enemies for bonus XP and points. |
 
 All skills cap at **level 99**.
 
 ## Prestige
 
-Once a skill reaches level 99 you can prestige it. Prestiging resets the skill back to level 1, but grants a permanent bonus that stays even after the reset. Each skill can be prestiged up to **3 times**. In Ironman mode **you will not receive bonuses from prestiging.**
+Once a skill reaches level 99 you can prestige it. Prestiging resets the skill back to level 1, but grants a permanent bonus that stays even after the reset. Each skill can be prestiged up to **3 times**. Ironman characters **cannot prestige**.
 
 Every skill gains **+10% XP per prestige level** (so +10% at prestige 1, +20% at prestige 2, +30% at prestige 3).
 
@@ -40,7 +40,7 @@ Each prestige level (except combat) also adds a +1 multiplier to the bonus recei
 
 ### Agility prestige
 
-For agility, each prestige level also lowers the floor for the session time by 3 minutes as shown in the table below. Agility capes also provide bonuses to XP instead of yield.
+For agility, each prestige level also lowers the floor for the session time by about 3 minutes as shown in the table below. Agility capes also provide bonuses to XP instead of yield.
 
 | Prestige level | Session time (Lvl 99) | Change per 10 levels |
 | --- | --- | --- |

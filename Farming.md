@@ -1,6 +1,6 @@
 # <img src='image_4.png' alt='' class='text'> Farming
 
-Plant seeds in up to **5 patches** and return after the growth time to harvest.
+Plant seeds in up to **5 patches** and return after the growth time to harvest. A **Garden** building adds up to 2 more patches.
 
 | Crop | Level | Seed | Seed Cost | Growth Time | Planting XP | Harvest XP | Yield |
 | --- | --- | --- | --- | --- | --- | --- | --- |
