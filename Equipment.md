@@ -81,7 +81,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Tower Sword | 72 | 75 | 0 | — | Attack 70 |
 | Trident of the Seas | 55 | 0 | 15 | — | Magic 85 |
 | Void Reaver | 120 | 130 | 0 | — | Attack 90, Strength 90 |
-| Void Staff | 0 | 0 | 0 | — | Magic 75 |
+| Void Staff | 0 | 0 | 15 | — | Magic 75 |
 | Willow Shortbow | 0 | 0 | 0 | — | Ranged 20 |
 | Wooden Bow | 0 | 0 | 0 | — | — |
 | Yew Longbow | 0 | 0 | 0 | — | Ranged 50 |
@@ -263,7 +263,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Amulet of Fury | 12 | 12 | 12 | — | Attack 60, Defense 50 |
 | Amulet of Strength | 6 | 10 | 2 | — | — |
 | Amulet of the Kraken | 4 | 0 | 7 | — | Magic 80 |
-| Amulet of the Void | 18 | 18 | 18 | — | Attack 80, Defense 80 |
+| Amulet of the Void | 24 | 28 | 20 | — | Attack 80, Defense 80 |
 | Dragon Amulet | 14 | 15 | 10 | — | Attack 70 |
 | Flame Heart Amulet | 20 | 25 | 15 | — | Attack 75, Magic 75 |
 | Gold Diamond Necklace | 6 | 5 | 8 | — | — |
@@ -418,3 +418,18 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Mithril Frying Pan | 0 | 0 | 0 | 1.75 | Cooking 55 |
 | Runite Frying Pan | 0 | 0 | 0 | 2.25 | Cooking 85 |
 | Steel Frying Pan | 0 | 0 | 0 | 1.5 | Cooking 30 |
+
+## Lockpicks
+
+| Item | Atk | Str | Def | Efficiency | Requirements |
+| --- | --- | --- | --- | --- | --- |
+| Adamantite Lockpick | 0 | 0 | 0 | 2.0 | Thieving 70 |
+| Bronze Lockpick | 0 | 0 | 0 | 1.0 | Thieving 1 |
+| Divine Lockpick | 0 | 0 | 0 | 3.5 | Thieving 85 |
+| Dwarven Lockpick | 0 | 0 | 0 | 2.75 | Thieving 60 |
+| Iron Lockpick | 0 | 0 | 0 | 1.25 | Thieving 15 |
+| Mithril Lockpick | 0 | 0 | 0 | 1.75 | Thieving 55 |
+| Rogue's Lockpick | 0 | 0 | 0 | 2.5 | Thieving 40 |
+| Runite Lockpick | 0 | 0 | 0 | 2.25 | Thieving 85 |
+| Shadow Lockpick | 0 | 0 | 0 | 3.0 | Thieving 70 |
+| Steel Lockpick | 0 | 0 | 0 | 1.5 | Thieving 30 |

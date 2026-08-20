@@ -14,3 +14,20 @@ Pickpocket NPCs found in the Town for coins and loot. Higher-level NPCs require 
 | Knight | 80 | 210 | 200-600 | 25% [Blood Rune](Runecrafting) (3-8), 8% Diamond, 6% [Gold Ring](Equipment), 6% [Gold Necklace](Equipment), 0.6% [Ring Of Suffering](Equipment) |
 | Bishop | 85 | 245 | 250-800 | 30% [Blood Rune](Runecrafting) (4-8), 8% Diamond, 6% Diamond Ring, 0.5% [Tormented Necklace](Equipment), 4% [Celestial Bloom Seed](Farming), 0.8% [Seers Ring](Equipment) |
 | High Priest | 90 | 280 | 300-1000 | 30% [Blood Rune](Runecrafting) (5-10), 5% Diamond Ring, 5% Diamond Necklace, 1% [Tormented Necklace](Equipment), 4% [Starfruit Seed](Farming), 3% [Void Lotus Seed](Farming), 0.5% [Necklace Of Anguish](Equipment) |
+
+## Lockpicks
+
+Equip a lockpick to raise your pickpocket success chance. Its efficiency multiplies the bonus you gain for every Thieving level above the NPC's requirement. Higher-tier lockpicks require a higher Thieving level.
+
+| Tool | Level Required | Efficiency |
+| --- | --- | --- |
+| Bronze Lockpick | 1 | 1.00× |
+| Iron Lockpick | 15 | 1.25× |
+| Steel Lockpick | 30 | 1.50× |
+| Rogue's Lockpick | 40 | 2.50× |
+| Mithril Lockpick | 55 | 1.75× |
+| Dwarven Lockpick | 60 | 2.75× |
+| Adamantite Lockpick | 70 | 2.00× |
+| Shadow Lockpick | 70 | 3.00× |
+| Runite Lockpick | 85 | 2.25× |
+| Divine Lockpick | 85 | 3.50× |
