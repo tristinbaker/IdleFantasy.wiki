@@ -18,7 +18,7 @@ Agility reduces session time across **all skills**. Higher levels mean faster se
 | 90 | 42 min |
 | 99 | 40 min |
 
-Duration scales linearly from 60 minutes at level 1 to 40 minutes at level 99. Additionally, each agility prestige reduces the floor by about 3 mins. For more info, see [Skills](Skills#agility-prestige).
+Duration scales linearly from 60 minutes at level 1 to 40 minutes at level 99. Additionally, the agility prestige tree can lower the floor by up to 10 more minutes. For more info, see [Skills](Skills#prestige).
 
 ## Courses
 
