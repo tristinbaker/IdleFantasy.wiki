@@ -1,6 +1,6 @@
 # Bosses
 
-Raid bosses are high-difficulty encounters with unique loot.
+Bosses are high-difficulty solo encounters with unique loot.
 
 They often drop a fixed amount of XP as well as a mixture of guaranteed loot and rare drops which you can only get by fighting bosses.
 
@@ -18,6 +18,16 @@ More information about specific bosses can be found on their particular pages
 | <img src='image_29.png' alt='Gothic Ember' width='48'> | [Gothic Ember](balrog) | 100 | An ancient demon of flame and shadow, awakened from its slumber deep beneath the earth. |
 | <img src='image_30.png' alt='The Vault Guardian' width='48'> | [The Vault Guardian](the_vault_guardian) | 100 | A colossus of living gold, woken by the lighting of the Eternal Flame. Only patrons of the Grand Monument may face it. |
 | <img src='image_31.png' alt='The Void Sovereign' width='48'> | [The Void Sovereign](void_sovereign) | 110 | The primordial entity behind the void rifts. Ancient beyond reckoning, it regards mortal challengers with contempt. |
+
+## Raid Bosses
+
+Raid bosses are a tier above: they cannot be beaten alone, even in the best gear. Hire up to three mercenaries from the daily rotating pool to bring them down, and the boss will spread its attacks across your whole party.
+
+|  | Boss | Combat Level | Description |
+| --- | --- | --- | --- |
+| 🗿 | [Obsidian Colossus](obsidian_colossus) | 130 | A mountain given wrath. No lone hero has ever chipped more than a scar into it. Bring a party. |
+| 👁️ | [Brood Empress](brood_empress) | 140 | Mother of the swarm between the stars. Her brood has ended armies; yours had better be paid well. |
+| 🌋 | [The World Ender](the_world_ender) | 150 | When it stirs, kingdoms write their wills. Four names on the contract or none return. |
 
 <table class="footer-links">
     <thead>
@@ -39,7 +49,10 @@ More information about specific bosses can be found on their particular pages
 <div class="footer-image-link"><img src='image_28.png' alt='Kraken'> <a href="kraken">Kraken</a></div>
 <div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember'> <a href="balrog">Gothic Ember</a></div>
 <div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian'> <a href="the_vault_guardian">The Vault Guardian</a></div>
-<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign'> <a href="void_sovereign">The Void Sovereign</a></div></td>
+<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign'> <a href="void_sovereign">The Void Sovereign</a></div>
+<div class="footer-image-link">🗿 <a href="obsidian_colossus">Obsidian Colossus</a></div>
+<div class="footer-image-link">👁️ <a href="brood_empress">Brood Empress</a></div>
+<div class="footer-image-link">🌋 <a href="the_world_ender">The World Ender</a></div></td>
         </tr>
         <tr>
             <th><a href="Enemies">Enemies</a></th>

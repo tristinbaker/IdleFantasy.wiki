@@ -40,7 +40,7 @@ Awarded for reaching the maximum level (10) in a Town guild that has no quest ch
 
 | Title | Requirement |
 | --- | --- |
-| Godslayer | Defeat every raid boss at least once |
+| Godslayer | Defeat every boss at least once |
 | Patron of the Realm | Complete the Grand Monument |
 
 ## Seasonal

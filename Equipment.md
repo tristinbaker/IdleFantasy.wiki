@@ -31,6 +31,8 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Dwarven Scimitar | 60 | 58 | 0 | — | Attack 60 |
 | Dwarven Sword | 65 | 52 | 0 | — | Attack 60 |
 | Dwarven Warhammer | 55 | 70 | 0 | — | Strength 60 |
+| Elven Longbow | 0 | 0 | 0 | — | Ranged 85 |
+| Elven Shortbow | 0 | 0 | 0 | — | Ranged 75 |
 | Gothic Ember's Flaming Whip | 85 | 95 | 0 | — | Attack 80, Strength 80 |
 | Hellfire Staff | 48 | 0 | 12 | — | Magic 70 |
 | Iron 2H Sword | 18 | 18 | 0 | — | Attack 10 |

@@ -60,6 +60,7 @@ Rare drops give you an opportunity to get items only available by fighting the D
 | [Hellfire Staff](Equipment) | 0.5% |
 | [Amulet Of Fury](Equipment) | 0.5% |
 | [Berserker Ring](Equipment) | 0.5% |
+| Race Change Token | 0.4% |
 | [😈 Imp Pet](Pets) | 1% |
 
 <table class="footer-links">
@@ -82,7 +83,10 @@ Rare drops give you an opportunity to get items only available by fighting the D
 <div class="footer-image-link"><img src='image_28.png' alt='Kraken'> <a href="kraken">Kraken</a></div>
 <div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember'> <a href="balrog">Gothic Ember</a></div>
 <div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian'> <a href="the_vault_guardian">The Vault Guardian</a></div>
-<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign'> <a href="void_sovereign">The Void Sovereign</a></div></td>
+<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign'> <a href="void_sovereign">The Void Sovereign</a></div>
+<div class="footer-image-link">🗿 <a href="obsidian_colossus">Obsidian Colossus</a></div>
+<div class="footer-image-link">👁️ <a href="brood_empress">Brood Empress</a></div>
+<div class="footer-image-link">🌋 <a href="the_world_ender">The World Ender</a></div></td>
         </tr>
         <tr>
             <th><a href="Enemies">Enemies</a></th>

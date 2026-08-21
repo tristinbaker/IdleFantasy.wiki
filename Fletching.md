@@ -34,3 +34,5 @@ Craft bows and arrows from logs and metal components.
 | Magic Shortbow | 80 | 1× [Magic Logs](Woodcutting) | 84 |
 | Magic Longbow | 85 | 1× [Magic Logs](Woodcutting) | 97 |
 | Redwood Plank | 85 | 1× [Redwood Logs](Woodcutting) | 230 |
+| Elven Shortbow | 90 | 2× [Magic Logs](Woodcutting) | 120 |
+| Elven Longbow | 95 | 2× [Redwood Logs](Woodcutting) | 150 |
