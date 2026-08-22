@@ -52,6 +52,7 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 - [Dungeons](Dungeons)
 - [Enemies](Enemies)
 - [Spells](Spells)
+- [Mercenary Camp](Mercenaries)
 
 ### Town
 - [Shop](Shop)
@@ -59,6 +60,7 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 - [Guilds](Guilds)
 - [Buildings](Buildings)
 - [Carnival](Carnival)
+- [Housing](Housing)
 
 ### Miscellaneous
 - [Expeditions](Expeditions)

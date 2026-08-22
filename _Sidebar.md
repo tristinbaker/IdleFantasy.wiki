@@ -42,6 +42,7 @@
 - [Dungeons](Dungeons)
 - [Enemies](Enemies)
 - [Spells](Spells)
+- [Mercenary Camp](Mercenaries)
 
 ## Town
 - [Shop](Shop)
@@ -49,6 +50,7 @@
 - [Guilds](Guilds)
 - [Buildings](Buildings)
 - [Carnival](Carnival)
+- [Housing](Housing)
 
 ## Miscellaneous
 - [Expeditions](Expeditions)

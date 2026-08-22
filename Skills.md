@@ -52,29 +52,24 @@ Some upgrades are exclusive to one race (or in rare cases two) and can never be 
 
 | Skill | Upgrade | Cost (points) |
 | --- | --- | --- |
-| Mining | +40% XP in this skill | 4 |
-| Fishing | +40% XP in this skill | 4 |
-| Woodcutting | +40% XP in this skill | 4 |
-| Farming | +40% XP in this skill | 4 |
-| Agility | +40% XP in this skill | 4 |
-| Thieving | +40% XP in this skill | 4 |
-| Smithing | +40% XP in this skill | 4 |
-| Cooking | +40% XP in this skill | 4 |
-| Fletching | +40% XP in this skill | 4 |
-| Crafting | +40% XP in this skill | 4 |
-| Firemaking | +40% XP in this skill | 4 |
-| Runecrafting | +40% XP in this skill | 4 |
-| Herblore | +40% XP in this skill | 4 |
-| Construction | +40% XP in this skill | 4 |
-| Attack | +40% XP in this skill | 4 |
-| Strength | +40% XP in this skill | 4 |
-| Defense | +40% XP in this skill | 4 |
-| Ranged | +40% XP in this skill | 4 |
-| Magic | +40% XP in this skill | 4 |
-| Hitpoints | +40% XP in this skill | 4 |
-| Prayer | +40% XP in this skill | 4 |
-| Mercantile | +40% XP in this skill | 4 |
-| Slayer | +40% XP in this skill | 4 |
+| Mining | +0.025 tool or combat bonus per level of this skill | 2 |
+| Mining | +0.05 tool or combat bonus per level of this skill | 3 |
+| Fishing | +0.025 tool or combat bonus per level of this skill | 2 |
+| Fishing | +0.05 tool or combat bonus per level of this skill | 3 |
+| Woodcutting | +0.025 tool or combat bonus per level of this skill | 2 |
+| Woodcutting | +0.05 tool or combat bonus per level of this skill | 3 |
+| Attack | +0.025 tool or combat bonus per level of this skill | 2 |
+| Attack | +0.05 tool or combat bonus per level of this skill | 3 |
+| Strength | +0.025 tool or combat bonus per level of this skill | 2 |
+| Strength | +0.05 tool or combat bonus per level of this skill | 3 |
+| Defense | +0.025 tool or combat bonus per level of this skill | 2 |
+| Defense | +0.05 tool or combat bonus per level of this skill | 3 |
+| Ranged | +0.025 tool or combat bonus per level of this skill | 2 |
+| Ranged | +0.05 tool or combat bonus per level of this skill | 3 |
+| Magic | +0.025 tool or combat bonus per level of this skill | 2 |
+| Magic | +0.05 tool or combat bonus per level of this skill | 3 |
+| Hitpoints | +0.025 tool or combat bonus per level of this skill | 2 |
+| Hitpoints | +0.05 tool or combat bonus per level of this skill | 3 |
 
 #### Elf
 
