@@ -45,6 +45,7 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 
 ### Inventory
 - [Equipment](Equipment)
+- [Heirlooms](Heirlooms)
 
 ### Combat
 - [Combat](Combat)

@@ -2,6 +2,8 @@
 
 All wearable gear in Idle Fantasy, grouped by slot.
 
+Heirloom items are listed here at their full potential (item level 99 with the skill gate fully open). See [Heirlooms](Heirlooms) for how they scale.
+
 ## Weapons
 
 | Item | Atk | Str | Def | Efficiency | Requirements |

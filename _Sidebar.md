@@ -35,6 +35,7 @@
 
 ## Inventory
 - [Equipment](Equipment)
+- [Heirlooms](Heirlooms)
 
 ## Combat
 - [Combat](Combat)
