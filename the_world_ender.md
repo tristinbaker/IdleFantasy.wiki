@@ -55,6 +55,10 @@ Rare drops give you an opportunity to get items only available by fighting the T
 
 | Item | Chance |
 | --- | --- |
+| [Heirloom Blade](Equipment) | 1% |
+| [Heirloom Greathammer](Equipment) | 1% |
+| [Heirloom Longbow](Equipment) | 1% |
+| [Heirloom Staff](Equipment) | 1% |
 | [Gilded Kiteshield](Equipment) | 2% |
 | [Gilded Platebody](Equipment) | 1% |
 | Race Change Token | 1% |

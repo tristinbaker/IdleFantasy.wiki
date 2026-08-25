@@ -202,6 +202,7 @@ Equip a hammer to multiply how many items you can smith per session. Higher-tier
 
 | Tool | Level Required | Efficiency |
 | --- | --- | --- |
+| Heirloom Hammer | 1 | 4.50× |
 | Bronze Hammer | 1 | 1.00× |
 | Iron Hammer | 15 | 1.25× |
 | Steel Hammer | 30 | 1.50× |

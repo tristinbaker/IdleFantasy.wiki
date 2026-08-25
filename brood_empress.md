@@ -54,6 +54,11 @@ Rare drops give you an opportunity to get items only available by fighting the B
 
 | Item | Chance |
 | --- | --- |
+| [Heirloom Hammer](Equipment) | 1% |
+| [Heirloom Tinderbox](Equipment) | 1% |
+| [Heirloom Frying Pan](Equipment) | 1% |
+| [Heirloom Lockpick](Equipment) | 1% |
+| [Heirloom Grappling Hook](Equipment) | 1% |
 | [Gilded Platebody](Equipment) | 2% |
 | Race Change Token | 0.8% |
 

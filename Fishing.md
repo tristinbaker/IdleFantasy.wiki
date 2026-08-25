@@ -31,6 +31,7 @@ Equip a fishing rod to multiply how many fish you catch per session. Higher-tier
 
 | Tool | Level Required | Efficiency |
 | --- | --- | --- |
+| Heirloom Fishing Rod | 1 | 5.25× |
 | Bronze Fishing Rod | 1 | 1.00× |
 | Iron Fishing Rod | 15 | 1.25× |
 | Steel Fishing Rod | 30 | 1.50× |

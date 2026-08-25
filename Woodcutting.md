@@ -18,6 +18,7 @@ Equip an axe to multiply how many logs you gather per session. Higher-tier axes 
 
 | Tool | Level Required | Efficiency |
 | --- | --- | --- |
+| Heirloom Axe | 1 | 5.25× |
 | Bronze Axe | 1 | 1.00× |
 | Iron Axe | 15 | 1.25× |
 | Steel Axe | 30 | 1.50× |

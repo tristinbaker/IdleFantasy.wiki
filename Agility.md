@@ -50,6 +50,7 @@ Equip a grappling hook to multiply how many laps you complete per session. Highe
 
 | Tool | Level Required | Efficiency |
 | --- | --- | --- |
+| Heirloom Grappling Hook | 1 | 5.25× |
 | Bronze Grappling Hook | 1 | 1.00× |
 | Iron Grappling Hook | 15 | 1.25× |
 | Steel Grappling Hook | 30 | 1.50× |

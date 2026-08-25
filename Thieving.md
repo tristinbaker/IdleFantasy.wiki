@@ -21,6 +21,7 @@ Equip a lockpick to raise your pickpocket success chance. Its efficiency multipl
 
 | Tool | Level Required | Efficiency |
 | --- | --- | --- |
+| Heirloom Lockpick | 1 | 5.25× |
 | Bronze Lockpick | 1 | 1.00× |
 | Iron Lockpick | 15 | 1.25× |
 | Steel Lockpick | 30 | 1.50× |

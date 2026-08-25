@@ -29,6 +29,7 @@ Equip a hoe to increase your harvest yield. The bonus is applied on top of the b
 
 | Hoe | Level Required | Yield Bonus |
 | --- | --- | --- |
+| Heirloom Hoe | 1 | +450% |
 | Iron Hoe | 10 | +125% |
 | Steel Hoe | 20 | +150% |
 | Mithril Hoe | 35 | +175% |

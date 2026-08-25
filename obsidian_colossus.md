@@ -54,6 +54,10 @@ Rare drops give you an opportunity to get items only available by fighting the O
 
 | Item | Chance |
 | --- | --- |
+| [Heirloom Pickaxe](Equipment) | 1% |
+| [Heirloom Axe](Equipment) | 1% |
+| [Heirloom Fishing Rod](Equipment) | 1% |
+| [Heirloom Hoe](Equipment) | 1% |
 | [Gilded Full Helmet](Equipment) | 2% |
 | Race Change Token | 0.5% |
 

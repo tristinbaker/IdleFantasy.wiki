@@ -34,6 +34,10 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Elven Longbow | 0 | 0 | 0 | — | Ranged 85 |
 | Elven Shortbow | 0 | 0 | 0 | — | Ranged 75 |
 | Gothic Ember's Flaming Whip | 85 | 95 | 0 | — | Attack 80, Strength 80 |
+| Heirloom Blade | 128 | 143 | 0 | — | — |
+| Heirloom Greathammer | 180 | 195 | 0 | — | — |
+| Heirloom Longbow | 0 | 0 | 0 | — | — |
+| Heirloom Staff | 0 | 0 | 0 | — | — |
 | Hellfire Staff | 48 | 0 | 12 | — | Magic 70 |
 | Iron 2H Sword | 18 | 18 | 0 | — | Attack 10 |
 | Iron Battleaxe | 14 | 14 | 0 | — | Strength 10 |
@@ -319,6 +323,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Divine Pickaxe | 0 | 0 | 0 | 3.5 | Mining 85 |
 | Dwarven Pickaxe | 0 | 0 | 0 | 2.75 | Mining 60 |
 | Forge Pickaxe | 0 | 0 | 0 | 3.25 | Mining 70 |
+| Heirloom Pickaxe | 0 | 0 | 0 | 5.25 | — |
 | Iron Pickaxe | 0 | 0 | 0 | 1.25 | Mining 15 |
 | Mithril Pickaxe | 0 | 0 | 0 | 1.75 | Mining 55 |
 | Runite Pickaxe | 0 | 0 | 0 | 2.25 | Mining 85 |
@@ -332,6 +337,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Bronze Axe | 0 | 0 | 0 | 1.0 | Woodcutting 1 |
 | Divine Axe | 0 | 0 | 0 | 3.5 | Woodcutting 85 |
 | Dwarven Axe | 0 | 0 | 0 | 2.75 | Woodcutting 60 |
+| Heirloom Axe | 0 | 0 | 0 | 5.25 | — |
 | Iron Axe | 0 | 0 | 0 | 1.25 | Woodcutting 15 |
 | Ironwood Axe | 0 | 0 | 0 | 2.5 | Woodcutting 40 |
 | Mithril Axe | 0 | 0 | 0 | 1.75 | Woodcutting 45 |
@@ -349,6 +355,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Bronze Fishing Rod | 0 | 0 | 0 | 1.0 | Fishing 1 |
 | Divine Fishing Rod | 0 | 0 | 0 | 3.5 | Fishing 85 |
 | Dwarven Fishing Rod | 0 | 0 | 0 | 2.75 | Fishing 60 |
+| Heirloom Fishing Rod | 0 | 0 | 0 | 5.25 | — |
 | Iron Fishing Rod | 0 | 0 | 0 | 1.25 | Fishing 15 |
 | Mithril Fishing Rod | 0 | 0 | 0 | 1.75 | Fishing 45 |
 | Runite Fishing Rod | 0 | 0 | 0 | 2.25 | Fishing 75 |
@@ -362,6 +369,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Bronze Hoe | 0 | 0 | 0 | — | — |
 | Divine Hoe | 0 | 0 | 0 | 3.0 | Farming 85 |
 | Dwarven Hoe | 0 | 0 | 0 | 2.75 | Farming 60 |
+| Heirloom Hoe | 0 | 0 | 0 | 4.5 | — |
 | Iron Hoe | 0 | 0 | 0 | 1.25 | Farming 10 |
 | Mithril Hoe | 0 | 0 | 0 | 1.75 | Farming 35 |
 | Runite Hoe | 0 | 0 | 0 | 2.25 | Farming 65 |
@@ -375,6 +383,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Bronze Hammer | 0 | 0 | 0 | 1.0 | Smithing 1 |
 | Divine Hammer | 0 | 0 | 0 | 3.0 | Smithing 85 |
 | Dwarven Hammer | 0 | 0 | 0 | 2.5 | Smithing 60 |
+| Heirloom Hammer | 0 | 0 | 0 | 4.5 | — |
 | Iron Hammer | 0 | 0 | 0 | 1.25 | Smithing 15 |
 | Mithril Hammer | 0 | 0 | 0 | 1.75 | Smithing 55 |
 | Runite Hammer | 0 | 0 | 0 | 2.25 | Smithing 85 |
@@ -388,6 +397,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Bronze Tinderbox | 0 | 0 | 0 | 1.0 | Firemaking 1 |
 | Divine Tinderbox | 0 | 0 | 0 | 3.0 | Firemaking 85 |
 | Dwarven Tinderbox | 0 | 0 | 0 | 2.5 | Firemaking 60 |
+| Heirloom Tinderbox | 0 | 0 | 0 | 4.5 | — |
 | Iron Tinderbox | 0 | 0 | 0 | 1.25 | Firemaking 15 |
 | Mithril Tinderbox | 0 | 0 | 0 | 1.75 | Firemaking 55 |
 | Runite Tinderbox | 0 | 0 | 0 | 2.25 | Firemaking 85 |
@@ -402,6 +412,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Bronze Grappling Hook | 0 | 0 | 0 | 1.0 | Agility 1 |
 | Divine Grappling Hook | 0 | 0 | 0 | 3.5 | Agility 85 |
 | Dwarven Grappling Hook | 0 | 0 | 0 | 2.75 | Agility 60 |
+| Heirloom Grappling Hook | 0 | 0 | 0 | 5.25 | — |
 | Iron Grappling Hook | 0 | 0 | 0 | 1.25 | Agility 15 |
 | Mithril Grappling Hook | 0 | 0 | 0 | 1.75 | Agility 55 |
 | Runite Grappling Hook | 0 | 0 | 0 | 2.25 | Agility 85 |
@@ -416,6 +427,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Bronze Frying Pan | 0 | 0 | 0 | 1.0 | Cooking 1 |
 | Divine Frying Pan | 0 | 0 | 0 | 3.0 | Cooking 85 |
 | Dwarven Frying Pan | 0 | 0 | 0 | 2.5 | Cooking 60 |
+| Heirloom Frying Pan | 0 | 0 | 0 | 4.5 | — |
 | Iron Frying Pan | 0 | 0 | 0 | 1.25 | Cooking 15 |
 | Mithril Frying Pan | 0 | 0 | 0 | 1.75 | Cooking 55 |
 | Runite Frying Pan | 0 | 0 | 0 | 2.25 | Cooking 85 |
@@ -429,6 +441,7 @@ All wearable gear in Idle Fantasy, grouped by slot.
 | Bronze Lockpick | 0 | 0 | 0 | 1.0 | Thieving 1 |
 | Divine Lockpick | 0 | 0 | 0 | 3.5 | Thieving 85 |
 | Dwarven Lockpick | 0 | 0 | 0 | 2.75 | Thieving 60 |
+| Heirloom Lockpick | 0 | 0 | 0 | 5.25 | — |
 | Iron Lockpick | 0 | 0 | 0 | 1.25 | Thieving 15 |
 | Mithril Lockpick | 0 | 0 | 0 | 1.75 | Thieving 55 |
 | Rogue's Lockpick | 0 | 0 | 0 | 2.5 | Thieving 40 |

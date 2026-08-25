@@ -30,6 +30,7 @@ Equip a frying pan to multiply how many meals you can cook per session. Higher-t
 
 | Tool | Level Required | Efficiency |
 | --- | --- | --- |
+| Heirloom Frying Pan | 1 | 4.50× |
 | Bronze Frying Pan | 1 | 1.00× |
 | Iron Frying Pan | 15 | 1.25× |
 | Steel Frying Pan | 30 | 1.50× |

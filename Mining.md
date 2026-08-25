@@ -23,6 +23,7 @@ Equip a pickaxe to multiply how many ores you gather per session. Higher-tier pi
 
 | Tool | Level Required | Efficiency |
 | --- | --- | --- |
+| Heirloom Pickaxe | 1 | 5.25× |
 | Bronze Pickaxe | 1 | 1.00× |
 | Iron Pickaxe | 15 | 1.25× |
 | Steel Pickaxe | 30 | 1.50× |

@@ -18,6 +18,7 @@ Equip a tinderbox to multiply how many logs you can burn per session. Higher-tie
 
 | Tool | Level Required | Efficiency |
 | --- | --- | --- |
+| Heirloom Tinderbox | 1 | 4.50× |
 | Bronze Tinderbox | 1 | 1.00× |
 | Iron Tinderbox | 15 | 1.25× |
 | Steel Tinderbox | 30 | 1.50× |
