@@ -52,103 +52,103 @@ Some upgrades are exclusive to one race (or in rare cases two) and can never be 
 
 | Skill | Upgrade | Cost (points) |
 | --- | --- | --- |
-| Mining | +0.025 tool or combat bonus per level of this skill | 2 |
-| Mining | +0.05 tool or combat bonus per level of this skill | 3 |
-| Fishing | +0.025 tool or combat bonus per level of this skill | 2 |
-| Fishing | +0.05 tool or combat bonus per level of this skill | 3 |
-| Woodcutting | +0.025 tool or combat bonus per level of this skill | 2 |
-| Woodcutting | +0.05 tool or combat bonus per level of this skill | 3 |
-| Attack | +0.025 tool or combat bonus per level of this skill | 2 |
-| Attack | +0.05 tool or combat bonus per level of this skill | 3 |
-| Strength | +0.025 tool or combat bonus per level of this skill | 2 |
-| Strength | +0.05 tool or combat bonus per level of this skill | 3 |
-| Defense | +0.025 tool or combat bonus per level of this skill | 2 |
-| Defense | +0.05 tool or combat bonus per level of this skill | 3 |
-| Ranged | +0.025 tool or combat bonus per level of this skill | 2 |
-| Ranged | +0.05 tool or combat bonus per level of this skill | 3 |
-| Magic | +0.025 tool or combat bonus per level of this skill | 2 |
-| Magic | +0.05 tool or combat bonus per level of this skill | 3 |
-| Hitpoints | +0.025 tool or combat bonus per level of this skill | 2 |
-| Hitpoints | +0.05 tool or combat bonus per level of this skill | 3 |
+| Mining | +0.025 tool or combat bonus per level of this skill. | 2 |
+| Mining | +0.05 tool or combat bonus per level of this skill. | 3 |
+| Fishing | +0.025 tool or combat bonus per level of this skill. | 2 |
+| Fishing | +0.05 tool or combat bonus per level of this skill. | 3 |
+| Woodcutting | +0.025 tool or combat bonus per level of this skill. | 2 |
+| Woodcutting | +0.05 tool or combat bonus per level of this skill. | 3 |
+| Attack | +0.025 tool or combat bonus per level of this skill. | 2 |
+| Attack | +0.05 tool or combat bonus per level of this skill. | 3 |
+| Strength | +0.025 tool or combat bonus per level of this skill. | 2 |
+| Strength | +0.05 tool or combat bonus per level of this skill. | 3 |
+| Defense | +0.025 tool or combat bonus per level of this skill. | 2 |
+| Defense | +0.05 tool or combat bonus per level of this skill. | 3 |
+| Ranged | +0.025 tool or combat bonus per level of this skill. | 2 |
+| Ranged | +0.05 tool or combat bonus per level of this skill. | 3 |
+| Magic | +0.025 tool or combat bonus per level of this skill. | 2 |
+| Magic | +0.05 tool or combat bonus per level of this skill. | 3 |
+| Hitpoints | +0.025 tool or combat bonus per level of this skill. | 2 |
+| Hitpoints | +0.05 tool or combat bonus per level of this skill. | 3 |
 
 #### Elf
 
 | Skill | Upgrade | Cost (points) |
 | --- | --- | --- |
-| Fishing | Tool efficiency +25% | 3 |
-| Fishing | Tool efficiency +30% | 4 |
-| Thieving | Pickpocket success chance +5% | 3 |
-| Thieving | Pickpocket success chance +10% | 4 |
-| Crafting | 25% of crafting materials are refunded | 3 |
-| Crafting | 30% of crafting materials are refunded | 4 |
-| Ranged | +25% chance to recover spent arrows and runes after combat | 3 |
-| Ranged | +35% chance to recover spent arrows and runes after combat | 4 |
-| Ranged | Unlocks the Elven Shortbow fletching recipe | 2 |
-| Ranged | Unlocks the Elven Longbow fletching recipe | 4 |
-| Prayer | Church blessings last 45% longer | 3 |
-| Prayer | Church blessings last 55% longer | 4 |
+| Fishing | Tool efficiency +25%. | 3 |
+| Fishing | Tool efficiency +30%. | 4 |
+| Thieving | Pickpocket success chance +5%. | 3 |
+| Thieving | Pickpocket success chance +10%. | 4 |
+| Crafting | 25% of crafting materials are refunded. | 3 |
+| Crafting | 30% of crafting materials are refunded. | 4 |
+| Ranged | +25% chance to recover spent arrows and runes after combat. | 3 |
+| Ranged | +35% chance to recover spent arrows and runes after combat. | 4 |
+| Ranged | Unlocks the Elven Shortbow fletching recipe. | 2 |
+| Ranged | Unlocks the Elven Longbow fletching recipe. | 4 |
+| Prayer | Church blessings last 45% longer. | 3 |
+| Prayer | Church blessings last 55% longer. | 4 |
 
 #### Dwarf
 
 | Skill | Upgrade | Cost (points) |
 | --- | --- | --- |
-| Mining | +35% items from this skill's sessions | 3 |
-| Mining | +40% items from this skill's sessions | 4 |
-| Smithing | 25% of crafting materials are refunded | 3 |
-| Smithing | 30% of crafting materials are refunded | 4 |
-| Firemaking | Flow-state: +1% yield per interval of continuous activity, up to +100% | 3 |
-| Firemaking | Flow-state interval shortened by 10 minutes | 4 |
-| Construction | Town building upgrades cost 9% less | 3 |
-| Construction | Town building upgrades cost 12% less | 4 |
-| Mercantile | Shop sell prices +9% | 3 |
-| Mercantile | Shop sell prices +12% | 4 |
+| Mining | +35% items from this skill's sessions. | 3 |
+| Mining | +40% items from this skill's sessions. | 4 |
+| Smithing | 25% of crafting materials are refunded. | 3 |
+| Smithing | 30% of crafting materials are refunded. | 4 |
+| Firemaking | Flow-state: +1% yield per interval of continuous activity, up to +100%. | 3 |
+| Firemaking | Flow-state interval shortened by 10 minutes. | 4 |
+| Construction | Town building upgrades cost 9% less. | 3 |
+| Construction | Town building upgrades cost 12% less. | 4 |
+| Mercantile | Shop sell prices +9%. | 3 |
+| Mercantile | Shop sell prices +12%. | 4 |
 
 #### Orc
 
 | Skill | Upgrade | Cost (points) |
 | --- | --- | --- |
-| Cooking | Food heals +25% more in combat | 3 |
-| Cooking | Food heals +30% more in combat | 4 |
-| Attack | +18 effective levels in combat | 3 |
-| Attack | +23 effective levels in combat | 4 |
-| Strength | +18 effective levels in combat | 3 |
-| Strength | +23 effective levels in combat | 4 |
-| Strength | 5% chance to strike a second melee hit | 1 |
-| Strength | 10% chance to strike a second melee hit | 2 |
-| Strength | 15% chance to strike a second melee hit | 4 |
-| Hitpoints | Keep an extra 15% of XP and loot when defeated | 3 |
-| Hitpoints | Keep an extra 30% of XP and loot when defeated | 4 |
-| Slayer | Slayer task points +45% | 3 |
-| Slayer | Slayer task points +60% | 4 |
+| Cooking | Food heals +25% more in combat. | 3 |
+| Cooking | Food heals +30% more in combat. | 4 |
+| Attack | +18 effective levels in combat. | 3 |
+| Attack | +23 effective levels in combat. | 4 |
+| Strength | +18 effective levels in combat. | 3 |
+| Strength | +23 effective levels in combat. | 4 |
+| Strength | 5% chance to strike a second melee hit. | 1 |
+| Strength | 10% chance to strike a second melee hit. | 2 |
+| Strength | 15% chance to strike a second melee hit. | 4 |
+| Hitpoints | Keep an extra 15% of XP and loot when defeated. | 3 |
+| Hitpoints | Keep an extra 30% of XP and loot when defeated. | 4 |
+| Slayer | Slayer task points +45%. | 3 |
+| Slayer | Slayer task points +60%. | 4 |
 
 #### Gnome
 
 | Skill | Upgrade | Cost (points) |
 | --- | --- | --- |
-| Fishing | Pet boosts for this skill are 25% stronger | 3 |
-| Fishing | Pet boosts for this skill are 50% stronger | 4 |
-| Farming | The rotation bonus applies to every crop, no rotation needed | 5 |
-| Farming | +10% items from this skill's sessions (shared with Halfling) | 3 |
-| Fletching | +10% chance to recover spent arrows and runes after combat | 3 |
-| Fletching | +20% chance to recover spent arrows and runes after combat | 4 |
-| Firemaking | Flow-state: +1% yield per interval of continuous activity, up to +100% | 3 |
-| Firemaking | Flow-state interval shortened by 10 minutes | 4 |
-| Construction | Town building upgrades cost 2% less | 3 |
-| Construction | +1 session queue slot | 5 |
-| Prayer | Church blessings cost 10% fewer bones | 3 |
-| Prayer | Church blessings cost 20% fewer bones | 4 |
+| Fishing | Pet boosts for this skill are 25% stronger. | 3 |
+| Fishing | Pet boosts for this skill are 50% stronger. | 4 |
+| Farming | The rotation bonus applies to every crop, no rotation needed. | 5 |
+| Farming | +10% items from this skill's sessions. (shared with Halfling) | 3 |
+| Fletching | +10% chance to recover spent arrows and runes after combat. | 3 |
+| Fletching | +20% chance to recover spent arrows and runes after combat. | 4 |
+| Firemaking | Flow-state: +1% yield per interval of continuous activity, up to +100%. | 3 |
+| Firemaking | Flow-state interval shortened by 10 minutes. | 4 |
+| Construction | Town building upgrades cost 2% less. | 3 |
+| Construction | +1 session queue slot. | 5 |
+| Prayer | Church blessings cost 10% fewer bones. | 3 |
+| Prayer | Church blessings cost 20% fewer bones. | 4 |
 
 #### Halfling
 
 | Skill | Upgrade | Cost (points) |
 | --- | --- | --- |
-| Fishing | Flow-state: +1.5% yield per interval of continuous activity, up to +100% | 3 |
-| Fishing | Flow-state interval shortened by 10 minutes | 4 |
-| Woodcutting | Pet boosts for this skill are 25% stronger | 3 |
-| Woodcutting | Pet boosts for this skill are 50% stronger | 4 |
-| Farming | +10% items from this skill's sessions (shared with Gnome) | 3 |
-| Farming | +15% items from this skill's sessions | 4 |
-| Cooking | +10% items from this skill's sessions | 3 |
-| Cooking | +15% items from this skill's sessions | 4 |
-| Construction | 10% of crafting materials are refunded | 3 |
-| Construction | 15% of crafting materials are refunded | 4 |
+| Fishing | Flow-state: +1.5% yield per interval of continuous activity, up to +100%. | 3 |
+| Fishing | Flow-state interval shortened by 10 minutes. | 4 |
+| Woodcutting | Pet boosts for this skill are 25% stronger. | 3 |
+| Woodcutting | Pet boosts for this skill are 50% stronger. | 4 |
+| Farming | +10% items from this skill's sessions. (shared with Gnome) | 3 |
+| Farming | +15% items from this skill's sessions. | 4 |
+| Cooking | +10% items from this skill's sessions. | 3 |
+| Cooking | +15% items from this skill's sessions. | 4 |
+| Construction | 10% of crafting materials are refunded. | 3 |
+| Construction | 15% of crafting materials are refunded. | 4 |

@@ -1,6 +1,6 @@
 # <img src='image_4.png' alt='' class='text'> Farming
 
-Plant seeds in up to **5 patches** and return after the growth time to harvest. A **Garden** building adds up to 2 more patches.
+Plant seeds in up to **8 patches** and return after the growth time to harvest. A [Garden](Buildings#garden) building adds up to 2 more patches and the **Grand Monument** provides another additional patch
 
 | Crop | Level | Seed | Seed Cost | Growth Time | Planting XP | Harvest XP | Yield |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Plant seeds in up to **5 patches** and return after the growth time to harvest. 
 | 🌟 Starfruit | 95 | Starfruit Seed | 2500 | 23h | 265 | 1900 | 3–4 |
 | 🪷 Void Lotus | 99 | Void Lotus Seed | 4000 | 24h | 300 | 2000 | 1–3 |
 
-Seeds can be purchased from the **Shop** under Seeds & Farming.
+Seeds can be purchased from the **Shop** under Seeds & Farming or by [stealing](Thieving) them from NPCs.
 
 ## Hoes
 
@@ -29,16 +29,30 @@ Equip a hoe to increase your harvest yield. The bonus is applied on top of the b
 
 | Hoe | Level Required | Yield Bonus |
 | --- | --- | --- |
-| Heirloom Hoe | 1 | +450% |
-| Iron Hoe | 10 | +125% |
-| Steel Hoe | 20 | +150% |
-| Mithril Hoe | 35 | +175% |
-| Adamantite Hoe | 50 | +200% |
-| Dwarven Hoe | 60 | +275% |
-| Runite Hoe | 65 | +225% |
-| Divine Hoe | 85 | +300% |
+| Heirloom Hoe | 1 | +350% |
+| Iron Hoe | 10 | +25% |
+| Steel Hoe | 20 | +50% |
+| Mithril Hoe | 35 | +75% |
+| Adamantite Hoe | 50 | +100% |
+| Dwarven Hoe | 60 | +175% |
+| Runite Hoe | 65 | +125% |
+| Divine Hoe | 85 | +200% |
 
-## The Magic Bean
+## Ashes
+
+Ashes can provide additional bonuses for farming yield which can significantly increase overall yield at higher tiers.
+
+| Ash | Yield bonus |
+| --- | --- |
+| Ashes | +10% |
+| Oak Ashes | +25% |
+| Willow Ashes | +35% |
+| Maple Ashes | +50% |
+| Yew Ashes | +75% |
+| Magic Ashes | +100% |
+| Redwood Ashes | +150% |
+
+## 🫘 The Magic Bean
 
 Deep in the soil of Gielinor, something stirs.
 

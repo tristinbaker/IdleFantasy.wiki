@@ -23,7 +23,7 @@ Pets are rare rewards found throughout the game: boss drops, skill session loot,
 | 🗿 Rock Golem | Mining (6% chance per session) | +10% [Mining](Mining) XP | A living rock formation that enhances your mining prowess. |
 | 🔮 Rune Sprite | Runecrafting (6% chance per session) | +10% [Runecrafting](Runecrafting) XP | A crystallised fragment of magical energy that escaped the Runecrafting altar. |
 | 🦊 Shadow Fox | Thieving (6% chance per session) | +10% [Thieving](Thieving) XP | A cunning fox that materialised from the shadows of a thousand pickpocket attempts. |
-| 🔥 Solstice Sprite | Sol Invictus raid (1/333 per kill during the Summer Solstice event) | +5% [Combat](Combat) XP | A tiny ember spirit from the Sunspire Solstice event that boosts your combat prowess. |
+| 🔥 Solstice Sprite | Sol Invictus raid (1/100 per kill during the Summer Solstice event) | +5% [Combat](Combat) XP | A tiny ember spirit from the Sunspire Solstice event that boosts your combat prowess. |
 | 🗿 Stone Guardian | Infinite Tower milestone: Floor 100 | +5% [Combat](Combat) XP | An ancient stone golem that guards the tower's secrets. Boosts combat XP. |
 | 🌿 Tangleroot | Farming harvest (1/1000 per harvest) | +10% [Farming](Farming) XP | A magical plant creature that enhances your farming. |
 | 🪵 Timber Sprite | Construction (6% chance per session) | +10% [Construction](Construction) XP | A wood spirit awakened from sawdust and lumber. It knows exactly where every nail should go. |
