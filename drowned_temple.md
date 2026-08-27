@@ -18,9 +18,9 @@ A sunken temple beneath the sea grotto, its halls filled with water and sea crea
 | --- | --- |
 | [Bones](Prayer#bones) | [Drowned Cultist](drowned_cultist), [Cursed Fisherman](cursed_fisherman) |
 | Coins | [Drowned Cultist](drowned_cultist), [Sea Spirit](sea_spirit), [Cursed Fisherman](cursed_fisherman) |
-| [Pearl](Fishing#pearl) | [Sea Spirit](sea_spirit) |
+| Pearl | [Sea Spirit](sea_spirit) |
 | [Raw Tuna](Fishing#raw_tuna) | [Cursed Fisherman](cursed_fisherman) |
-| [Seaweed](Fishing#seaweed) | [Drowned Cultist](drowned_cultist) |
+| Seaweed | [Drowned Cultist](drowned_cultist) |
 | [Water Rune](Runecrafting#water_rune) | [Drowned Cultist](drowned_cultist), [Sea Spirit](sea_spirit), [Cursed Fisherman](cursed_fisherman) |
 
 <table class="footer-links">

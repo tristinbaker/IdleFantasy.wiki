@@ -48,7 +48,7 @@ When you defeat a Sea Spirit, the simulator first rolls to check if you meet the
 | --- | --- | --- |
 | Coins | 50% | 10–40 |
 | [Water Rune](Runecrafting#water_rune) | 50% | 5–12 |
-| [Pearl](Fishing#pearl) | 15% | 1–2 |
+| Pearl | 15% | 1–2 |
 
 ## Dungeons
 

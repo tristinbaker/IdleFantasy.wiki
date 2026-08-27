@@ -49,7 +49,7 @@ When you defeat a Drowned Cultist, the simulator first rolls to check if you mee
 | [Bones](Prayer#bones) | 100% | 1 |
 | Coins | 55% | 15–50 |
 | [Water Rune](Runecrafting#water_rune) | 40% | 3–8 |
-| [Seaweed](Fishing#seaweed) | 30% | 1–3 |
+| Seaweed | 30% | 1–3 |
 
 ## Dungeons
 

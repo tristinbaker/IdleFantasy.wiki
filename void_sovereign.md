@@ -49,7 +49,7 @@ If you defeat the The Void Sovereign, you'll receive all xp rewards as described
 | [Runite Ore](Mining#runite_ore) | 300 | 600 |
 | [Blood Rune](Runecrafting#blood_rune) | 500 | 1000 |
 | [Death Rune](Runecrafting#death_rune) | 500 | 1000 |
-| [Ancient Treasure](Fishing#ancient_treasure) | 10 | 20 |
+| Ancient Treasure | 10 | 20 |
 
 ### Rare drops
 

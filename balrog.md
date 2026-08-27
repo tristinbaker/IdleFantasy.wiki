@@ -49,7 +49,7 @@ If you defeat the Gothic Ember, you'll receive all xp rewards as described and a
 | [Runite Ore](Mining#runite_ore) | 200 | 400 |
 | [Platinum Ore](Mining#platinum_ore) | 100 | 200 |
 | [Fire Rune](Runecrafting#fire_rune) | 500 | 1000 |
-| [Ancient Treasure](Fishing#ancient_treasure) | 5 | 10 |
+| Ancient Treasure | 5 | 10 |
 
 ### Rare drops
 
