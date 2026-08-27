@@ -16,16 +16,16 @@ A fortress of fire and brimstone, ruled by demons and hellhounds. The heat alone
 
 | Loot | Dropped By |
 | --- | --- |
-| [Adamantite Ore](Mining) | [Lesser Demon](demon), [Hellhound](hellhound) |
-| [Adamantite Sword](Equipment) | [Lesser Demon](demon) |
-| [Coal](Mining) | [Fire Giant](fire_giant) |
+| [Adamantite Ore](Mining#adamantite_ore) | [Lesser Demon](demon), [Hellhound](hellhound) |
+| [Adamantite Sword](Equipment#adamantite_sword) | [Lesser Demon](demon) |
+| [Coal](Mining#coal) | [Fire Giant](fire_giant) |
 | Coins | [Fire Giant](fire_giant), [Lesser Demon](demon), [Hellhound](hellhound) |
 | Demon Horn | [Lesser Demon](demon) |
-| [Dragon Bone](Prayer) | [Lesser Demon](demon) |
-| [Fire Rune](Runecrafting) | [Fire Giant](fire_giant), [Lesser Demon](demon), [Hellhound](hellhound) |
-| [Giant Bones](Prayer) | [Hellhound](hellhound) |
+| [Dragon Bone](Prayer#dragon_bone) | [Lesser Demon](demon) |
+| [Fire Rune](Runecrafting#fire_rune) | [Fire Giant](fire_giant), [Lesser Demon](demon), [Hellhound](hellhound) |
+| [Giant Bones](Prayer#giant_bones) | [Hellhound](hellhound) |
 | Hellhound Fang | [Hellhound](hellhound) |
-| [Runite Ore](Mining) | [Fire Giant](fire_giant) |
+| [Runite Ore](Mining#runite_ore) | [Fire Giant](fire_giant) |
 
 <table class="footer-links">
     <thead>
@@ -40,14 +40,14 @@ A fortress of fire and brimstone, ruled by demons and hellhounds. The heat alone
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon'> <a href="king_black_dragon">King Black Dragon</a></div>
-<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
-<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord'> <a href="demon_lord">Demon Lord</a></div>
-<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King'> <a href="the_hollow_king">The Hollow King</a></div>
-<div class="footer-image-link"><img src='image_28.png' alt='Kraken'> <a href="kraken">Kraken</a></div>
-<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember'> <a href="balrog">Gothic Ember</a></div>
-<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian'> <a href="the_vault_guardian">The Vault Guardian</a></div>
-<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign'> <a href="void_sovereign">The Void Sovereign</a></div>
+            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon' width='20'> <a href="king_black_dragon">King Black Dragon</a></div>
+<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame' width='20'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
+<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord' width='20'> <a href="demon_lord">Demon Lord</a></div>
+<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King' width='20'> <a href="the_hollow_king">The Hollow King</a></div>
+<div class="footer-image-link"><img src='image_28.png' alt='Kraken' width='20'> <a href="kraken">Kraken</a></div>
+<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember' width='20'> <a href="balrog">Gothic Ember</a></div>
+<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian' width='20'> <a href="the_vault_guardian">The Vault Guardian</a></div>
+<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign' width='20'> <a href="void_sovereign">The Void Sovereign</a></div>
 <div class="footer-image-link">🗿 <a href="obsidian_colossus">Obsidian Colossus</a></div>
 <div class="footer-image-link">👁️ <a href="brood_empress">Brood Empress</a></div>
 <div class="footer-image-link">🌋 <a href="the_world_ender">The World Ender</a></div></td>

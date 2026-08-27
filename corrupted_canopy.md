@@ -30,11 +30,11 @@ Drops scale with your skill level within the expedition.
 
 | Level | Possible Drops |
 | --- | --- |
-| Level 40+ | 40% [Maple Logs](Woodcutting), 35% [Yew Logs](Woodcutting), 25% Teak Log |
-| Level 50+ | 40% [Yew Logs](Woodcutting), 30% Teak Log, 20% Mahogany Log, 10% Bird Nest |
-| Level 60+ | 35% [Yew Logs](Woodcutting), 30% Mahogany Log, 20% [Magic Logs](Woodcutting), 15% Bird Nest |
-| Level 70+ | 35% Mahogany Log, 45% [Magic Logs](Woodcutting), 20% Bird Nest |
-| Level 85+ | 25% Mahogany Log, 60% [Magic Logs](Woodcutting), 15% Bird Nest |
+| Level 40+ | 40% [Maple Logs](Woodcutting#maple_logs), 35% [Yew Logs](Woodcutting#yew_logs), 25% Teak Log |
+| Level 50+ | 40% [Yew Logs](Woodcutting#yew_logs), 30% Teak Log, 20% Mahogany Log, 10% Bird Nest |
+| Level 60+ | 35% [Yew Logs](Woodcutting#yew_logs), 30% Mahogany Log, 20% [Magic Logs](Woodcutting#magic_logs), 15% Bird Nest |
+| Level 70+ | 35% Mahogany Log, 45% [Magic Logs](Woodcutting#magic_logs), 20% Bird Nest |
+| Level 85+ | 25% Mahogany Log, 60% [Magic Logs](Woodcutting#magic_logs), 15% Bird Nest |
 
 ## Lore Notes
 

@@ -30,11 +30,11 @@ Drops scale with your skill level within the expedition.
 
 | Level | Possible Drops |
 | --- | --- |
-| Level 40+ | 55% [Coal](Mining), 35% [Mithril Ore](Mining), 10% [Adamantite Ore](Mining) |
-| Level 50+ | 45% [Coal](Mining), 30% [Mithril Ore](Mining), 25% [Adamantite Ore](Mining) |
-| Level 60+ | 40% [Coal](Mining), 20% [Mithril Ore](Mining), 30% [Adamantite Ore](Mining), 10% [Runite Ore](Mining) |
-| Level 70+ | 35% [Coal](Mining), 35% [Adamantite Ore](Mining), 30% [Runite Ore](Mining) |
-| Level 85+ | 30% [Coal](Mining), 25% [Adamantite Ore](Mining), 45% [Runite Ore](Mining) |
+| Level 40+ | 55% [Coal](Mining#coal), 35% [Mithril Ore](Mining#mithril_ore), 10% [Adamantite Ore](Mining#adamantite_ore) |
+| Level 50+ | 45% [Coal](Mining#coal), 30% [Mithril Ore](Mining#mithril_ore), 25% [Adamantite Ore](Mining#adamantite_ore) |
+| Level 60+ | 40% [Coal](Mining#coal), 20% [Mithril Ore](Mining#mithril_ore), 30% [Adamantite Ore](Mining#adamantite_ore), 10% [Runite Ore](Mining#runite_ore) |
+| Level 70+ | 35% [Coal](Mining#coal), 35% [Adamantite Ore](Mining#adamantite_ore), 30% [Runite Ore](Mining#runite_ore) |
+| Level 85+ | 30% [Coal](Mining#coal), 25% [Adamantite Ore](Mining#adamantite_ore), 45% [Runite Ore](Mining#runite_ore) |
 
 ## Lore Notes
 

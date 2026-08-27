@@ -16,12 +16,12 @@ A sunken temple beneath the sea grotto, its halls filled with water and sea crea
 
 | Loot | Dropped By |
 | --- | --- |
-| [Bones](Prayer) | [Drowned Cultist](drowned_cultist), [Cursed Fisherman](cursed_fisherman) |
+| [Bones](Prayer#bones) | [Drowned Cultist](drowned_cultist), [Cursed Fisherman](cursed_fisherman) |
 | Coins | [Drowned Cultist](drowned_cultist), [Sea Spirit](sea_spirit), [Cursed Fisherman](cursed_fisherman) |
-| [Pearl](Fishing) | [Sea Spirit](sea_spirit) |
-| [Raw Tuna](Fishing) | [Cursed Fisherman](cursed_fisherman) |
-| [Seaweed](Fishing) | [Drowned Cultist](drowned_cultist) |
-| [Water Rune](Runecrafting) | [Drowned Cultist](drowned_cultist), [Sea Spirit](sea_spirit), [Cursed Fisherman](cursed_fisherman) |
+| [Pearl](Fishing#pearl) | [Sea Spirit](sea_spirit) |
+| [Raw Tuna](Fishing#raw_tuna) | [Cursed Fisherman](cursed_fisherman) |
+| [Seaweed](Fishing#seaweed) | [Drowned Cultist](drowned_cultist) |
+| [Water Rune](Runecrafting#water_rune) | [Drowned Cultist](drowned_cultist), [Sea Spirit](sea_spirit), [Cursed Fisherman](cursed_fisherman) |
 
 <table class="footer-links">
     <thead>
@@ -36,14 +36,14 @@ A sunken temple beneath the sea grotto, its halls filled with water and sea crea
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon'> <a href="king_black_dragon">King Black Dragon</a></div>
-<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
-<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord'> <a href="demon_lord">Demon Lord</a></div>
-<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King'> <a href="the_hollow_king">The Hollow King</a></div>
-<div class="footer-image-link"><img src='image_28.png' alt='Kraken'> <a href="kraken">Kraken</a></div>
-<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember'> <a href="balrog">Gothic Ember</a></div>
-<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian'> <a href="the_vault_guardian">The Vault Guardian</a></div>
-<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign'> <a href="void_sovereign">The Void Sovereign</a></div>
+            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon' width='20'> <a href="king_black_dragon">King Black Dragon</a></div>
+<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame' width='20'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
+<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord' width='20'> <a href="demon_lord">Demon Lord</a></div>
+<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King' width='20'> <a href="the_hollow_king">The Hollow King</a></div>
+<div class="footer-image-link"><img src='image_28.png' alt='Kraken' width='20'> <a href="kraken">Kraken</a></div>
+<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember' width='20'> <a href="balrog">Gothic Ember</a></div>
+<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian' width='20'> <a href="the_vault_guardian">The Vault Guardian</a></div>
+<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign' width='20'> <a href="void_sovereign">The Void Sovereign</a></div>
 <div class="footer-image-link">🗿 <a href="obsidian_colossus">Obsidian Colossus</a></div>
 <div class="footer-image-link">👁️ <a href="brood_empress">Brood Empress</a></div>
 <div class="footer-image-link">🌋 <a href="the_world_ender">The World Ender</a></div></td>

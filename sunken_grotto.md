@@ -26,13 +26,13 @@ Drops scale with your skill level within the expedition.
 
 | Level | Possible Drops |
 | --- | --- |
-| Level 1+ | 80% [Raw Shrimp](Fishing), 20% [Seaweed](Fishing) |
-| Level 5+ | 60% [Raw Shrimp](Fishing), 30% [Raw Sardine](Fishing), 10% [Seaweed](Fishing) |
-| Level 10+ | 40% [Raw Shrimp](Fishing), 35% [Raw Sardine](Fishing), 20% [Raw Herring](Fishing), 5% [Seaweed](Fishing) |
-| Level 15+ | 35% [Raw Sardine](Fishing), 35% [Raw Herring](Fishing), 20% [Raw Mackerel](Fishing), 10% [Oyster](Fishing) |
-| Level 20+ | 30% [Raw Herring](Fishing), 30% [Raw Mackerel](Fishing), 25% [Raw Trout](Fishing), 15% [Oyster](Fishing) |
-| Level 30+ | 25% [Raw Mackerel](Fishing), 35% [Raw Trout](Fishing), 25% [Raw Salmon](Fishing), 10% [Oyster](Fishing), 5% [Pearl](Fishing) |
-| Level 40+ | 25% [Raw Trout](Fishing), 35% [Raw Salmon](Fishing), 25% [Raw Tuna](Fishing), 10% [Pearl](Fishing), 5% [Raw Lobster](Fishing) |
+| Level 1+ | 80% [Raw Shrimp](Fishing#raw_shrimp), 20% [Seaweed](Fishing#seaweed) |
+| Level 5+ | 60% [Raw Shrimp](Fishing#raw_shrimp), 30% [Raw Sardine](Fishing#raw_sardine), 10% [Seaweed](Fishing#seaweed) |
+| Level 10+ | 40% [Raw Shrimp](Fishing#raw_shrimp), 35% [Raw Sardine](Fishing#raw_sardine), 20% [Raw Herring](Fishing#raw_herring), 5% [Seaweed](Fishing#seaweed) |
+| Level 15+ | 35% [Raw Sardine](Fishing#raw_sardine), 35% [Raw Herring](Fishing#raw_herring), 20% [Raw Mackerel](Fishing#raw_mackerel), 10% [Oyster](Fishing#oyster) |
+| Level 20+ | 30% [Raw Herring](Fishing#raw_herring), 30% [Raw Mackerel](Fishing#raw_mackerel), 25% [Raw Trout](Fishing#raw_trout), 15% [Oyster](Fishing#oyster) |
+| Level 30+ | 25% [Raw Mackerel](Fishing#raw_mackerel), 35% [Raw Trout](Fishing#raw_trout), 25% [Raw Salmon](Fishing#raw_salmon), 10% [Oyster](Fishing#oyster), 5% [Pearl](Fishing#pearl) |
+| Level 40+ | 25% [Raw Trout](Fishing#raw_trout), 35% [Raw Salmon](Fishing#raw_salmon), 25% [Raw Tuna](Fishing#raw_tuna), 10% [Pearl](Fishing#pearl), 5% [Raw Lobster](Fishing#raw_lobster) |
 
 ## Lore Notes
 

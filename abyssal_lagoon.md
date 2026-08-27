@@ -30,11 +30,11 @@ Drops scale with your skill level within the expedition.
 
 | Level | Possible Drops |
 | --- | --- |
-| Level 40+ | 45% [Raw Tuna](Fishing), 35% [Raw Lobster](Fishing), 20% [Raw Swordfish](Fishing) |
-| Level 50+ | 40% [Raw Lobster](Fishing), 35% [Raw Swordfish](Fishing), 15% [Raw Shark](Fishing), 10% [Crab](Fishing) |
-| Level 60+ | 35% [Raw Swordfish](Fishing), 35% [Raw Shark](Fishing), 20% [Raw Lobster](Fishing), 10% [Crab](Fishing) |
-| Level 70+ | 30% [Raw Swordfish](Fishing), 50% [Raw Shark](Fishing), 20% [Crab](Fishing) |
-| Level 85+ | 60% [Raw Shark](Fishing), 25% [Raw Swordfish](Fishing), 15% [Crab](Fishing) |
+| Level 40+ | 45% [Raw Tuna](Fishing#raw_tuna), 35% [Raw Lobster](Fishing#raw_lobster), 20% [Raw Swordfish](Fishing#raw_swordfish) |
+| Level 50+ | 40% [Raw Lobster](Fishing#raw_lobster), 35% [Raw Swordfish](Fishing#raw_swordfish), 15% [Raw Shark](Fishing#raw_shark), 10% [Crab](Fishing#crab) |
+| Level 60+ | 35% [Raw Swordfish](Fishing#raw_swordfish), 35% [Raw Shark](Fishing#raw_shark), 20% [Raw Lobster](Fishing#raw_lobster), 10% [Crab](Fishing#crab) |
+| Level 70+ | 30% [Raw Swordfish](Fishing#raw_swordfish), 50% [Raw Shark](Fishing#raw_shark), 20% [Crab](Fishing#crab) |
+| Level 85+ | 60% [Raw Shark](Fishing#raw_shark), 25% [Raw Swordfish](Fishing#raw_swordfish), 15% [Crab](Fishing#crab) |
 
 ## Lore Notes
 

@@ -16,17 +16,17 @@ The crumbling remains of an ancient castle, now guarded by knights and soldiers.
 
 | Loot | Dropped By |
 | --- | --- |
-| [Apprentice Staff](Equipment) | [Dark Wizard](dark_wizard) |
-| [Basic Staff](Equipment) | [Dark Wizard](dark_wizard) |
-| [Big Bones](Prayer) | [Guard](guard), [Dark Wizard](dark_wizard) |
+| [Apprentice Staff](Equipment#apprentice_staff) | [Dark Wizard](dark_wizard) |
+| [Basic Staff](Equipment#basic_staff) | [Dark Wizard](dark_wizard) |
+| [Big Bones](Prayer#big_bones) | [Guard](guard), [Dark Wizard](dark_wizard) |
 | Coins | [Guard](guard), [Knight](knight), [Dark Wizard](dark_wizard) |
-| [Giant Bones](Prayer) | [Knight](knight) |
-| [Iron Ore](Mining) | [Guard](guard) |
-| [Magic Bean](Farming) | [Dark Wizard](dark_wizard) |
-| [Mithril Ore](Mining) | [Knight](knight) |
-| [Mithril Sword](Equipment) | [Knight](knight) |
-| [Steel Platebody](Equipment) | [Knight](knight) |
-| [Steel Scimitar](Equipment) | [Guard](guard) |
+| [Giant Bones](Prayer#giant_bones) | [Knight](knight) |
+| [Iron Ore](Mining#iron_ore) | [Guard](guard) |
+| [Magic Bean](Farming#magic_bean) | [Dark Wizard](dark_wizard) |
+| [Mithril Ore](Mining#mithril_ore) | [Knight](knight) |
+| [Mithril Sword](Equipment#mithril_sword) | [Knight](knight) |
+| [Steel Platebody](Equipment#steel_platebody) | [Knight](knight) |
+| [Steel Scimitar](Equipment#steel_scimitar) | [Guard](guard) |
 
 <table class="footer-links">
     <thead>
@@ -41,14 +41,14 @@ The crumbling remains of an ancient castle, now guarded by knights and soldiers.
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon'> <a href="king_black_dragon">King Black Dragon</a></div>
-<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
-<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord'> <a href="demon_lord">Demon Lord</a></div>
-<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King'> <a href="the_hollow_king">The Hollow King</a></div>
-<div class="footer-image-link"><img src='image_28.png' alt='Kraken'> <a href="kraken">Kraken</a></div>
-<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember'> <a href="balrog">Gothic Ember</a></div>
-<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian'> <a href="the_vault_guardian">The Vault Guardian</a></div>
-<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign'> <a href="void_sovereign">The Void Sovereign</a></div>
+            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon' width='20'> <a href="king_black_dragon">King Black Dragon</a></div>
+<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame' width='20'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
+<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord' width='20'> <a href="demon_lord">Demon Lord</a></div>
+<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King' width='20'> <a href="the_hollow_king">The Hollow King</a></div>
+<div class="footer-image-link"><img src='image_28.png' alt='Kraken' width='20'> <a href="kraken">Kraken</a></div>
+<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember' width='20'> <a href="balrog">Gothic Ember</a></div>
+<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian' width='20'> <a href="the_vault_guardian">The Vault Guardian</a></div>
+<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign' width='20'> <a href="void_sovereign">The Void Sovereign</a></div>
 <div class="footer-image-link">🗿 <a href="obsidian_colossus">Obsidian Colossus</a></div>
 <div class="footer-image-link">👁️ <a href="brood_empress">Brood Empress</a></div>
 <div class="footer-image-link">🌋 <a href="the_world_ender">The World Ender</a></div></td>

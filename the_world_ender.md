@@ -44,9 +44,9 @@ If you defeat the The World Ender, you'll receive all xp rewards as described an
 | Item | Min | Max |
 | --- | --- | --- |
 | Coins | 100000 | 200000 |
-| [Runite Bar](Smithing) | 40 | 70 |
-| [Magic Logs](Woodcutting) | 60 | 100 |
-| [Dragon Bone](Prayer) | 80 | 140 |
+| [Runite Bar](Smithing#runite_bar) | 40 | 70 |
+| [Magic Logs](Woodcutting#magic_logs) | 60 | 100 |
+| [Dragon Bone](Prayer#dragon_bone) | 80 | 140 |
 | Diamond | 12 | 24 |
 
 ### Rare drops
@@ -55,12 +55,12 @@ Rare drops give you an opportunity to get items only available by fighting the T
 
 | Item | Chance |
 | --- | --- |
-| [Heirloom Blade](Equipment) | 1% |
-| [Heirloom Greathammer](Equipment) | 1% |
-| [Heirloom Longbow](Equipment) | 1% |
-| [Heirloom Staff](Equipment) | 1% |
-| [Gilded Kiteshield](Equipment) | 2% |
-| [Gilded Platebody](Equipment) | 1% |
+| [Heirloom Blade](Equipment#heirloom_blade) | 1% |
+| [Heirloom Greathammer](Equipment#heirloom_greathammer) | 1% |
+| [Heirloom Longbow](Equipment#heirloom_longbow) | 1% |
+| [Heirloom Staff](Equipment#heirloom_staff) | 1% |
+| [Gilded Kiteshield](Equipment#gilded_kiteshield) | 2% |
+| [Gilded Platebody](Equipment#gilded_platebody) | 1% |
 | Race Change Token | 1% |
 
 <table class="footer-links">
@@ -76,14 +76,14 @@ Rare drops give you an opportunity to get items only available by fighting the T
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon'> <a href="king_black_dragon">King Black Dragon</a></div>
-<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
-<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord'> <a href="demon_lord">Demon Lord</a></div>
-<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King'> <a href="the_hollow_king">The Hollow King</a></div>
-<div class="footer-image-link"><img src='image_28.png' alt='Kraken'> <a href="kraken">Kraken</a></div>
-<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember'> <a href="balrog">Gothic Ember</a></div>
-<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian'> <a href="the_vault_guardian">The Vault Guardian</a></div>
-<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign'> <a href="void_sovereign">The Void Sovereign</a></div>
+            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon' width='20'> <a href="king_black_dragon">King Black Dragon</a></div>
+<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame' width='20'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
+<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord' width='20'> <a href="demon_lord">Demon Lord</a></div>
+<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King' width='20'> <a href="the_hollow_king">The Hollow King</a></div>
+<div class="footer-image-link"><img src='image_28.png' alt='Kraken' width='20'> <a href="kraken">Kraken</a></div>
+<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember' width='20'> <a href="balrog">Gothic Ember</a></div>
+<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian' width='20'> <a href="the_vault_guardian">The Vault Guardian</a></div>
+<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign' width='20'> <a href="void_sovereign">The Void Sovereign</a></div>
 <div class="footer-image-link">🗿 <a href="obsidian_colossus">Obsidian Colossus</a></div>
 <div class="footer-image-link">👁️ <a href="brood_empress">Brood Empress</a></div>
 <div class="footer-image-link">🌋 <a href="the_world_ender">The World Ender</a></div></td>

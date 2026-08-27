@@ -44,12 +44,12 @@ If you defeat the Kraken, you'll receive all xp rewards as described and a rando
 | Item | Min | Max |
 | --- | --- | --- |
 | Coins | 50000 | 100000 |
-| [Raw Shark](Fishing) | 100 | 200 |
-| [Dragon Bone](Prayer) | 50 | 100 |
-| [Coal](Mining) | 200 | 400 |
-| [Runite Ore](Mining) | 100 | 200 |
-| [Platinum Ore](Mining) | 50 | 100 |
-| [Water Rune](Runecrafting) | 200 | 400 |
+| [Raw Shark](Fishing#raw_shark) | 100 | 200 |
+| [Dragon Bone](Prayer#dragon_bone) | 50 | 100 |
+| [Coal](Mining#coal) | 200 | 400 |
+| [Runite Ore](Mining#runite_ore) | 100 | 200 |
+| [Platinum Ore](Mining#platinum_ore) | 50 | 100 |
+| [Water Rune](Runecrafting#water_rune) | 200 | 400 |
 
 ### Rare drops
 
@@ -57,10 +57,10 @@ Rare drops give you an opportunity to get items only available by fighting the K
 
 | Item | Chance |
 | --- | --- |
-| [Trident Of The Seas](Equipment) | 0.5% |
-| [Kraken Tentacle](Equipment) | 0.5% |
-| [Amulet Of The Kraken](Equipment) | 0.5% |
-| [Ring Of The Seas](Equipment) | 0.5% |
+| [Trident Of The Seas](Equipment#trident_of_the_seas) | 0.5% |
+| [Kraken Tentacle](Equipment#kraken_tentacle) | 0.5% |
+| [Amulet Of The Kraken](Equipment#amulet_of_the_kraken) | 0.5% |
+| [Ring Of The Seas](Equipment#ring_of_the_seas) | 0.5% |
 | Race Change Token | 0.4% |
 | [🦑 Baby Kraken](Pets) | 1% |
 
@@ -77,14 +77,14 @@ Rare drops give you an opportunity to get items only available by fighting the K
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon'> <a href="king_black_dragon">King Black Dragon</a></div>
-<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
-<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord'> <a href="demon_lord">Demon Lord</a></div>
-<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King'> <a href="the_hollow_king">The Hollow King</a></div>
-<div class="footer-image-link"><img src='image_28.png' alt='Kraken'> <a href="kraken">Kraken</a></div>
-<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember'> <a href="balrog">Gothic Ember</a></div>
-<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian'> <a href="the_vault_guardian">The Vault Guardian</a></div>
-<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign'> <a href="void_sovereign">The Void Sovereign</a></div>
+            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon' width='20'> <a href="king_black_dragon">King Black Dragon</a></div>
+<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame' width='20'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
+<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord' width='20'> <a href="demon_lord">Demon Lord</a></div>
+<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King' width='20'> <a href="the_hollow_king">The Hollow King</a></div>
+<div class="footer-image-link"><img src='image_28.png' alt='Kraken' width='20'> <a href="kraken">Kraken</a></div>
+<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember' width='20'> <a href="balrog">Gothic Ember</a></div>
+<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian' width='20'> <a href="the_vault_guardian">The Vault Guardian</a></div>
+<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign' width='20'> <a href="void_sovereign">The Void Sovereign</a></div>
 <div class="footer-image-link">🗿 <a href="obsidian_colossus">Obsidian Colossus</a></div>
 <div class="footer-image-link">👁️ <a href="brood_empress">Brood Empress</a></div>
 <div class="footer-image-link">🌋 <a href="the_world_ender">The World Ender</a></div></td>

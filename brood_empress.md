@@ -44,8 +44,8 @@ If you defeat the Brood Empress, you'll receive all xp rewards as described and 
 | Item | Min | Max |
 | --- | --- | --- |
 | Coins | 60000 | 120000 |
-| [Magic Logs](Woodcutting) | 40 | 80 |
-| [Dragon Bone](Prayer) | 60 | 100 |
+| [Magic Logs](Woodcutting#magic_logs) | 40 | 80 |
+| [Dragon Bone](Prayer#dragon_bone) | 60 | 100 |
 | Diamond | 8 | 16 |
 
 ### Rare drops
@@ -54,12 +54,12 @@ Rare drops give you an opportunity to get items only available by fighting the B
 
 | Item | Chance |
 | --- | --- |
-| [Heirloom Hammer](Equipment) | 1% |
-| [Heirloom Tinderbox](Equipment) | 1% |
-| [Heirloom Frying Pan](Equipment) | 1% |
-| [Heirloom Lockpick](Equipment) | 1% |
-| [Heirloom Grappling Hook](Equipment) | 1% |
-| [Gilded Platebody](Equipment) | 2% |
+| [Heirloom Hammer](Equipment#heirloom_hammer) | 1% |
+| [Heirloom Tinderbox](Equipment#heirloom_tinderbox) | 1% |
+| [Heirloom Frying Pan](Equipment#heirloom_frying_pan) | 1% |
+| [Heirloom Lockpick](Equipment#heirloom_lockpick) | 1% |
+| [Heirloom Grappling Hook](Equipment#heirloom_grappling_hook) | 1% |
+| [Gilded Platebody](Equipment#gilded_platebody) | 2% |
 | Race Change Token | 0.8% |
 
 <table class="footer-links">
@@ -75,14 +75,14 @@ Rare drops give you an opportunity to get items only available by fighting the B
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon'> <a href="king_black_dragon">King Black Dragon</a></div>
-<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
-<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord'> <a href="demon_lord">Demon Lord</a></div>
-<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King'> <a href="the_hollow_king">The Hollow King</a></div>
-<div class="footer-image-link"><img src='image_28.png' alt='Kraken'> <a href="kraken">Kraken</a></div>
-<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember'> <a href="balrog">Gothic Ember</a></div>
-<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian'> <a href="the_vault_guardian">The Vault Guardian</a></div>
-<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign'> <a href="void_sovereign">The Void Sovereign</a></div>
+            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon' width='20'> <a href="king_black_dragon">King Black Dragon</a></div>
+<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame' width='20'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
+<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord' width='20'> <a href="demon_lord">Demon Lord</a></div>
+<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King' width='20'> <a href="the_hollow_king">The Hollow King</a></div>
+<div class="footer-image-link"><img src='image_28.png' alt='Kraken' width='20'> <a href="kraken">Kraken</a></div>
+<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember' width='20'> <a href="balrog">Gothic Ember</a></div>
+<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian' width='20'> <a href="the_vault_guardian">The Vault Guardian</a></div>
+<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign' width='20'> <a href="void_sovereign">The Void Sovereign</a></div>
 <div class="footer-image-link">🗿 <a href="obsidian_colossus">Obsidian Colossus</a></div>
 <div class="footer-image-link">👁️ <a href="brood_empress">Brood Empress</a></div>
 <div class="footer-image-link">🌋 <a href="the_world_ender">The World Ender</a></div></td>

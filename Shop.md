@@ -28,13 +28,13 @@ Logs for fletching and crafting
 
 | Item | Price | Stock | Requirement |
 | --- | --- | --- | --- |
-| Log | 10 | Unlimited | — |
-| Oak Log | 20 | Unlimited | — |
-| Willow Log | 40 | Unlimited | — |
-| Maple Log | 75 | Unlimited | — |
-| Yew Log | 150 | Unlimited | — |
-| Magic Log | 300 | Unlimited | — |
-| Redwood Log | 500 | Unlimited | — |
+| Logs | 10 | Unlimited | — |
+| Oak Logs | 20 | Unlimited | — |
+| Willow Logs | 40 | Unlimited | — |
+| Maple Logs | 75 | Unlimited | — |
+| Yew Logs | 150 | Unlimited | — |
+| Magic Logs | 300 | Unlimited | — |
+| Redwood Logs | 500 | Unlimited | — |
 
 
 ## Seeds & Farming
@@ -70,15 +70,15 @@ Exclusive items unlocked by levelling your Mercantile skill.
 | Spirit Herb | 5,000 | Unlimited | Mercantile 20 |
 | Celestial Bloom | 12,000 | Unlimited | Mercantile 40 |
 | Void Lotus | 30,000 | Unlimited | Mercantile 60 |
-| Ring of Wealth | 50,000 | Unlimited | Mercantile 40 |
-| Ring of Recoil | 25,000 | Unlimited | Mercantile 20 |
-| Ring of Suffering | 500,000 | Unlimited | Mercantile 80 |
+| Ring Of Wealth | 50,000 | Unlimited | Mercantile 40 |
+| Ring Of Recoil | 25,000 | Unlimited | Mercantile 20 |
+| Ring Of Suffering | 500,000 | Unlimited | Mercantile 80 |
 | Berserker Ring | 200,000 | Unlimited | Mercantile 60 |
-| Archer's Ring | 200,000 | Unlimited | Mercantile 60 |
-| Seers' Ring | 200,000 | Unlimited | Mercantile 60 |
-| Amulet of Strength | 15,000 | Unlimited | Mercantile 20 |
-| Amulet of Fury | 800,000 | Unlimited | Mercantile 80 |
-| Necklace of Anguish | 3,000,000 | Unlimited | Mercantile 99 |
+| Archers Ring | 200,000 | Unlimited | Mercantile 60 |
+| Seers Ring | 200,000 | Unlimited | Mercantile 60 |
+| Amulet Of Strength | 15,000 | Unlimited | Mercantile 20 |
+| Amulet Of Fury | 800,000 | Unlimited | Mercantile 80 |
+| Necklace Of Anguish | 3,000,000 | Unlimited | Mercantile 99 |
 | Tormented Necklace | 3,000,000 | Unlimited | Mercantile 99 |
 
 

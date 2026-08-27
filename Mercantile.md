@@ -40,16 +40,16 @@ The Merchants Guild (accessible from the Shop) sells exclusive items for players
 
 | Item | Price | Minimum Mercantile Level | Description |
 | --- | --- | --- | --- |
-| [Spirit Herb](Farming) | 5,000 | 20 | A rare herb used in high-level herblore |
-| [Ring Of Recoil](Equipment) | 25,000 | 20 | Returns a portion of damage taken to attackers |
-| [Amulet Of Strength](Equipment) | 15,000 | 20 | Increases melee strength bonus |
-| [Celestial Bloom](Farming) | 12,000 | 40 | An ethereal flower used in master potions |
-| [Ring Of Wealth](Equipment) | 50,000 | 40 | Increases coin drops slightly |
-| [Void Lotus](Farming) | 30,000 | 60 | A mysterious lotus used in the rarest concoctions |
-| [Berserker Ring](Equipment) | 200,000 | 60 | Increases melee strength |
-| [Archers Ring](Equipment) | 200,000 | 60 | Increases ranged accuracy |
-| [Seers Ring](Equipment) | 200,000 | 60 | Increases magic accuracy |
-| [Ring Of Suffering](Equipment) | 500,000 | 80 | A powerful ring that grants significant defense |
-| [Amulet Of Fury](Equipment) | 800,000 | 80 | A powerful amulet granting bonuses to all combat styles |
-| [Necklace Of Anguish](Equipment) | 3,000,000 | 99 | Provides exceptional ranged attack bonuses |
-| [Tormented Necklace](Equipment) | 3,000,000 | 99 | Provides exceptional magic bonuses |
+| [Spirit Herb](Farming#spirit_herb) | 5,000 | 20 | A rare herb used in high-level herblore |
+| [Ring Of Recoil](Equipment#ring_of_recoil) | 25,000 | 20 | Returns a portion of damage taken to attackers |
+| [Amulet Of Strength](Equipment#amulet_of_strength) | 15,000 | 20 | Increases melee strength bonus |
+| [Celestial Bloom](Farming#celestial_bloom) | 12,000 | 40 | An ethereal flower used in master potions |
+| [Ring Of Wealth](Equipment#ring_of_wealth) | 50,000 | 40 | Increases coin drops slightly |
+| [Void Lotus](Farming#void_lotus) | 30,000 | 60 | A mysterious lotus used in the rarest concoctions |
+| [Berserker Ring](Equipment#berserker_ring) | 200,000 | 60 | Increases melee strength |
+| [Archers Ring](Equipment#archers_ring) | 200,000 | 60 | Increases ranged accuracy |
+| [Seers Ring](Equipment#seers_ring) | 200,000 | 60 | Increases magic accuracy |
+| [Ring Of Suffering](Equipment#ring_of_suffering) | 500,000 | 80 | A powerful ring that grants significant defense |
+| [Amulet Of Fury](Equipment#amulet_of_fury) | 800,000 | 80 | A powerful amulet granting bonuses to all combat styles |
+| [Necklace Of Anguish](Equipment#necklace_of_anguish) | 3,000,000 | 99 | Provides exceptional ranged attack bonuses |
+| [Tormented Necklace](Equipment#tormented_necklace) | 3,000,000 | 99 | Provides exceptional magic bonuses |

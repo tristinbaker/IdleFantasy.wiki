@@ -26,13 +26,13 @@ Drops scale with your skill level within the expedition.
 
 | Level | Possible Drops |
 | --- | --- |
-| Level 1+ | 90% [Logs](Woodcutting), 10% Bird Nest |
-| Level 5+ | 70% [Logs](Woodcutting), 25% [Oak Logs](Woodcutting), 5% Bird Nest |
-| Level 10+ | 50% [Logs](Woodcutting), 35% [Oak Logs](Woodcutting), 12% [Willow Logs](Woodcutting), 3% Bird Nest |
-| Level 15+ | 45% [Oak Logs](Woodcutting), 35% [Willow Logs](Woodcutting), 15% [Maple Logs](Woodcutting), 5% Bird Nest |
-| Level 20+ | 30% [Oak Logs](Woodcutting), 40% [Willow Logs](Woodcutting), 25% [Maple Logs](Woodcutting), 5% Bird Nest |
-| Level 30+ | 35% [Willow Logs](Woodcutting), 35% [Maple Logs](Woodcutting), 20% [Yew Logs](Woodcutting), 8% Bird Nest, 2% Tree Seed |
-| Level 40+ | 35% [Maple Logs](Woodcutting), 35% [Yew Logs](Woodcutting), 20% Teak Log, 8% Bird Nest, 2% Tree Seed |
+| Level 1+ | 90% [Logs](Woodcutting#logs), 10% Bird Nest |
+| Level 5+ | 70% [Logs](Woodcutting#logs), 25% [Oak Logs](Woodcutting#oak_logs), 5% Bird Nest |
+| Level 10+ | 50% [Logs](Woodcutting#logs), 35% [Oak Logs](Woodcutting#oak_logs), 12% [Willow Logs](Woodcutting#willow_logs), 3% Bird Nest |
+| Level 15+ | 45% [Oak Logs](Woodcutting#oak_logs), 35% [Willow Logs](Woodcutting#willow_logs), 15% [Maple Logs](Woodcutting#maple_logs), 5% Bird Nest |
+| Level 20+ | 30% [Oak Logs](Woodcutting#oak_logs), 40% [Willow Logs](Woodcutting#willow_logs), 25% [Maple Logs](Woodcutting#maple_logs), 5% Bird Nest |
+| Level 30+ | 35% [Willow Logs](Woodcutting#willow_logs), 35% [Maple Logs](Woodcutting#maple_logs), 20% [Yew Logs](Woodcutting#yew_logs), 8% Bird Nest, 2% Tree Seed |
+| Level 40+ | 35% [Maple Logs](Woodcutting#maple_logs), 35% [Yew Logs](Woodcutting#yew_logs), 20% Teak Log, 8% Bird Nest, 2% Tree Seed |
 
 ## Lore Notes
 

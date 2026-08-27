@@ -87,7 +87,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Steel Warhammer | 19 | 25 | 0 | — | Strength 20 |
 | Tower Crossbow | 0 | 0 | 0 | — | Ranged 70 |
 | Tower Sword | 72 | 75 | 0 | — | Attack 70 |
-| Trident of the Seas | 55 | 0 | 15 | — | Magic 85 |
+| Trident Of The Seas | 55 | 0 | 15 | — | Magic 85 |
 | Void Reaver | 120 | 130 | 0 | — | Attack 90, Strength 90 |
 | Void Staff | 0 | 0 | 15 | — | Magic 75 |
 | Willow Shortbow | 0 | 0 | 0 | — | Ranged 20 |
@@ -187,9 +187,9 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Agility Guild Cape | 0 | 0 | 5 | — | — |
 | Archers Guild Cape | 0 | 0 | 5 | — | — |
 | Attack Cape | 5 | 0 | 5 | — | — |
-| Builders Guild Cape | 0 | 0 | 5 | — | — |
 | Carnival Cape | 0 | 0 | 3 | — | — |
 | Construction Cape | 0 | 0 | 5 | — | — |
+| Construction Guild Cape | 0 | 0 | 5 | — | — |
 | Cooking Cape | 0 | 0 | 5 | — | — |
 | Cooking Guild Cape | 0 | 0 | 5 | — | — |
 | Crafting Cape | 0 | 0 | 5 | — | — |
@@ -204,13 +204,13 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Fletching Cape | 0 | 0 | 5 | — | — |
 | Fletching Guild Cape | 0 | 0 | 5 | — | — |
 | Gloomweave Cape | 3 | 3 | 8 | — | — |
-| HP Cape | 0 | 0 | 5 | — | — |
 | Herblore Cape | 0 | 0 | 5 | — | — |
 | Herblore Guild Cape | 0 | 0 | 5 | — | — |
+| Hp Cape | 0 | 0 | 5 | — | — |
 | Mages Guild Cape | 0 | 0 | 5 | — | — |
 | Magic Cape | 0 | 0 | 5 | — | — |
 | Mercantile Cape | 0 | 0 | 5 | — | — |
-| Merchants Guild Cape | 0 | 0 | 5 | — | — |
+| Mercantile Guild Cape | 0 | 0 | 5 | — | — |
 | Mining Cape | 0 | 0 | 5 | — | — |
 | Mining Guild Cape | 0 | 0 | 5 | — | — |
 | Prayer Cape | 0 | 0 | 5 | — | — |
@@ -219,12 +219,12 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Runecrafting Cape | 0 | 0 | 5 | — | — |
 | Runecrafting Guild Cape | 0 | 0 | 5 | — | — |
 | Slayer Cape | 0 | 0 | 5 | — | — |
-| Slayers Guild Cape | 0 | 0 | 5 | — | — |
+| Slayer Guild Cape | 0 | 0 | 5 | — | — |
 | Smithing Cape | 0 | 0 | 5 | — | — |
 | Smithing Guild Cape | 0 | 0 | 5 | — | — |
 | Strength Cape | 0 | 5 | 5 | — | — |
-| Thieves Guild Cape | 0 | 0 | 5 | — | — |
 | Thieving Cape | 0 | 0 | 5 | — | — |
+| Thieving Guild Cape | 0 | 0 | 5 | — | — |
 | Tower Cape | 14 | 14 | 14 | — | Attack 70 |
 | Warriors Guild Cape | 5 | 5 | 5 | — | — |
 | Woodcutting Cape | 0 | 0 | 5 | — | — |
@@ -234,7 +234,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
-| Archer's Ring | 2 | 0 | 2 | — | Ranged 60 |
+| Archers Ring | 2 | 0 | 2 | — | Ranged 60 |
 | Berserker Ring | 3 | 10 | 1 | — | Strength 60 |
 | Gold Diamond Ring | 5 | 4 | 6 | — | — |
 | Gold Emerald Ring | 3 | 0 | 3 | — | — |
@@ -247,13 +247,13 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Platinum Ring | 3 | 3 | 3 | — | — |
 | Platinum Ruby Ring | 10 | 5 | 4 | — | — |
 | Platinum Sapphire Ring | 3 | 0 | 4 | — | — |
-| Ring of Dragon's Might | 4 | 16 | 3 | — | Strength 70 |
-| Ring of Eternal Flame | 15 | 18 | 12 | — | Attack 75, Defense 70 |
-| Ring of Recoil | 2 | 2 | 4 | — | — |
-| Ring of Suffering | 5 | 2 | 18 | — | Defense 70 |
-| Ring of Wealth | 4 | 3 | 5 | — | — |
-| Ring of the Seas | 2 | 0 | 3 | — | Ranged 80 |
-| Seers' Ring | 2 | 0 | 2 | — | Magic 60 |
+| Ring Of Dragons Might | 4 | 16 | 3 | — | Strength 70 |
+| Ring Of Flame | 15 | 18 | 12 | — | Attack 75, Defense 70 |
+| Ring Of Recoil | 2 | 2 | 4 | — | — |
+| Ring Of Suffering | 5 | 2 | 18 | — | Defense 70 |
+| Ring Of The Seas | 2 | 0 | 3 | — | Ranged 80 |
+| Ring Of Wealth | 4 | 3 | 5 | — | — |
+| Seers Ring | 2 | 0 | 2 | — | Magic 60 |
 | Shadow Signet | 8 | 14 | 5 | — | Attack 50 |
 | Silver Diamond Ring | 3 | 3 | 5 | — | — |
 | Silver Emerald Ring | 2 | 0 | 2 | — | — |
@@ -268,9 +268,9 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
-| Amulet of Fury | 12 | 12 | 12 | — | Attack 60, Defense 50 |
-| Amulet of Strength | 6 | 10 | 2 | — | — |
-| Amulet of the Kraken | 4 | 0 | 7 | — | Magic 80 |
+| Amulet Of Fury | 12 | 12 | 12 | — | Attack 60, Defense 50 |
+| Amulet Of Strength | 6 | 10 | 2 | — | — |
+| Amulet Of The Kraken | 4 | 0 | 7 | — | Magic 80 |
 | Amulet of the Void | 24 | 28 | 20 | — | Attack 80, Defense 80 |
 | Dragon Amulet | 14 | 15 | 10 | — | Attack 70 |
 | Flame Heart Amulet | 20 | 25 | 15 | — | Attack 75, Magic 75 |
@@ -279,7 +279,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Gold Necklace | 3 | 2 | 2 | — | — |
 | Gold Ruby Necklace | 11 | 5 | 4 | — | — |
 | Gold Sapphire Necklace | 3 | 0 | 4 | — | — |
-| Necklace of Anguish | 3 | 0 | 5 | — | Ranged 75 |
+| Necklace Of Anguish | 3 | 0 | 5 | — | Ranged 75 |
 | Platinum Diamond Necklace | 8 | 6 | 10 | — | — |
 | Platinum Emerald Necklace | 5 | 0 | 5 | — | — |
 | Platinum Necklace | 4 | 3 | 3 | — | — |

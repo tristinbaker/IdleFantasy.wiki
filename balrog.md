@@ -44,12 +44,12 @@ If you defeat the Gothic Ember, you'll receive all xp rewards as described and a
 | Item | Min | Max |
 | --- | --- | --- |
 | Coins | 100000 | 250000 |
-| [Dragon Bone](Prayer) | 100 | 200 |
-| [Coal](Mining) | 500 | 1000 |
-| [Runite Ore](Mining) | 200 | 400 |
-| [Platinum Ore](Mining) | 100 | 200 |
-| [Fire Rune](Runecrafting) | 500 | 1000 |
-| [Ancient Treasure](Fishing) | 5 | 10 |
+| [Dragon Bone](Prayer#dragon_bone) | 100 | 200 |
+| [Coal](Mining#coal) | 500 | 1000 |
+| [Runite Ore](Mining#runite_ore) | 200 | 400 |
+| [Platinum Ore](Mining#platinum_ore) | 100 | 200 |
+| [Fire Rune](Runecrafting#fire_rune) | 500 | 1000 |
+| [Ancient Treasure](Fishing#ancient_treasure) | 5 | 10 |
 
 ### Rare drops
 
@@ -57,10 +57,10 @@ Rare drops give you an opportunity to get items only available by fighting the G
 
 | Item | Chance |
 | --- | --- |
-| [Gothic Ember's Flaming Whip](Equipment) | 0.3% |
-| [Flame Heart Amulet](Equipment) | 0.3% |
-| [Ring Of Flame](Equipment) | 0.3% |
-| [Gothic Ember Wings](Equipment) | 0.2% |
+| [Gothic Ember's Flaming Whip](Equipment#gothic_embers_flaming_whip) | 0.3% |
+| [Flame Heart Amulet](Equipment#flame_heart_amulet) | 0.3% |
+| [Ring Of Flame](Equipment#ring_of_flame) | 0.3% |
+| [Gothic Ember Wings](Equipment#gothic_ember_wings) | 0.2% |
 | Race Change Token | 0.4% |
 | [🔥 Gothic Emberling](Pets) | 0.5% |
 
@@ -77,14 +77,14 @@ Rare drops give you an opportunity to get items only available by fighting the G
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon'> <a href="king_black_dragon">King Black Dragon</a></div>
-<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
-<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord'> <a href="demon_lord">Demon Lord</a></div>
-<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King'> <a href="the_hollow_king">The Hollow King</a></div>
-<div class="footer-image-link"><img src='image_28.png' alt='Kraken'> <a href="kraken">Kraken</a></div>
-<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember'> <a href="balrog">Gothic Ember</a></div>
-<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian'> <a href="the_vault_guardian">The Vault Guardian</a></div>
-<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign'> <a href="void_sovereign">The Void Sovereign</a></div>
+            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon' width='20'> <a href="king_black_dragon">King Black Dragon</a></div>
+<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame' width='20'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
+<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord' width='20'> <a href="demon_lord">Demon Lord</a></div>
+<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King' width='20'> <a href="the_hollow_king">The Hollow King</a></div>
+<div class="footer-image-link"><img src='image_28.png' alt='Kraken' width='20'> <a href="kraken">Kraken</a></div>
+<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember' width='20'> <a href="balrog">Gothic Ember</a></div>
+<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian' width='20'> <a href="the_vault_guardian">The Vault Guardian</a></div>
+<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign' width='20'> <a href="void_sovereign">The Void Sovereign</a></div>
 <div class="footer-image-link">🗿 <a href="obsidian_colossus">Obsidian Colossus</a></div>
 <div class="footer-image-link">👁️ <a href="brood_empress">Brood Empress</a></div>
 <div class="footer-image-link">🌋 <a href="the_world_ender">The World Ender</a></div></td>

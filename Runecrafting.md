@@ -1,16 +1,37 @@
 # <img src='image_11.png' alt='' class='text'> Runecrafting
 
-Craft runes from Rune Essence. Higher Runecrafting levels unlock stronger runes. At level 50+ you produce 2 runes per essence; at level 75+ you produce 3.
+Craft runes from Rune Essence. Higher Runecrafting levels unlock stronger runes. 
 
-| Rune | Level Required | Essence / Rune | XP / Rune | Output Multiplier |
-| --- | --- | --- | --- | --- |
-| Air Rune | 1 | 1 | 5 | ×2 at 50 / ×3 at 75 |
-| Water Rune | 5 | 1 | 6 | ×2 at 50 / ×3 at 75 |
-| Earth Rune | 10 | 1 | 7 | ×2 at 50 / ×3 at 75 |
-| Fire Rune | 15 | 1 | 8 | ×2 at 50 / ×3 at 75 |
-| Mind Rune | 25 | 1 | 10 | ×2 at 50 / ×3 at 75 |
-| Chaos Rune | 35 | 1 | 12 | ×2 at 50 / ×3 at 75 |
-| Death Rune | 50 | 1 | 15 | ×2 at 50 / ×3 at 75 |
-| Blood Rune | 65 | 1 | 20 | ×2 at 50 / ×3 at 75 |
+| Rune | Level Required | Essence / Rune | XP / Rune |
+| --- | --- | --- | --- |
+| Air Rune | 1 | 1 | 5 |
+| Water Rune | 5 | 1 | 6 |
+| Earth Rune | 10 | 1 | 7 |
+| Fire Rune | 15 | 1 | 8 |
+| Mind Rune | 25 | 1 | 10 |
+| Chaos Rune | 35 | 1 | 12 |
+| Death Rune | 50 | 1 | 15 |
+| Blood Rune | 65 | 1 | 20 |
 
 Rune Essence can be mined or purchased from the **Shop**.
+
+## Bonus crafted runes
+
+When producing runes, you can receive bonus runes from your Runecrafting level and any included ash catalysts.
+
+For the level bonuses, at level 50+ you produce 1 additional rune per essence; at level 75+ you produce an additional 2 runes. For ashes, the number of bonus runes depends on the ash's tier.
+
+The number of produced runes per rune essence is summarised in the table below:
+
+| Ash | Level 1-49 | Level 50-74 | Level >75 |
+| --- | --- | --- | --- |
+| No ash | 1 | 2 | 3 |
+| [Ashes](Prayer#ashes) | 2 | 3 | 4 |
+| [Oak Ashes](Prayer#oak_ashes) | 3 | 4 | 5 |
+| [Willow Ashes](Prayer#willow_ashes) | 4 | 5 | 6 |
+| [Maple Ashes](Prayer#maple_ashes) | 5 | 6 | 7 |
+| [Yew Ashes](Prayer#yew_ashes) | 6 | 7 | 8 |
+| [Magic Ashes](Prayer#magic_ashes) | 7 | 8 | 9 |
+| [Redwood Ashes](Prayer#redwood_ashes) | 8 | 9 | 10 |
+
+> Only one piece of ash is needed per 10 rune essence to boost the output.

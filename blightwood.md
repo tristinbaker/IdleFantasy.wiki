@@ -16,15 +16,15 @@ A rotting forest deep past the Hollowfen, where the Gloomharvest's strongest hor
 
 | Loot | Dropped By |
 | --- | --- |
-| [Adamantite Ore](Mining) | [Bone Colossus](bone_colossus) |
-| [Big Bones](Prayer) | [Bone Colossus](bone_colossus) |
-| [Blood Rune](Runecrafting) | [Shade Stalker](shade_stalker), [Dread Dullahan](dread_dullahan) |
+| [Adamantite Ore](Mining#adamantite_ore) | [Bone Colossus](bone_colossus) |
+| [Big Bones](Prayer#big_bones) | [Bone Colossus](bone_colossus) |
+| [Blood Rune](Runecrafting#blood_rune) | [Shade Stalker](shade_stalker), [Dread Dullahan](dread_dullahan) |
 | Coins | [Shade Stalker](shade_stalker), [Bone Colossus](bone_colossus), [Dread Dullahan](dread_dullahan) |
-| [Death Rune](Runecrafting) | [Shade Stalker](shade_stalker), [Dread Dullahan](dread_dullahan) |
+| [Death Rune](Runecrafting#death_rune) | [Shade Stalker](shade_stalker), [Dread Dullahan](dread_dullahan) |
 | Diamond | [Dread Dullahan](dread_dullahan) |
-| [Dragon Bone](Prayer) | [Dread Dullahan](dread_dullahan) |
-| [Giant Bones](Prayer) | [Bone Colossus](bone_colossus) |
-| [Runite Ore](Mining) | [Bone Colossus](bone_colossus), [Dread Dullahan](dread_dullahan) |
+| [Dragon Bone](Prayer#dragon_bone) | [Dread Dullahan](dread_dullahan) |
+| [Giant Bones](Prayer#giant_bones) | [Bone Colossus](bone_colossus) |
+| [Runite Ore](Mining#runite_ore) | [Bone Colossus](bone_colossus), [Dread Dullahan](dread_dullahan) |
 
 <table class="footer-links">
     <thead>
@@ -39,14 +39,14 @@ A rotting forest deep past the Hollowfen, where the Gloomharvest's strongest hor
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon'> <a href="king_black_dragon">King Black Dragon</a></div>
-<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
-<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord'> <a href="demon_lord">Demon Lord</a></div>
-<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King'> <a href="the_hollow_king">The Hollow King</a></div>
-<div class="footer-image-link"><img src='image_28.png' alt='Kraken'> <a href="kraken">Kraken</a></div>
-<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember'> <a href="balrog">Gothic Ember</a></div>
-<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian'> <a href="the_vault_guardian">The Vault Guardian</a></div>
-<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign'> <a href="void_sovereign">The Void Sovereign</a></div>
+            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon' width='20'> <a href="king_black_dragon">King Black Dragon</a></div>
+<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame' width='20'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
+<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord' width='20'> <a href="demon_lord">Demon Lord</a></div>
+<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King' width='20'> <a href="the_hollow_king">The Hollow King</a></div>
+<div class="footer-image-link"><img src='image_28.png' alt='Kraken' width='20'> <a href="kraken">Kraken</a></div>
+<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember' width='20'> <a href="balrog">Gothic Ember</a></div>
+<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian' width='20'> <a href="the_vault_guardian">The Vault Guardian</a></div>
+<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign' width='20'> <a href="void_sovereign">The Void Sovereign</a></div>
 <div class="footer-image-link">🗿 <a href="obsidian_colossus">Obsidian Colossus</a></div>
 <div class="footer-image-link">👁️ <a href="brood_empress">Brood Empress</a></div>
 <div class="footer-image-link">🌋 <a href="the_world_ender">The World Ender</a></div></td>

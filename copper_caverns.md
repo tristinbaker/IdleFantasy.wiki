@@ -26,13 +26,13 @@ Drops scale with your skill level within the expedition.
 
 | Level | Possible Drops |
 | --- | --- |
-| Level 1+ | 100% [Copper Ore](Mining) |
-| Level 5+ | 65% [Copper Ore](Mining), 35% [Tin Ore](Mining) |
-| Level 10+ | 45% [Copper Ore](Mining), 40% [Tin Ore](Mining), 15% [Iron Ore](Mining) |
-| Level 15+ | 25% [Copper Ore](Mining), 30% [Tin Ore](Mining), 35% [Iron Ore](Mining), 10% [Coal](Mining) |
-| Level 20+ | 10% [Copper Ore](Mining), 40% [Iron Ore](Mining), 50% [Coal](Mining) |
-| Level 30+ | 5% [Copper Ore](Mining), 25% [Iron Ore](Mining), 55% [Coal](Mining), 15% [Mithril Ore](Mining) |
-| Level 40+ | 5% [Copper Ore](Mining), 15% [Iron Ore](Mining), 50% [Coal](Mining), 30% [Mithril Ore](Mining) |
+| Level 1+ | 100% [Copper Ore](Mining#copper_ore) |
+| Level 5+ | 65% [Copper Ore](Mining#copper_ore), 35% [Tin Ore](Mining#tin_ore) |
+| Level 10+ | 45% [Copper Ore](Mining#copper_ore), 40% [Tin Ore](Mining#tin_ore), 15% [Iron Ore](Mining#iron_ore) |
+| Level 15+ | 25% [Copper Ore](Mining#copper_ore), 30% [Tin Ore](Mining#tin_ore), 35% [Iron Ore](Mining#iron_ore), 10% [Coal](Mining#coal) |
+| Level 20+ | 10% [Copper Ore](Mining#copper_ore), 40% [Iron Ore](Mining#iron_ore), 50% [Coal](Mining#coal) |
+| Level 30+ | 5% [Copper Ore](Mining#copper_ore), 25% [Iron Ore](Mining#iron_ore), 55% [Coal](Mining#coal), 15% [Mithril Ore](Mining#mithril_ore) |
+| Level 40+ | 5% [Copper Ore](Mining#copper_ore), 15% [Iron Ore](Mining#iron_ore), 50% [Coal](Mining#coal), 30% [Mithril Ore](Mining#mithril_ore) |
 
 ## Lore Notes
 

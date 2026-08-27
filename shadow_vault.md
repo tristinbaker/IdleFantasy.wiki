@@ -30,11 +30,11 @@ Drops scale with your skill level within the expedition.
 
 | Level | Possible Drops |
 | --- | --- |
-| Level 40+ | 85% Coins, 35% [Death Rune](Runecrafting), 10% Ruby |
-| Level 50+ | 85% Coins, 40% [Death Rune](Runecrafting), 20% [Blood Rune](Runecrafting), 12% Ruby, 4% Diamond |
-| Level 60+ | 90% Coins, 45% [Death Rune](Runecrafting), 30% [Blood Rune](Runecrafting), 6% Diamond |
-| Level 70+ | 90% Coins, 40% [Blood Rune](Runecrafting), 45% [Death Rune](Runecrafting), 8% Diamond |
-| Level 85+ | 90% Coins, 50% [Blood Rune](Runecrafting), 45% [Death Rune](Runecrafting), 10% Diamond |
+| Level 40+ | 85% Coins, 35% [Death Rune](Runecrafting#death_rune), 10% Ruby |
+| Level 50+ | 85% Coins, 40% [Death Rune](Runecrafting#death_rune), 20% [Blood Rune](Runecrafting#blood_rune), 12% Ruby, 4% Diamond |
+| Level 60+ | 90% Coins, 45% [Death Rune](Runecrafting#death_rune), 30% [Blood Rune](Runecrafting#blood_rune), 6% Diamond |
+| Level 70+ | 90% Coins, 40% [Blood Rune](Runecrafting#blood_rune), 45% [Death Rune](Runecrafting#death_rune), 8% Diamond |
+| Level 85+ | 90% Coins, 50% [Blood Rune](Runecrafting#blood_rune), 45% [Death Rune](Runecrafting#death_rune), 10% Diamond |
 
 ## Lore Notes
 

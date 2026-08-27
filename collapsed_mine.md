@@ -16,13 +16,13 @@ A vast cavern beneath the copper mines. Cave trolls and rock golems haunt the ru
 
 | Loot | Dropped By |
 | --- | --- |
-| [Big Bones](Prayer) | [Cave Troll](cave_troll) |
-| [Coal](Mining) | [Cave Troll](cave_troll), [Rock Golem](rock_golem) |
+| [Big Bones](Prayer#big_bones) | [Cave Troll](cave_troll) |
+| [Coal](Mining#coal) | [Cave Troll](cave_troll), [Rock Golem](rock_golem) |
 | Coins | [Mine Spider](mine_spider), [Cave Troll](cave_troll), [Rock Golem](rock_golem) |
-| [Copper Ore](Mining) | [Mine Spider](mine_spider) |
-| [Iron Ore](Mining) | [Cave Troll](cave_troll), [Rock Golem](rock_golem) |
-| [Mithril Ore](Mining) | [Rock Golem](rock_golem) |
-| [Tin Ore](Mining) | [Mine Spider](mine_spider) |
+| [Copper Ore](Mining#copper_ore) | [Mine Spider](mine_spider) |
+| [Iron Ore](Mining#iron_ore) | [Cave Troll](cave_troll), [Rock Golem](rock_golem) |
+| [Mithril Ore](Mining#mithril_ore) | [Rock Golem](rock_golem) |
+| [Tin Ore](Mining#tin_ore) | [Mine Spider](mine_spider) |
 
 <table class="footer-links">
     <thead>
@@ -37,14 +37,14 @@ A vast cavern beneath the copper mines. Cave trolls and rock golems haunt the ru
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon'> <a href="king_black_dragon">King Black Dragon</a></div>
-<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
-<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord'> <a href="demon_lord">Demon Lord</a></div>
-<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King'> <a href="the_hollow_king">The Hollow King</a></div>
-<div class="footer-image-link"><img src='image_28.png' alt='Kraken'> <a href="kraken">Kraken</a></div>
-<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember'> <a href="balrog">Gothic Ember</a></div>
-<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian'> <a href="the_vault_guardian">The Vault Guardian</a></div>
-<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign'> <a href="void_sovereign">The Void Sovereign</a></div>
+            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon' width='20'> <a href="king_black_dragon">King Black Dragon</a></div>
+<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame' width='20'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
+<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord' width='20'> <a href="demon_lord">Demon Lord</a></div>
+<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King' width='20'> <a href="the_hollow_king">The Hollow King</a></div>
+<div class="footer-image-link"><img src='image_28.png' alt='Kraken' width='20'> <a href="kraken">Kraken</a></div>
+<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember' width='20'> <a href="balrog">Gothic Ember</a></div>
+<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian' width='20'> <a href="the_vault_guardian">The Vault Guardian</a></div>
+<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign' width='20'> <a href="void_sovereign">The Void Sovereign</a></div>
 <div class="footer-image-link">🗿 <a href="obsidian_colossus">Obsidian Colossus</a></div>
 <div class="footer-image-link">👁️ <a href="brood_empress">Brood Empress</a></div>
 <div class="footer-image-link">🌋 <a href="the_world_ender">The World Ender</a></div></td>

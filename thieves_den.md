@@ -26,12 +26,12 @@ Drops scale with your skill level within the expedition.
 
 | Level | Possible Drops |
 | --- | --- |
-| Level 1+ | 70% Coins, 30% Bread, 25% [Air Rune](Runecrafting) |
-| Level 5+ | 75% Coins, 8% Sapphire, 30% [Chaos Rune](Runecrafting) |
-| Level 10+ | 80% Coins, 12% Sapphire, 35% [Chaos Rune](Runecrafting), 5% Emerald |
-| Level 20+ | 80% Coins, 15% Sapphire, 8% Emerald, 40% [Chaos Rune](Runecrafting), 15% [Death Rune](Runecrafting) |
-| Level 30+ | 85% Coins, 12% Emerald, 40% [Chaos Rune](Runecrafting), 25% [Death Rune](Runecrafting), 5% Ruby |
-| Level 40+ | 85% Coins, 15% Emerald, 35% [Death Rune](Runecrafting), 8% Ruby |
+| Level 1+ | 70% Coins, 30% Bread, 25% [Air Rune](Runecrafting#air_rune) |
+| Level 5+ | 75% Coins, 8% Sapphire, 30% [Chaos Rune](Runecrafting#chaos_rune) |
+| Level 10+ | 80% Coins, 12% Sapphire, 35% [Chaos Rune](Runecrafting#chaos_rune), 5% Emerald |
+| Level 20+ | 80% Coins, 15% Sapphire, 8% Emerald, 40% [Chaos Rune](Runecrafting#chaos_rune), 15% [Death Rune](Runecrafting#death_rune) |
+| Level 30+ | 85% Coins, 12% Emerald, 40% [Chaos Rune](Runecrafting#chaos_rune), 25% [Death Rune](Runecrafting#death_rune), 5% Ruby |
+| Level 40+ | 85% Coins, 15% Emerald, 35% [Death Rune](Runecrafting#death_rune), 8% Ruby |
 
 ## Lore Notes
 

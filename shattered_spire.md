@@ -30,11 +30,11 @@ Drops scale with your skill level within the expedition.
 
 | Level | Possible Drops |
 | --- | --- |
-| Level 40+ | 55% [Chaos Rune](Runecrafting), 30% Ruby, 15% Diamond |
-| Level 50+ | 45% [Chaos Rune](Runecrafting), 35% Ruby, 20% Diamond |
-| Level 60+ | 30% [Chaos Rune](Runecrafting), 40% Ruby, 30% Diamond |
-| Level 70+ | 30% [Death Rune](Runecrafting), 35% Ruby, 35% Diamond |
-| Level 85+ | 25% [Death Rune](Runecrafting), 25% Ruby, 50% Diamond |
+| Level 40+ | 55% [Chaos Rune](Runecrafting#chaos_rune), 30% Ruby, 15% Diamond |
+| Level 50+ | 45% [Chaos Rune](Runecrafting#chaos_rune), 35% Ruby, 20% Diamond |
+| Level 60+ | 30% [Chaos Rune](Runecrafting#chaos_rune), 40% Ruby, 30% Diamond |
+| Level 70+ | 30% [Death Rune](Runecrafting#death_rune), 35% Ruby, 35% Diamond |
+| Level 85+ | 25% [Death Rune](Runecrafting#death_rune), 25% Ruby, 50% Diamond |
 
 ## Lore Notes
 

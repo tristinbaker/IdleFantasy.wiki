@@ -7,9 +7,9 @@ Quests are permanent objectives grouped by skill. Each chain must be completed i
 | Quest | Objective | Rewards |
 | --- | --- | --- |
 | Ancient Guardian Slayer I | Defeat 10 Ancient Guardians | 15,000 coins, 20,000 XP |
-| Ancient Guardian Slayer II | Defeat 20 Ancient Guardians | 30,000 coins, 40,000 XP, 1× [Dragon Scimitar](Equipment) |
+| Ancient Guardian Slayer II | Defeat 20 Ancient Guardians | 30,000 coins, 40,000 XP, 1× [Dragon Scimitar](Equipment#dragon_scimitar) |
 | Bandit Hunter I | Defeat 30 Bandits | 3,000 coins, 5,000 XP |
-| Bandit Hunter II | Defeat 60 Bandits | 6,000 coins, 10,000 XP, 1× [Mithril Sword](Equipment) |
+| Bandit Hunter II | Defeat 60 Bandits | 6,000 coins, 10,000 XP, 1× [Mithril Sword](Equipment#mithril_sword) |
 | Demon Slayer I | Defeat the Demon Lord | 75,000 coins, 75,000 XP |
 | Demon Slayer II | Defeat the Demon Lord 5 times | 150,000 coins, 150,000 XP |
 | Demon Slayer III | Defeat the Demon Lord 25 times | 400,000 coins, 500,000 XP, 10× Demon Horn |
@@ -29,31 +29,31 @@ Quests are permanent objectives grouped by skill. Each chain must be completed i
 | Dungeon Master IV | Complete the Infernal Stronghold 5 times | 150,000 coins, 150,000 XP |
 | Dungeon Master V | Complete the Ancient Temple 5 times | 200,000 coins, 200,000 XP |
 | Fire Giant Slayer I | Defeat 15 Fire Giants | 8,000 coins, 12,000 XP |
-| Fire Giant Slayer II | Defeat 30 Fire Giants | 16,000 coins, 24,000 XP, 1× [Runite Scimitar](Equipment) |
+| Fire Giant Slayer II | Defeat 30 Fire Giants | 16,000 coins, 24,000 XP, 1× [Runite Scimitar](Equipment#runite_scimitar) |
 | Goblin Slayer I | Defeat 50 Goblins | 1,500 coins, 2,500 XP |
-| Goblin Slayer II | Defeat 100 Goblins | 3,000 coins, 5,000 XP, 1× [Steel Sword](Equipment) |
+| Goblin Slayer II | Defeat 100 Goblins | 3,000 coins, 5,000 XP, 1× [Steel Sword](Equipment#steel_sword) |
 | Gothic Ember Bane I | Defeat the Gothic Ember | 150,000 coins, 150,000 XP |
 | Gothic Ember Bane II | Defeat the Gothic Ember 5 times | 300,000 coins, 400,000 XP |
 | Gothic Ember Bane III | Defeat the Gothic Ember 25 times | 750,000 coins, 1,000,000 XP |
 | Gothic Ember Bane IV | Defeat the Gothic Ember 50 times | 1,500,000 coins, 1,500,000 XP |
 | Hellhound Slayer I | Defeat 25 Hellhounds | 5,000 coins, 8,000 XP |
-| Hellhound Slayer II | Defeat 50 Hellhounds | 10,000 coins, 15,000 XP, 1× [Adamantite Scimitar](Equipment) |
+| Hellhound Slayer II | Defeat 50 Hellhounds | 10,000 coins, 15,000 XP, 1× [Adamantite Scimitar](Equipment#adamantite_scimitar) |
 | Iron Stomach I | Complete the Spider Den without using food | 5,000 coins, 8,000 XP |
 | Iron Stomach II | Complete the Undead Crypt without using food | 12,000 coins, 18,000 XP |
 | Iron Stomach III | Complete the Orc Stronghold without using food | 25,000 coins, 35,000 XP |
-| Iron Stomach IV | Complete the Dragon's Lair without using food | 50,000 coins, 75,000 XP, 5× [Dragon Bone](Prayer) |
-| Iron Stomach V | Complete the Infernal Stronghold without using food | 100,000 coins, 150,000 XP, 10× [Dragon Bone](Prayer) |
-| Iron Stomach VI | Complete the Ancient Temple without using food | 150,000 coins, 200,000 XP, 250× [Death Rune](Runecrafting) |
+| Iron Stomach IV | Complete the Dragon's Lair without using food | 50,000 coins, 75,000 XP, 5× [Dragon Bone](Prayer#dragon_bone) |
+| Iron Stomach V | Complete the Infernal Stronghold without using food | 100,000 coins, 150,000 XP, 10× [Dragon Bone](Prayer#dragon_bone) |
+| Iron Stomach VI | Complete the Ancient Temple without using food | 150,000 coins, 200,000 XP, 250× [Death Rune](Runecrafting#death_rune) |
 | King Black Dragon Slayer I | Defeat the King Black Dragon | 50,000 coins, 50,000 XP |
 | King Black Dragon Slayer II | Defeat the King Black Dragon 5 times | 100,000 coins, 100,000 XP |
-| King Black Dragon Slayer III | Defeat the King Black Dragon 25 times | 250,000 coins, 300,000 XP, 25× [Dragon Bone](Prayer) |
-| King Black Dragon Slayer IV | Defeat the King Black Dragon 50 times | 500,000 coins, 500,000 XP, 50× [Dragon Bone](Prayer) |
+| King Black Dragon Slayer III | Defeat the King Black Dragon 25 times | 250,000 coins, 300,000 XP, 25× [Dragon Bone](Prayer#dragon_bone) |
+| King Black Dragon Slayer IV | Defeat the King Black Dragon 50 times | 500,000 coins, 500,000 XP, 50× [Dragon Bone](Prayer#dragon_bone) |
 | Kraken Killer I | Defeat the Kraken | 100,000 coins, 100,000 XP |
 | Kraken Killer II | Defeat the Kraken 5 times | 200,000 coins, 200,000 XP |
 | Kraken Killer III | Defeat the Kraken 25 times | 500,000 coins, 750,000 XP |
 | Kraken Killer IV | Defeat the Kraken 50 times | 1,000,000 coins, 1,000,000 XP |
 | Lich Slayer I | Defeat 10 Liches | 15,000 coins, 20,000 XP |
-| Lich Slayer II | Defeat 20 Liches | 30,000 coins, 40,000 XP, 500× [Death Rune](Runecrafting) |
+| Lich Slayer II | Defeat 20 Liches | 30,000 coins, 40,000 XP, 500× [Death Rune](Runecrafting#death_rune) |
 | Mage Master I | Complete the Goblin Cave using only magic | 3,000 coins, 5,000 XP |
 | Mage Master II | Complete the Bandit Camp using only magic | 8,000 coins, 12,000 XP |
 | Mage Master III | Complete the Fortress Ruins using only magic | 18,000 coins, 25,000 XP |
@@ -77,20 +77,20 @@ Quests are permanent objectives grouped by skill. Each chain must be completed i
 | Monster Hunter XI | Defeat 5100 enemies | 1,024,000 coins, 2,560,000 XP |
 | Monster Hunter XII | Defeat 7650 enemies | 2,048,000 coins, 5,120,000 XP |
 | Orc Slayer I | Defeat 25 Orc Warriors | 5,000 coins, 8,000 XP |
-| Orc Slayer II | Defeat 50 Orc Warriors | 10,000 coins, 15,000 XP, 1× [Adamantite Sword](Equipment) |
+| Orc Slayer II | Defeat 50 Orc Warriors | 10,000 coins, 15,000 XP, 1× [Adamantite Sword](Equipment#adamantite_sword) |
 | Ranger Elite I | Complete the Goblin Cave using only ranged | 3,000 coins, 5,000 XP |
 | Ranger Elite II | Complete the Bandit Camp using only ranged | 8,000 coins, 12,000 XP |
 | Ranger Elite III | Complete the Fortress Ruins using only ranged | 18,000 coins, 25,000 XP |
 | Ranger Elite IV | Complete the Orc Stronghold using only ranged | 35,000 coins, 50,000 XP |
 | Ranger Elite V | Complete the Dragon's Lair using only ranged | 75,000 coins, 100,000 XP |
 | Skeleton Slayer I | Defeat 35 Skeletons | 2,000 coins, 3,500 XP |
-| Skeleton Slayer II | Defeat 70 Skeletons | 4,000 coins, 7,000 XP, 1× [Steel Scimitar](Equipment) |
+| Skeleton Slayer II | Defeat 70 Skeletons | 4,000 coins, 7,000 XP, 1× [Steel Scimitar](Equipment#steel_scimitar) |
 | Sovereign Slayer I | Defeat the Void Sovereign | 250,000 coins, 250,000 XP |
 | Sovereign Slayer II | Defeat the Void Sovereign 5 times | 600,000 coins, 800,000 XP |
 | Sovereign Slayer III | Defeat the Void Sovereign 25 times | 1,500,000 coins, 2,000,000 XP |
 | Sovereign Slayer IV | Defeat the Void Sovereign 50 times | 3,000,000 coins, 3,000,000 XP |
 | Spider Slayer I | Defeat 40 Giant Spiders | 1,200 coins, 2,000 XP |
-| Spider Slayer II | Defeat 80 Giant Spiders | 2,500 coins, 4,000 XP, 1× [Iron Scimitar](Equipment) |
+| Spider Slayer II | Defeat 80 Giant Spiders | 2,500 coins, 4,000 XP, 1× [Iron Scimitar](Equipment#iron_scimitar) |
 | Treasure Hunter I | Collect 20 Spider Silk from combat | 2,000 coins, 3,000 XP |
 | Treasure Hunter II | Collect 10 Goblin Mail from combat | 3,000 coins, 5,000 XP |
 | Treasure Hunter III | Collect 5 Demon Horns from combat | 5,000 coins, 8,000 XP |
@@ -98,9 +98,9 @@ Quests are permanent objectives grouped by skill. Each chain must be completed i
 | Treasure Hunter V | Collect 10 Hellhound Fangs from combat | 15,000 coins, 20,000 XP |
 | Treasure Hunter VI | Collect 15 Troll Bones from combat | 20,000 coins, 30,000 XP |
 | Troll Slayer I | Defeat 20 Mountain Trolls | 6,000 coins, 10,000 XP |
-| Troll Slayer II | Defeat 40 Mountain Trolls | 12,000 coins, 20,000 XP, 1× [Adamantite Warhammer](Equipment) |
+| Troll Slayer II | Defeat 40 Mountain Trolls | 12,000 coins, 20,000 XP, 1× [Adamantite Warhammer](Equipment#adamantite_warhammer) |
 | Zombie Slayer I | Defeat 35 Zombies | 2,000 coins, 3,500 XP |
-| Zombie Slayer II | Defeat 70 Zombies | 4,000 coins, 7,000 XP, 1× [Steel Battleaxe](Equipment) |
+| Zombie Slayer II | Defeat 70 Zombies | 4,000 coins, 7,000 XP, 1× [Steel Battleaxe](Equipment#steel_battleaxe) |
 
 ## Construction
 
@@ -150,11 +150,11 @@ Quests are permanent objectives grouped by skill. Each chain must be completed i
 
 | Quest | Objective | Rewards |
 | --- | --- | --- |
-| Firemaking I | Burn 500 Logs | 1,000 coins, 2,000 XP, 100× [Oak Logs](Woodcutting) |
-| Firemaking II | Burn 750 Oak Logs | 2,000 coins, 5,000 XP, 100× [Willow Logs](Woodcutting) |
-| Firemaking III | Burn 1100 Willow Logs | 4,000 coins, 10,000 XP, 100× [Maple Logs](Woodcutting) |
-| Firemaking IV | Burn 1650 Maple Logs | 8,000 coins, 20,000 XP, 100× [Yew Logs](Woodcutting) |
-| Firemaking V | Burn 2450 Yew Logs | 16,000 coins, 40,000 XP, 100× [Magic Logs](Woodcutting) |
+| Firemaking I | Burn 500 Logs | 1,000 coins, 2,000 XP, 100× [Oak Logs](Woodcutting#oak_logs) |
+| Firemaking II | Burn 750 Oak Logs | 2,000 coins, 5,000 XP, 100× [Willow Logs](Woodcutting#willow_logs) |
+| Firemaking III | Burn 1100 Willow Logs | 4,000 coins, 10,000 XP, 100× [Maple Logs](Woodcutting#maple_logs) |
+| Firemaking IV | Burn 1650 Maple Logs | 8,000 coins, 20,000 XP, 100× [Yew Logs](Woodcutting#yew_logs) |
+| Firemaking V | Burn 2450 Yew Logs | 16,000 coins, 40,000 XP, 100× [Magic Logs](Woodcutting#magic_logs) |
 | Firemaking VI | Burn 3650 Magic Logs | 32,000 coins, 80,000 XP |
 
 ## Fishing
@@ -172,11 +172,11 @@ Quests are permanent objectives grouped by skill. Each chain must be completed i
 
 | Quest | Objective | Rewards |
 | --- | --- | --- |
-| Fletching I | Fletch 500 Bronze Arrows | 1,000 coins, 2,000 XP, 100× [Iron Arrows](Fletching) |
-| Fletching II | Fletch 750 Iron Arrows | 2,000 coins, 5,000 XP, 100× [Steel Arrows](Fletching) |
-| Fletching III | Fletch 1100 Steel Arrows | 4,000 coins, 10,000 XP, 100× [Mithril Arrows](Fletching) |
-| Fletching IV | Fletch 1650 Mithril Arrows | 8,000 coins, 20,000 XP, 100× [Adamantite Arrows](Fletching) |
-| Fletching V | Fletch 2450 Adamantite Arrows | 16,000 coins, 40,000 XP, 100× [Runite Arrows](Fletching) |
+| Fletching I | Fletch 500 Bronze Arrows | 1,000 coins, 2,000 XP, 100× [Iron Arrows](Fletching#iron_arrows) |
+| Fletching II | Fletch 750 Iron Arrows | 2,000 coins, 5,000 XP, 100× [Steel Arrows](Fletching#steel_arrows) |
+| Fletching III | Fletch 1100 Steel Arrows | 4,000 coins, 10,000 XP, 100× [Mithril Arrows](Fletching#mithril_arrows) |
+| Fletching IV | Fletch 1650 Mithril Arrows | 8,000 coins, 20,000 XP, 100× [Adamantite Arrows](Fletching#adamantite_arrows) |
+| Fletching V | Fletch 2450 Adamantite Arrows | 16,000 coins, 40,000 XP, 100× [Runite Arrows](Fletching#runite_arrows) |
 | Fletching VI | Fletch 3650 Runite Arrows | 32,000 coins, 80,000 XP |
 
 ## Herblore
@@ -194,11 +194,11 @@ Quests are permanent objectives grouped by skill. Each chain must be completed i
 
 | Quest | Objective | Rewards |
 | --- | --- | --- |
-| Mining I | Mine 500 Copper Ore | 1,000 coins, 2,000 XP, 100× [Iron Ore](Mining) |
-| Mining II | Mine 750 Iron Ore | 2,000 coins, 5,000 XP, 100× [Coal](Mining) |
-| Mining III | Mine 1100 Coal | 4,000 coins, 10,000 XP, 100× [Mithril Ore](Mining) |
-| Mining IV | Mine 1650 Mithril Ore | 8,000 coins, 20,000 XP, 100× [Adamantite Ore](Mining) |
-| Mining V | Mine 2450 Adamantite Ore | 16,000 coins, 40,000 XP, 100× [Runite Ore](Mining) |
+| Mining I | Mine 500 Copper Ore | 1,000 coins, 2,000 XP, 100× [Iron Ore](Mining#iron_ore) |
+| Mining II | Mine 750 Iron Ore | 2,000 coins, 5,000 XP, 100× [Coal](Mining#coal) |
+| Mining III | Mine 1100 Coal | 4,000 coins, 10,000 XP, 100× [Mithril Ore](Mining#mithril_ore) |
+| Mining IV | Mine 1650 Mithril Ore | 8,000 coins, 20,000 XP, 100× [Adamantite Ore](Mining#adamantite_ore) |
+| Mining V | Mine 2450 Adamantite Ore | 16,000 coins, 40,000 XP, 100× [Runite Ore](Mining#runite_ore) |
 | Mining VI | Mine 3650 Runite Ore | 32,000 coins, 80,000 XP |
 
 ## Prayer
@@ -216,11 +216,11 @@ Quests are permanent objectives grouped by skill. Each chain must be completed i
 
 | Quest | Objective | Rewards |
 | --- | --- | --- |
-| Runecrafting I | Craft 500 Air Runes | 1,000 coins, 2,000 XP, 100× [Water Rune](Runecrafting) |
-| Runecrafting II | Craft 750 Water Runes | 2,000 coins, 5,000 XP, 100× [Earth Rune](Runecrafting) |
-| Runecrafting III | Craft 1100 Earth Runes | 4,000 coins, 10,000 XP, 100× [Fire Rune](Runecrafting) |
-| Runecrafting IV | Craft 1650 Fire Runes | 8,000 coins, 20,000 XP, 100× [Mind Rune](Runecrafting) |
-| Runecrafting V | Craft 2450 Mind Runes | 16,000 coins, 40,000 XP, 100× [Chaos Rune](Runecrafting) |
+| Runecrafting I | Craft 500 Air Runes | 1,000 coins, 2,000 XP, 100× [Water Rune](Runecrafting#water_rune) |
+| Runecrafting II | Craft 750 Water Runes | 2,000 coins, 5,000 XP, 100× [Earth Rune](Runecrafting#earth_rune) |
+| Runecrafting III | Craft 1100 Earth Runes | 4,000 coins, 10,000 XP, 100× [Fire Rune](Runecrafting#fire_rune) |
+| Runecrafting IV | Craft 1650 Fire Runes | 8,000 coins, 20,000 XP, 100× [Mind Rune](Runecrafting#mind_rune) |
+| Runecrafting V | Craft 2450 Mind Runes | 16,000 coins, 40,000 XP, 100× [Chaos Rune](Runecrafting#chaos_rune) |
 | Runecrafting VI | Craft 3650 Chaos Runes | 32,000 coins, 80,000 XP |
 
 ## Slayer
@@ -238,11 +238,11 @@ Quests are permanent objectives grouped by skill. Each chain must be completed i
 
 | Quest | Objective | Rewards |
 | --- | --- | --- |
-| Smithing I | Smelt 500 Bronze Bars | 1,000 coins, 2,000 XP, 100× [Iron Bar](Smithing) |
-| Smithing II | Smelt 750 Iron Bars | 2,000 coins, 5,000 XP, 100× [Steel Bar](Smithing) |
-| Smithing III | Smelt 1100 Steel Bars | 4,000 coins, 10,000 XP, 100× [Mithril Bar](Smithing) |
-| Smithing IV | Smelt 1650 Mithril Bars | 8,000 coins, 20,000 XP, 100× [Adamantite Bar](Smithing) |
-| Smithing V | Smelt 2450 Adamantite Bars | 16,000 coins, 40,000 XP, 100× [Runite Bar](Smithing) |
+| Smithing I | Smelt 500 Bronze Bars | 1,000 coins, 2,000 XP, 100× [Iron Bar](Smithing#iron_bar) |
+| Smithing II | Smelt 750 Iron Bars | 2,000 coins, 5,000 XP, 100× [Steel Bar](Smithing#steel_bar) |
+| Smithing III | Smelt 1100 Steel Bars | 4,000 coins, 10,000 XP, 100× [Mithril Bar](Smithing#mithril_bar) |
+| Smithing IV | Smelt 1650 Mithril Bars | 8,000 coins, 20,000 XP, 100× [Adamantite Bar](Smithing#adamantite_bar) |
+| Smithing V | Smelt 2450 Adamantite Bars | 16,000 coins, 40,000 XP, 100× [Runite Bar](Smithing#runite_bar) |
 | Smithing VI | Smelt 3650 Runite Bars | 32,000 coins, 80,000 XP |
 
 ## Thieving
@@ -259,9 +259,9 @@ Quests are permanent objectives grouped by skill. Each chain must be completed i
 
 | Quest | Objective | Rewards |
 | --- | --- | --- |
-| Woodcutting I | Cut 500 Logs | 1,000 coins, 2,000 XP, 100× [Oak Logs](Woodcutting) |
-| Woodcutting II | Cut 750 Oak Logs | 2,000 coins, 5,000 XP, 100× [Willow Logs](Woodcutting) |
-| Woodcutting III | Cut 1100 Willow Logs | 4,000 coins, 10,000 XP, 100× [Maple Logs](Woodcutting) |
-| Woodcutting IV | Cut 1650 Maple Logs | 8,000 coins, 20,000 XP, 100× [Yew Logs](Woodcutting) |
-| Woodcutting V | Cut 2450 Yew Logs | 16,000 coins, 40,000 XP, 100× [Magic Logs](Woodcutting) |
+| Woodcutting I | Cut 500 Logs | 1,000 coins, 2,000 XP, 100× [Oak Logs](Woodcutting#oak_logs) |
+| Woodcutting II | Cut 750 Oak Logs | 2,000 coins, 5,000 XP, 100× [Willow Logs](Woodcutting#willow_logs) |
+| Woodcutting III | Cut 1100 Willow Logs | 4,000 coins, 10,000 XP, 100× [Maple Logs](Woodcutting#maple_logs) |
+| Woodcutting IV | Cut 1650 Maple Logs | 8,000 coins, 20,000 XP, 100× [Yew Logs](Woodcutting#yew_logs) |
+| Woodcutting V | Cut 2450 Yew Logs | 16,000 coins, 40,000 XP, 100× [Magic Logs](Woodcutting#magic_logs) |
 | Woodcutting VI | Cut 3650 Magic Logs | 32,000 coins, 80,000 XP |

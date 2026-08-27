@@ -18,15 +18,15 @@ The deepest point in the known world, ruled by void lords since the dawn of time
 
 | Loot | Dropped By |
 | --- | --- |
-| [Adamantite Platebody](Equipment) | [Eternal Sentinel](eternal_sentinel) |
-| [Amulet Of Fury](Equipment) | [Void Archon](void_archon) |
-| [Blood Rune](Runecrafting) | [Abyssal Lord](abyssal_lord), [Void Archon](void_archon), [Abyssal Guardian](abyssal_guardian), [Elder Lich](elder_lich) |
-| [Chaos Rune](Runecrafting) | [Void Archon](void_archon) |
+| [Adamantite Platebody](Equipment#adamantite_platebody) | [Eternal Sentinel](eternal_sentinel) |
+| [Amulet Of Fury](Equipment#amulet_of_fury) | [Void Archon](void_archon) |
+| [Blood Rune](Runecrafting#blood_rune) | [Abyssal Lord](abyssal_lord), [Void Archon](void_archon), [Abyssal Guardian](abyssal_guardian), [Elder Lich](elder_lich) |
+| [Chaos Rune](Runecrafting#chaos_rune) | [Void Archon](void_archon) |
 | Coins | [Abyssal Lord](abyssal_lord), [Eternal Sentinel](eternal_sentinel), [Void Archon](void_archon), [Abyssal Guardian](abyssal_guardian), [Elder Lich](elder_lich) |
-| [Death Rune](Runecrafting) | [Abyssal Lord](abyssal_lord), [Void Archon](void_archon), [Abyssal Guardian](abyssal_guardian), [Elder Lich](elder_lich) |
+| [Death Rune](Runecrafting#death_rune) | [Abyssal Lord](abyssal_lord), [Void Archon](void_archon), [Abyssal Guardian](abyssal_guardian), [Elder Lich](elder_lich) |
 | Diamond | [Abyssal Lord](abyssal_lord), [Eternal Sentinel](eternal_sentinel), [Abyssal Guardian](abyssal_guardian), [Elder Lich](elder_lich) |
-| [Dragon Bone](Prayer) | [Abyssal Guardian](abyssal_guardian), [Elder Lich](elder_lich) |
-| [Runite Ore](Mining) | [Abyssal Lord](abyssal_lord), [Eternal Sentinel](eternal_sentinel) |
+| [Dragon Bone](Prayer#dragon_bone) | [Abyssal Guardian](abyssal_guardian), [Elder Lich](elder_lich) |
+| [Runite Ore](Mining#runite_ore) | [Abyssal Lord](abyssal_lord), [Eternal Sentinel](eternal_sentinel) |
 
 <table class="footer-links">
     <thead>
@@ -41,14 +41,14 @@ The deepest point in the known world, ruled by void lords since the dawn of time
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon'> <a href="king_black_dragon">King Black Dragon</a></div>
-<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
-<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord'> <a href="demon_lord">Demon Lord</a></div>
-<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King'> <a href="the_hollow_king">The Hollow King</a></div>
-<div class="footer-image-link"><img src='image_28.png' alt='Kraken'> <a href="kraken">Kraken</a></div>
-<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember'> <a href="balrog">Gothic Ember</a></div>
-<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian'> <a href="the_vault_guardian">The Vault Guardian</a></div>
-<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign'> <a href="void_sovereign">The Void Sovereign</a></div>
+            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon' width='20'> <a href="king_black_dragon">King Black Dragon</a></div>
+<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame' width='20'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
+<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord' width='20'> <a href="demon_lord">Demon Lord</a></div>
+<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King' width='20'> <a href="the_hollow_king">The Hollow King</a></div>
+<div class="footer-image-link"><img src='image_28.png' alt='Kraken' width='20'> <a href="kraken">Kraken</a></div>
+<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember' width='20'> <a href="balrog">Gothic Ember</a></div>
+<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian' width='20'> <a href="the_vault_guardian">The Vault Guardian</a></div>
+<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign' width='20'> <a href="void_sovereign">The Void Sovereign</a></div>
 <div class="footer-image-link">🗿 <a href="obsidian_colossus">Obsidian Colossus</a></div>
 <div class="footer-image-link">👁️ <a href="brood_empress">Brood Empress</a></div>
 <div class="footer-image-link">🌋 <a href="the_world_ender">The World Ender</a></div></td>

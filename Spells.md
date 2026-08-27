@@ -4,38 +4,38 @@ Equip a magic weapon and select a spell before entering a dungeon or boss fight.
 
 | Spell | Magic Level | Rune | Runes / Cast | Max Hit |
 | --- | --- | --- | --- | --- |
-| Wind Strike | 1 | [Air Rune](Runecrafting) | 1 | 3 |
-| Water Strike | 5 | [Water Rune](Runecrafting) | 1 | 4 |
-| Wind Bolt | 10 | [Air Rune](Runecrafting) | 2 | 6 |
-| Earth Strike | 10 | [Earth Rune](Runecrafting) | 1 | 4 |
-| Water Bolt | 15 | [Water Rune](Runecrafting) | 2 | 7 |
-| Fire Strike | 15 | [Fire Rune](Runecrafting) | 1 | 5 |
-| Wind Blast | 20 | [Air Rune](Runecrafting) | 3 | 10 |
-| Earth Bolt | 20 | [Earth Rune](Runecrafting) | 2 | 8 |
-| Water Blast | 25 | [Water Rune](Runecrafting) | 3 | 11 |
-| Fire Bolt | 25 | [Fire Rune](Runecrafting) | 2 | 9 |
-| Mind Strike | 25 | [Mind Rune](Runecrafting) | 1 | 6 |
-| Wind Wave | 30 | [Air Rune](Runecrafting) | 4 | 16 |
-| Earth Blast | 30 | [Earth Rune](Runecrafting) | 3 | 13 |
-| Water Wave | 35 | [Water Rune](Runecrafting) | 4 | 17 |
-| Fire Blast | 35 | [Fire Rune](Runecrafting) | 3 | 15 |
-| Mind Bolt | 35 | [Mind Rune](Runecrafting) | 2 | 11 |
-| Chaos Strike | 35 | [Chaos Rune](Runecrafting) | 1 | 7 |
-| Earth Wave | 40 | [Earth Rune](Runecrafting) | 4 | 20 |
-| Fire Wave | 45 | [Fire Rune](Runecrafting) | 4 | 23 |
-| Mind Blast | 45 | [Mind Rune](Runecrafting) | 3 | 18 |
-| Chaos Bolt | 45 | [Chaos Rune](Runecrafting) | 2 | 13 |
-| Death Strike | 50 | [Death Rune](Runecrafting) | 1 | 8 |
-| Mind Wave | 55 | [Mind Rune](Runecrafting) | 4 | 27 |
-| Chaos Blast | 55 | [Chaos Rune](Runecrafting) | 3 | 21 |
-| Death Bolt | 60 | [Death Rune](Runecrafting) | 2 | 15 |
-| Chaos Wave | 65 | [Chaos Rune](Runecrafting) | 4 | 32 |
-| Blood Strike | 65 | [Blood Rune](Runecrafting) | 1 | 9 |
-| Death Blast | 70 | [Death Rune](Runecrafting) | 3 | 25 |
-| Blood Bolt | 75 | [Blood Rune](Runecrafting) | 2 | 17 |
-| Death Wave | 80 | [Death Rune](Runecrafting) | 4 | 38 |
-| Blood Blast | 85 | [Blood Rune](Runecrafting) | 3 | 28 |
-| Blood Wave | 95 | [Blood Rune](Runecrafting) | 4 | 44 |
+| Wind Strike | 1 | [Air Rune](Runecrafting#air_rune) | 1 | 3 |
+| Water Strike | 5 | [Water Rune](Runecrafting#water_rune) | 1 | 4 |
+| Wind Bolt | 10 | [Air Rune](Runecrafting#air_rune) | 2 | 6 |
+| Earth Strike | 10 | [Earth Rune](Runecrafting#earth_rune) | 1 | 4 |
+| Water Bolt | 15 | [Water Rune](Runecrafting#water_rune) | 2 | 7 |
+| Fire Strike | 15 | [Fire Rune](Runecrafting#fire_rune) | 1 | 5 |
+| Wind Blast | 20 | [Air Rune](Runecrafting#air_rune) | 3 | 10 |
+| Earth Bolt | 20 | [Earth Rune](Runecrafting#earth_rune) | 2 | 8 |
+| Water Blast | 25 | [Water Rune](Runecrafting#water_rune) | 3 | 11 |
+| Fire Bolt | 25 | [Fire Rune](Runecrafting#fire_rune) | 2 | 9 |
+| Mind Strike | 25 | [Mind Rune](Runecrafting#mind_rune) | 1 | 6 |
+| Wind Wave | 30 | [Air Rune](Runecrafting#air_rune) | 4 | 16 |
+| Earth Blast | 30 | [Earth Rune](Runecrafting#earth_rune) | 3 | 13 |
+| Water Wave | 35 | [Water Rune](Runecrafting#water_rune) | 4 | 17 |
+| Fire Blast | 35 | [Fire Rune](Runecrafting#fire_rune) | 3 | 15 |
+| Mind Bolt | 35 | [Mind Rune](Runecrafting#mind_rune) | 2 | 11 |
+| Chaos Strike | 35 | [Chaos Rune](Runecrafting#chaos_rune) | 1 | 7 |
+| Earth Wave | 40 | [Earth Rune](Runecrafting#earth_rune) | 4 | 20 |
+| Fire Wave | 45 | [Fire Rune](Runecrafting#fire_rune) | 4 | 23 |
+| Mind Blast | 45 | [Mind Rune](Runecrafting#mind_rune) | 3 | 18 |
+| Chaos Bolt | 45 | [Chaos Rune](Runecrafting#chaos_rune) | 2 | 13 |
+| Death Strike | 50 | [Death Rune](Runecrafting#death_rune) | 1 | 8 |
+| Mind Wave | 55 | [Mind Rune](Runecrafting#mind_rune) | 4 | 27 |
+| Chaos Blast | 55 | [Chaos Rune](Runecrafting#chaos_rune) | 3 | 21 |
+| Death Bolt | 60 | [Death Rune](Runecrafting#death_rune) | 2 | 15 |
+| Chaos Wave | 65 | [Chaos Rune](Runecrafting#chaos_rune) | 4 | 32 |
+| Blood Strike | 65 | [Blood Rune](Runecrafting#blood_rune) | 1 | 9 |
+| Death Blast | 70 | [Death Rune](Runecrafting#death_rune) | 3 | 25 |
+| Blood Bolt | 75 | [Blood Rune](Runecrafting#blood_rune) | 2 | 17 |
+| Death Wave | 80 | [Death Rune](Runecrafting#death_rune) | 4 | 38 |
+| Blood Blast | 85 | [Blood Rune](Runecrafting#blood_rune) | 3 | 28 |
+| Blood Wave | 95 | [Blood Rune](Runecrafting#blood_rune) | 4 | 44 |
 
 > Some staves provide **infinite runes** of a specific type, removing the rune cost for that spell.
 
@@ -52,14 +52,14 @@ Equip a magic weapon and select a spell before entering a dungeon or boss fight.
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
-            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon'> <a href="king_black_dragon">King Black Dragon</a></div>
-<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
-<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord'> <a href="demon_lord">Demon Lord</a></div>
-<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King'> <a href="the_hollow_king">The Hollow King</a></div>
-<div class="footer-image-link"><img src='image_28.png' alt='Kraken'> <a href="kraken">Kraken</a></div>
-<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember'> <a href="balrog">Gothic Ember</a></div>
-<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian'> <a href="the_vault_guardian">The Vault Guardian</a></div>
-<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign'> <a href="void_sovereign">The Void Sovereign</a></div>
+            <td><div class="footer-image-link"><img src='image_24.png' alt='King Black Dragon' width='20'> <a href="king_black_dragon">King Black Dragon</a></div>
+<div class="footer-image-link"><img src='image_25.png' alt='Sol Invictus, the Sundered Flame' width='20'> <a href="sol_invictus">Sol Invictus, the Sundered Flame</a></div>
+<div class="footer-image-link"><img src='image_26.png' alt='Demon Lord' width='20'> <a href="demon_lord">Demon Lord</a></div>
+<div class="footer-image-link"><img src='image_27.png' alt='The Hollow King' width='20'> <a href="the_hollow_king">The Hollow King</a></div>
+<div class="footer-image-link"><img src='image_28.png' alt='Kraken' width='20'> <a href="kraken">Kraken</a></div>
+<div class="footer-image-link"><img src='image_29.png' alt='Gothic Ember' width='20'> <a href="balrog">Gothic Ember</a></div>
+<div class="footer-image-link"><img src='image_30.png' alt='The Vault Guardian' width='20'> <a href="the_vault_guardian">The Vault Guardian</a></div>
+<div class="footer-image-link"><img src='image_31.png' alt='The Void Sovereign' width='20'> <a href="void_sovereign">The Void Sovereign</a></div>
 <div class="footer-image-link">🗿 <a href="obsidian_colossus">Obsidian Colossus</a></div>
 <div class="footer-image-link">👁️ <a href="brood_empress">Brood Empress</a></div>
 <div class="footer-image-link">🌋 <a href="the_world_ender">The World Ender</a></div></td>

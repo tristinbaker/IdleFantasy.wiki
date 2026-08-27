@@ -4,13 +4,13 @@ Chop trees to gather logs used in Fletching and Firemaking.
 
 | Tree | Level Required | XP / Log | Log |
 | --- | --- | --- | --- |
-| Tree | 1 | 25 | Log |
-| Oak Tree | 15 | 38 | Oak Log |
-| Willow Tree | 30 | 68 | Willow Log |
-| Maple Tree | 45 | 100 | Maple Log |
-| Yew Tree | 60 | 175 | Yew Log |
-| Magic Tree | 75 | 250 | Magic Log |
-| Redwood Tree | 90 | 380 | Redwood Log |
+| Tree | 1 | 25 | Logs |
+| Oak Tree | 15 | 38 | Oak Logs |
+| Willow Tree | 30 | 68 | Willow Logs |
+| Maple Tree | 45 | 100 | Maple Logs |
+| Yew Tree | 60 | 175 | Yew Logs |
+| Magic Tree | 75 | 250 | Magic Logs |
+| Redwood Tree | 90 | 380 | Redwood Logs |
 
 ## Axes
 
