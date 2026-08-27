@@ -19,12 +19,12 @@ Idle Fantasy has 23 skills split across four categories: gathering, crafting, su
 | <img src='image_11.png' alt='' class='text'> [Runecrafting](Runecrafting) | Crafting | Craft magical runes from rune essence for use in spellcasting. |
 | <img src='image_12.png' alt='' class='text'> [Herblore](Herblore) | Crafting | Brew potions from farming herbs and dungeon reagents to boost your combat stats. |
 | <img src='image_13.png' alt='' class='text'> [Construction](Construction) | Crafting | Build furniture using planks and nails to gain XP. Higher Construction levels let you upgrade the town's buildings for permanent bonuses. |
-| <img src='image_18.png' alt='' class='text'> Attack | Combat | Improves your melee accuracy, increasing your chance to hit. |
-| <img src='image_19.png' alt='' class='text'> Strength | Combat | Increases your maximum melee damage per hit. |
-| <img src='image_20.png' alt='' class='text'> Defense | Combat | Reduces the damage you take from enemy attacks. |
-| <img src='image_21.png' alt='' class='text'> Ranged | Combat | Attack enemies from a safe distance using a bow and arrows. |
-| <img src='image_22.png' alt='' class='text'> Magic | Combat | Cast powerful spells using runes. Higher levels unlock stronger spells. |
-| <img src='image_23.png' alt='' class='text'> Hitpoints | Combat | Your total health. Higher levels let you survive longer in combat. |
+| <img src='image_26.png' alt='' class='text'> Attack | Combat | Improves your melee accuracy, increasing your chance to hit. |
+| <img src='image_27.png' alt='' class='text'> Strength | Combat | Increases your maximum melee damage per hit. |
+| <img src='image_28.png' alt='' class='text'> Defense | Combat | Reduces the damage you take from enemy attacks. |
+| <img src='image_29.png' alt='' class='text'> Ranged | Combat | Attack enemies from a safe distance using a bow and arrows. |
+| <img src='image_30.png' alt='' class='text'> Magic | Combat | Cast powerful spells using runes. Higher levels unlock stronger spells. |
+| <img src='image_31.png' alt='' class='text'> Hitpoints | Combat | Your total health. Higher levels let you survive longer in combat. |
 | <img src='image_14.png' alt='' class='text'> [Prayer](Prayer) | Support | Bury bones dropped from combat to earn Prayer XP. Higher levels unlock stronger Church blessings. |
 | <img src='image_17.png' alt='' class='text'> [Slayer](Slayer) | Combat | Receive tasks from the Slayer Master in Town. |
 
