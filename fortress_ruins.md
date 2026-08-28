@@ -23,10 +23,13 @@ The crumbling remains of an ancient castle, now guarded by knights and soldiers.
 | [Giant Bones](Prayer#giant_bones) | [Knight](knight) |
 | [Iron Ore](Mining#iron_ore) | [Guard](guard) |
 | [Magic Bean](Farming#magic_bean) | [Dark Wizard](dark_wizard) |
+| [Mithril Med Helmet](Equipment#mithril_med_helmet) | [Knight](knight) |
 | [Mithril Ore](Mining#mithril_ore) | [Knight](knight) |
 | [Mithril Sword](Equipment#mithril_sword) | [Knight](knight) |
+| [Steel Med Helmet](Equipment#steel_med_helmet) | [Guard](guard) |
 | [Steel Platebody](Equipment#steel_platebody) | [Knight](knight) |
 | [Steel Scimitar](Equipment#steel_scimitar) | [Guard](guard) |
+| [Steel Square Shield](Equipment#steel_square_shield) | [Guard](guard) |
 
 <table class="footer-links">
     <thead>

@@ -49,6 +49,8 @@ When you defeat a Goblin, the simulator first rolls to check if you meet the cha
 | [Bones](Prayer#bones) | 100% | 1 |
 | Coins | 50% | 5–15 |
 | Goblin Mail | 10% | 1 |
+| [Bronze Med Helmet](Equipment#bronze_med_helmet) | 6% | 1 |
+| [Bronze Chainbody](Equipment#bronze_chainbody) | 4% | 1 |
 
 ## Dungeons
 

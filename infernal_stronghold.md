@@ -16,7 +16,10 @@ A fortress of fire and brimstone, ruled by demons and hellhounds. The heat alone
 
 | Loot | Dropped By |
 | --- | --- |
+| [Adamantite Boots](Equipment#adamantite_boots) | [Hellhound](hellhound) |
+| [Adamantite Med Helmet](Equipment#adamantite_med_helmet) | [Fire Giant](fire_giant) |
 | [Adamantite Ore](Mining#adamantite_ore) | [Lesser Demon](demon), [Hellhound](hellhound) |
+| [Adamantite Square Shield](Equipment#adamantite_square_shield) | [Lesser Demon](demon) |
 | [Adamantite Sword](Equipment#adamantite_sword) | [Lesser Demon](demon) |
 | [Coal](Mining#coal) | [Fire Giant](fire_giant) |
 | Coins | [Fire Giant](fire_giant), [Lesser Demon](demon), [Hellhound](hellhound) |
@@ -25,7 +28,9 @@ A fortress of fire and brimstone, ruled by demons and hellhounds. The heat alone
 | [Fire Rune](Runecrafting#fire_rune) | [Fire Giant](fire_giant), [Lesser Demon](demon), [Hellhound](hellhound) |
 | [Giant Bones](Prayer#giant_bones) | [Hellhound](hellhound) |
 | Hellhound Fang | [Hellhound](hellhound) |
+| [Mithril Chainbody](Equipment#mithril_chainbody) | [Hellhound](hellhound) |
 | [Runite Ore](Mining#runite_ore) | [Fire Giant](fire_giant) |
+| [Runite Square Shield](Equipment#runite_square_shield) | [Fire Giant](fire_giant) |
 
 <table class="footer-links">
     <thead>

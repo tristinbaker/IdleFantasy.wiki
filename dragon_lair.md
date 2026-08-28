@@ -18,6 +18,7 @@ The legendary home of green dragons. Only master warriors survive this challenge
 | --- | --- |
 | [Adamantite Ore](Mining#adamantite_ore) | [Lesser Demon](demon) |
 | [Adamantite Platebody](Equipment#adamantite_platebody) | [Green Dragon](dragon) |
+| [Adamantite Square Shield](Equipment#adamantite_square_shield) | [Lesser Demon](demon) |
 | [Adamantite Sword](Equipment#adamantite_sword) | [Lesser Demon](demon) |
 | Coins | [Green Dragon](dragon), [Lesser Demon](demon), [Knight](knight) |
 | Demon Horn | [Lesser Demon](demon) |
@@ -26,6 +27,7 @@ The legendary home of green dragons. Only master warriors survive this challenge
 | Dragon Scale | [Green Dragon](dragon) |
 | [Fire Rune](Runecrafting#fire_rune) | [Lesser Demon](demon) |
 | [Giant Bones](Prayer#giant_bones) | [Knight](knight) |
+| [Mithril Med Helmet](Equipment#mithril_med_helmet) | [Knight](knight) |
 | [Mithril Ore](Mining#mithril_ore) | [Knight](knight) |
 | [Mithril Sword](Equipment#mithril_sword) | [Knight](knight) |
 | [Runite Ore](Mining#runite_ore) | [Green Dragon](dragon) |

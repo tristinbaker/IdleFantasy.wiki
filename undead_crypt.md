@@ -19,7 +19,11 @@ An ancient burial ground where the dead refuse to rest. Beware the dark magic!
 | [Apprentice Staff](Equipment#apprentice_staff) | [Dark Wizard](dark_wizard) |
 | [Basic Staff](Equipment#basic_staff) | [Dark Wizard](dark_wizard) |
 | [Big Bones](Prayer#big_bones) | [Skeleton](skeleton), [Zombie](zombie), [Dark Wizard](dark_wizard) |
+| [Bronze Boots](Equipment#bronze_boots) | [Skeleton](skeleton) |
+| [Bronze Plateskirt](Equipment#bronze_plateskirt) | [Zombie](zombie) |
 | Coins | [Skeleton](skeleton), [Zombie](zombie), [Dark Wizard](dark_wizard) |
+| [Iron Chainbody](Equipment#iron_chainbody) | [Skeleton](skeleton) |
+| [Iron Plateskirt](Equipment#iron_plateskirt) | [Zombie](zombie) |
 | [Iron Scimitar](Equipment#iron_scimitar) | [Zombie](zombie) |
 | [Iron Sword](Equipment#iron_sword) | [Skeleton](skeleton) |
 | [Magic Bean](Farming#magic_bean) | [Dark Wizard](dark_wizard) |

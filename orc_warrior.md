@@ -51,6 +51,7 @@ When you defeat a Orc Warrior, the simulator first rolls to check if you meet th
 | [Steel Scimitar](Equipment#steel_scimitar) | 20% | 1 |
 | [Oak Bow](Equipment#oak_bow) | 18% | 1 |
 | [Coal](Mining#coal) | 30% | 3–8 |
+| [Steel Chainbody](Equipment#steel_chainbody) | 5% | 1 |
 
 ## Dungeons
 

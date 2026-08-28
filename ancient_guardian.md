@@ -51,6 +51,7 @@ When you defeat a Ancient Guardian, the simulator first rolls to check if you me
 | [Runite Ore](Mining#runite_ore) | 45% | 3–8 |
 | [Adamantite Platebody](Equipment#adamantite_platebody) | 5% | 1 |
 | [Dragon Bone](Prayer#dragon_bone) | 70% | 1–2 |
+| [Runite Med Helmet](Equipment#runite_med_helmet) | 3% | 1 |
 
 ## Dungeons
 

@@ -50,6 +50,7 @@ When you defeat a Lich, the simulator first rolls to check if you meet the chanc
 | Coins | 85% | 300–700 |
 | [Blood Rune](Runecrafting#blood_rune) | 55% | 3–8 |
 | [Chaos Rune](Runecrafting#chaos_rune) | 65% | 5–12 |
+| [Runite Chainbody](Equipment#runite_chainbody) | 3% | 1 |
 
 ## Dungeons
 

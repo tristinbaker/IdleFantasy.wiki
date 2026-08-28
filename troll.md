@@ -51,6 +51,7 @@ When you defeat a Mountain Troll, the simulator first rolls to check if you meet
 | [Mithril Scimitar](Equipment#mithril_scimitar) | 18% | 1 |
 | [Troll Bone](Prayer#troll_bone) | 40% | 1–2 |
 | [Coal](Mining#coal) | 35% | 5–12 |
+| [Steel Plateskirt](Equipment#steel_plateskirt) | 4% | 1 |
 
 ## Dungeons
 

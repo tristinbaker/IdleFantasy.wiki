@@ -50,6 +50,7 @@ When you defeat a Bandit, the simulator first rolls to check if you meet the cha
 | Coins | 70% | 25–60 |
 | [Steel Sword](Equipment#steel_sword) | 10% | 1 |
 | [Wooden Bow](Equipment#wooden_bow) | 12% | 1 |
+| [Iron Med Helmet](Equipment#iron_med_helmet) | 5% | 1 |
 
 ## Dungeons
 

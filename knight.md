@@ -51,6 +51,7 @@ When you defeat a Knight, the simulator first rolls to check if you meet the cha
 | [Mithril Sword](Equipment#mithril_sword) | 12% | 1 |
 | [Steel Platebody](Equipment#steel_platebody) | 8% | 1 |
 | [Mithril Ore](Mining#mithril_ore) | 25% | 2–5 |
+| [Mithril Med Helmet](Equipment#mithril_med_helmet) | 4% | 1 |
 
 ## Dungeons
 

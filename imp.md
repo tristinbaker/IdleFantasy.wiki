@@ -50,6 +50,7 @@ When you defeat a Imp, the simulator first rolls to check if you meet the chance
 | Coins | 40% | 2–8 |
 | Imp Hide | 35% | 1 |
 | [Fire Rune](Runecrafting#fire_rune) | 25% | 1–3 |
+| [Bronze Square Shield](Equipment#bronze_square_shield) | 5% | 1 |
 
 ## Dungeons
 

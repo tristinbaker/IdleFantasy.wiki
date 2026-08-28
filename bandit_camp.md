@@ -19,6 +19,8 @@ A hideout of thieves and rogues in the wilderness. Watch your coin purse!
 | [Bronze Dagger](Equipment#bronze_dagger) | [Rogue](rogue) |
 | Coins | [Rogue](rogue), [Bandit](bandit) |
 | [Iron Dagger](Equipment#iron_dagger) | [Rogue](rogue) |
+| [Iron Med Helmet](Equipment#iron_med_helmet) | [Bandit](bandit) |
+| [Iron Square Shield](Equipment#iron_square_shield) | [Rogue](rogue) |
 | Lockpick | [Rogue](rogue) |
 | [Steel Sword](Equipment#steel_sword) | [Bandit](bandit) |
 | [Wooden Bow](Equipment#wooden_bow) | [Bandit](bandit) |

@@ -52,6 +52,7 @@ When you defeat a Lesser Demon, the simulator first rolls to check if you meet t
 | Demon Horn | 30% | 1 |
 | [Adamantite Ore](Mining#adamantite_ore) | 40% | 3–8 |
 | [Fire Rune](Runecrafting#fire_rune) | 60% | 10–25 |
+| [Adamantite Square Shield](Equipment#adamantite_square_shield) | 3% | 1 |
 
 ## Dungeons
 

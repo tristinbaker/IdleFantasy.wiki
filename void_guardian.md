@@ -50,6 +50,7 @@ When you defeat a Void Guardian, the simulator first rolls to check if you meet 
 | [Death Rune](Runecrafting#death_rune) | 30% | 2–5 |
 | [Blood Rune](Runecrafting#blood_rune) | 25% | 2–4 |
 | [Adamantite Ore](Mining#adamantite_ore) | 20% | 1–3 |
+| [Runite Plateskirt](Equipment#runite_plateskirt) | 3% | 1 |
 
 ## Dungeons
 

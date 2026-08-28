@@ -22,9 +22,12 @@ The guild's inner refuge, accessible only to proven members.
 | [Chaos Rune](Runecrafting#chaos_rune) | [Assassin](assassin) |
 | Coins | [Rogue](rogue), [Cutpurse](cutpurse), [Assassin](assassin) |
 | Emerald | [Assassin](assassin) |
+| [Iron Boots](Equipment#iron_boots) | [Cutpurse](cutpurse) |
 | [Iron Dagger](Equipment#iron_dagger) | [Rogue](rogue), [Cutpurse](cutpurse) |
+| [Iron Square Shield](Equipment#iron_square_shield) | [Rogue](rogue) |
 | Lockpick | [Rogue](rogue), [Cutpurse](cutpurse) |
 | Sapphire | [Assassin](assassin) |
+| [Steel Boots](Equipment#steel_boots) | [Assassin](assassin) |
 
 <table class="footer-links">
     <thead>

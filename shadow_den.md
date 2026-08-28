@@ -22,7 +22,9 @@ A network of underground chambers used by the region's thieves guild. Rogues, as
 | [Bones](Prayer#bones) | [Cutpurse](cutpurse) |
 | [Bronze Dagger](Equipment#bronze_dagger) | [Rogue](rogue) |
 | Coins | [Rogue](rogue), [Cutpurse](cutpurse), [Dark Wizard](dark_wizard) |
+| [Iron Boots](Equipment#iron_boots) | [Cutpurse](cutpurse) |
 | [Iron Dagger](Equipment#iron_dagger) | [Rogue](rogue), [Cutpurse](cutpurse) |
+| [Iron Square Shield](Equipment#iron_square_shield) | [Rogue](rogue) |
 | Lockpick | [Rogue](rogue), [Cutpurse](cutpurse) |
 | [Magic Bean](Farming#magic_bean) | [Dark Wizard](dark_wizard) |
 

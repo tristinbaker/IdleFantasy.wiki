@@ -50,6 +50,7 @@ When you defeat a Forge Demon, the simulator first rolls to check if you meet th
 | [Coal](Mining#coal) | 60% | 3–8 |
 | [Mithril Bar](Smithing#mithril_bar) | 25% | 1–2 |
 | [Fire Rune](Runecrafting#fire_rune) | 40% | 5–15 |
+| [Adamantite Chainbody](Equipment#adamantite_chainbody) | 4% | 1 |
 
 ## Dungeons
 

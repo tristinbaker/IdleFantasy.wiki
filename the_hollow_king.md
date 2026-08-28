@@ -54,7 +54,6 @@ Rare drops give you an opportunity to get items only available by fighting the T
 
 | Item | Chance |
 | --- | --- |
-| [Runite Bar](Smithing#runite_bar) | 2% |
 | Race Change Token | 0.4% |
 | [🎃 Lantern Wisp](Pets) | 1% |
 

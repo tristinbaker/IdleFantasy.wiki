@@ -16,6 +16,7 @@ A shallow cave filled with mischievous imps. Perfect for absolute beginners!
 | Loot | Dropped By |
 | --- | --- |
 | [Bones](Prayer#bones) | [Imp](imp), [Giant Rat](giant_rat) |
+| [Bronze Square Shield](Equipment#bronze_square_shield) | [Imp](imp) |
 | Coins | [Imp](imp) |
 | [Fire Rune](Runecrafting#fire_rune) | [Imp](imp) |
 | Imp Hide | [Imp](imp) |

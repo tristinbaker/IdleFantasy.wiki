@@ -16,6 +16,8 @@ A dark cave infested with goblins and giant rats. A good place for new adventure
 | Loot | Dropped By |
 | --- | --- |
 | [Bones](Prayer#bones) | [Giant Rat](giant_rat), [Goblin](goblin) |
+| [Bronze Chainbody](Equipment#bronze_chainbody) | [Goblin](goblin) |
+| [Bronze Med Helmet](Equipment#bronze_med_helmet) | [Goblin](goblin) |
 | Coins | [Goblin](goblin) |
 | Goblin Mail | [Goblin](goblin) |
 | Raw Rat Meat | [Giant Rat](giant_rat) |

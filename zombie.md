@@ -50,6 +50,8 @@ When you defeat a Zombie, the simulator first rolls to check if you meet the cha
 | Coins | 55% | 15–40 |
 | [Iron Scimitar](Equipment#iron_scimitar) | 8% | 1 |
 | Rotten Flesh | 40% | 1–2 |
+| [Bronze Plateskirt](Equipment#bronze_plateskirt) | 5% | 1 |
+| [Iron Plateskirt](Equipment#iron_plateskirt) | 4% | 1 |
 
 ## Dungeons
 

@@ -15,7 +15,9 @@ A scorching cavern inhabited by hellhounds and lesser demons. The heat is unbear
 
 | Loot | Dropped By |
 | --- | --- |
+| [Adamantite Boots](Equipment#adamantite_boots) | [Hellhound](hellhound) |
 | [Adamantite Ore](Mining#adamantite_ore) | [Hellhound](hellhound), [Lesser Demon](demon) |
+| [Adamantite Square Shield](Equipment#adamantite_square_shield) | [Lesser Demon](demon) |
 | [Adamantite Sword](Equipment#adamantite_sword) | [Lesser Demon](demon) |
 | Coins | [Hellhound](hellhound), [Lesser Demon](demon) |
 | Demon Horn | [Lesser Demon](demon) |
@@ -23,6 +25,7 @@ A scorching cavern inhabited by hellhounds and lesser demons. The heat is unbear
 | [Fire Rune](Runecrafting#fire_rune) | [Hellhound](hellhound), [Lesser Demon](demon) |
 | [Giant Bones](Prayer#giant_bones) | [Hellhound](hellhound) |
 | Hellhound Fang | [Hellhound](hellhound) |
+| [Mithril Chainbody](Equipment#mithril_chainbody) | [Hellhound](hellhound) |
 
 <table class="footer-links">
     <thead>

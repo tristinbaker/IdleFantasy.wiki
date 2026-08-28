@@ -50,6 +50,7 @@ When you defeat a Rock Golem, the simulator first rolls to check if you meet the
 | [Iron Ore](Mining#iron_ore) | 55% | 2–6 |
 | [Coal](Mining#coal) | 35% | 2–4 |
 | [Mithril Ore](Mining#mithril_ore) | 10% | 1–2 |
+| [Mithril Plateskirt](Equipment#mithril_plateskirt) | 4% | 1 |
 
 ## Dungeons
 

@@ -22,6 +22,8 @@ Ancient ruins that exist simultaneously above and below the mortal plane. Strang
 | [Death Rune](Runecrafting#death_rune) | [Void Guardian](void_guardian), [Deep Horror](deep_horror) |
 | [Raw Lobster](Fishing#raw_lobster) | [Abyssal Leech](abyssal_leech) |
 | [Raw Shark](Fishing#raw_shark) | [Deep Horror](deep_horror) |
+| [Runite Boots](Equipment#runite_boots) | [Deep Horror](deep_horror) |
+| [Runite Plateskirt](Equipment#runite_plateskirt) | [Void Guardian](void_guardian) |
 
 <table class="footer-links">
     <thead>

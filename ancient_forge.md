@@ -16,15 +16,19 @@ A vast dwarven forge that has burned for centuries without stopping. Fire elemen
 
 | Loot | Dropped By |
 | --- | --- |
+| [Adamantite Chainbody](Equipment#adamantite_chainbody) | [Forge Demon](forge_demon) |
 | [Adamantite Ore](Mining#adamantite_ore) | [Dwarven Guardian](dwarven_guardian) |
+| [Adamantite Plateskirt](Equipment#adamantite_plateskirt) | [Iron Golem](iron_golem) |
 | [Big Bones](Prayer#big_bones) | [Dwarven Guardian](dwarven_guardian) |
 | [Coal](Mining#coal) | [Forge Demon](forge_demon) |
 | Coins | [Dwarven Guardian](dwarven_guardian), [Iron Golem](iron_golem), [Forge Demon](forge_demon) |
 | [Fire Rune](Runecrafting#fire_rune) | [Forge Demon](forge_demon) |
 | [Iron Bar](Smithing#iron_bar) | [Iron Golem](iron_golem) |
 | [Mithril Bar](Smithing#mithril_bar) | [Forge Demon](forge_demon) |
+| [Mithril Boots](Equipment#mithril_boots) | [Iron Golem](iron_golem) |
 | [Mithril Ore](Mining#mithril_ore) | [Dwarven Guardian](dwarven_guardian), [Iron Golem](iron_golem) |
 | [Mithril Platebody](Equipment#mithril_platebody) | [Dwarven Guardian](dwarven_guardian) |
+| [Mithril Square Shield](Equipment#mithril_square_shield) | [Dwarven Guardian](dwarven_guardian) |
 | [Steel Bar](Smithing#steel_bar) | [Iron Golem](iron_golem) |
 
 <table class="footer-links">

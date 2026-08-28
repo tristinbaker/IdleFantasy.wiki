@@ -24,6 +24,7 @@ The functional underground chambers of a destroyed wizard's tower. Magical const
 | [Death Rune](Runecrafting#death_rune) | [Arcane Construct](arcane_construct), [Void Guardian](void_guardian) |
 | [Magic Logs](Woodcutting#magic_logs) | [Corrupted Mage](corrupted_mage) |
 | Nature Rune | [Corrupted Mage](corrupted_mage) |
+| [Runite Plateskirt](Equipment#runite_plateskirt) | [Void Guardian](void_guardian) |
 
 <table class="footer-links">
     <thead>

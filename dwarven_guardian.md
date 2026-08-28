@@ -51,6 +51,7 @@ When you defeat a Dwarven Guardian, the simulator first rolls to check if you me
 | [Mithril Ore](Mining#mithril_ore) | 45% | 2–5 |
 | [Adamantite Ore](Mining#adamantite_ore) | 20% | 1–3 |
 | [Mithril Platebody](Equipment#mithril_platebody) | 5% | 1 |
+| [Mithril Square Shield](Equipment#mithril_square_shield) | 4% | 1 |
 
 ## Dungeons
 

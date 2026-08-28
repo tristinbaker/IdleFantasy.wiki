@@ -50,6 +50,7 @@ When you defeat a Assassin, the simulator first rolls to check if you meet the c
 | [Chaos Rune](Runecrafting#chaos_rune) | 40% | 2–5 |
 | Sapphire | 10% | 1 |
 | Emerald | 4% | 1 |
+| [Steel Boots](Equipment#steel_boots) | 5% | 1 |
 
 ## Dungeons
 

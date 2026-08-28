@@ -51,6 +51,7 @@ When you defeat a Rogue, the simulator first rolls to check if you meet the chan
 | [Bronze Dagger](Equipment#bronze_dagger) | 30% | 1 |
 | [Iron Dagger](Equipment#iron_dagger) | 15% | 1 |
 | Lockpick | 20% | 1–2 |
+| [Iron Square Shield](Equipment#iron_square_shield) | 4% | 1 |
 
 ## Dungeons
 

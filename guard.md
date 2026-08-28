@@ -50,6 +50,8 @@ When you defeat a Guard, the simulator first rolls to check if you meet the chan
 | Coins | 75% | 40–80 |
 | [Steel Scimitar](Equipment#steel_scimitar) | 15% | 1 |
 | [Iron Ore](Mining#iron_ore) | 20% | 2–5 |
+| [Steel Med Helmet](Equipment#steel_med_helmet) | 5% | 1 |
+| [Steel Square Shield](Equipment#steel_square_shield) | 4% | 1 |
 
 ## Dungeons
 

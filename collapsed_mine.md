@@ -22,6 +22,7 @@ A vast cavern beneath the copper mines. Cave trolls and rock golems haunt the ru
 | [Copper Ore](Mining#copper_ore) | [Mine Spider](mine_spider) |
 | [Iron Ore](Mining#iron_ore) | [Cave Troll](cave_troll), [Rock Golem](rock_golem) |
 | [Mithril Ore](Mining#mithril_ore) | [Rock Golem](rock_golem) |
+| [Mithril Plateskirt](Equipment#mithril_plateskirt) | [Rock Golem](rock_golem) |
 | [Tin Ore](Mining#tin_ore) | [Mine Spider](mine_spider) |
 
 <table class="footer-links">

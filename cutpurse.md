@@ -50,6 +50,7 @@ When you defeat a Cutpurse, the simulator first rolls to check if you meet the c
 | Coins | 80% | 25–60 |
 | [Iron Dagger](Equipment#iron_dagger) | 18% | 1 |
 | Lockpick | 28% | 1–2 |
+| [Iron Boots](Equipment#iron_boots) | 5% | 1 |
 
 ## Dungeons
 

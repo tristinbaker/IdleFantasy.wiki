@@ -50,6 +50,8 @@ When you defeat a Iron Golem, the simulator first rolls to check if you meet the
 | [Iron Bar](Smithing#iron_bar) | 55% | 2–5 |
 | [Steel Bar](Smithing#steel_bar) | 30% | 1–3 |
 | [Mithril Ore](Mining#mithril_ore) | 20% | 2–4 |
+| [Mithril Boots](Equipment#mithril_boots) | 4% | 1 |
+| [Adamantite Plateskirt](Equipment#adamantite_plateskirt) | 3% | 1 |
 
 ## Dungeons
 

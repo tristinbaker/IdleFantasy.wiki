@@ -51,6 +51,8 @@ When you defeat a Hellhound, the simulator first rolls to check if you meet the 
 | [Fire Rune](Runecrafting#fire_rune) | 50% | 5–15 |
 | Hellhound Fang | 35% | 1 |
 | [Adamantite Ore](Mining#adamantite_ore) | 15% | 1–3 |
+| [Mithril Chainbody](Equipment#mithril_chainbody) | 4% | 1 |
+| [Adamantite Boots](Equipment#adamantite_boots) | 3% | 1 |
 
 ## Dungeons
 

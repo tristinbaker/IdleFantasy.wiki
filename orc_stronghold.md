@@ -20,6 +20,8 @@ A fortified orc settlement deep in the mountains. Only the brave dare enter.
 | [Giant Bones](Prayer#giant_bones) | [Orc Warrior](orc_warrior), [Mountain Troll](troll) |
 | [Mithril Scimitar](Equipment#mithril_scimitar) | [Mountain Troll](troll) |
 | [Oak Bow](Equipment#oak_bow) | [Orc Warrior](orc_warrior) |
+| [Steel Chainbody](Equipment#steel_chainbody) | [Orc Warrior](orc_warrior) |
+| [Steel Plateskirt](Equipment#steel_plateskirt) | [Mountain Troll](troll) |
 | [Steel Scimitar](Equipment#steel_scimitar) | [Orc Warrior](orc_warrior) |
 | [Troll Bone](Prayer#troll_bone) | [Mountain Troll](troll) |
 

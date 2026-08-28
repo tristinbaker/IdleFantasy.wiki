@@ -51,6 +51,8 @@ When you defeat a Fire Giant, the simulator first rolls to check if you meet the
 | [Coal](Mining#coal) | 60% | 5–12 |
 | [Runite Ore](Mining#runite_ore) | 15% | 1–3 |
 | [Fire Rune](Runecrafting#fire_rune) | 80% | 5–15 |
+| [Adamantite Med Helmet](Equipment#adamantite_med_helmet) | 4% | 1 |
+| [Runite Square Shield](Equipment#runite_square_shield) | 3% | 1 |
 
 ## Dungeons
 

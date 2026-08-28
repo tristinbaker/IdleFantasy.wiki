@@ -49,6 +49,8 @@ When you defeat a Skeleton, the simulator first rolls to check if you meet the c
 | [Big Bones](Prayer#big_bones) | 100% | 1 |
 | Coins | 60% | 10–30 |
 | [Iron Sword](Equipment#iron_sword) | 5% | 1 |
+| [Bronze Boots](Equipment#bronze_boots) | 5% | 1 |
+| [Iron Chainbody](Equipment#iron_chainbody) | 4% | 1 |
 
 ## Dungeons
 

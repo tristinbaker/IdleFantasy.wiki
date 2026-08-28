@@ -50,6 +50,7 @@ When you defeat a Deep Horror, the simulator first rolls to check if you meet th
 | [Raw Shark](Fishing#raw_shark) | 30% | 1–3 |
 | [Blood Rune](Runecrafting#blood_rune) | 35% | 2–6 |
 | [Death Rune](Runecrafting#death_rune) | 15% | 1–3 |
+| [Runite Boots](Equipment#runite_boots) | 3% | 1 |
 
 ## Dungeons
 
