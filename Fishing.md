@@ -61,7 +61,7 @@ Equip a fishing rod to multiply how many fish you catch per session. Higher-tier
 | Mithril Fishing Rod | 45 | 1.75× |
 | Adamantite Fishing Rod | 60 | 2.00× |
 | Dwarven Fishing Rod | 60 | 2.75× |
-| Abyssal Rod | 70 | 3.25× |
+| Abyssal Fishing Rod | 70 | 3.25× |
 | Runite Fishing Rod | 75 | 2.25× |
 | Divine Fishing Rod | 85 | 3.50× |
 
@@ -81,7 +81,7 @@ The level ranges for each tier are shown below:
 | 2 | 15-29 | [Iron Fishing Rod](Equipment#iron_fishing_rod) | Raw Mackerel, Raw Trout |
 | 3 | 30-54 | [Steel Fishing Rod](Equipment#steel_fishing_rod), [Blessed Fishing Rod](Equipment#blessed_fishing_rod), [Mithril Fishing Rod](Equipment#mithril_fishing_rod) | Raw Salmon, Raw Tuna, Raw Lobster |
 | 4 | 55-69 | [Adamantite Fishing Rod](Equipment#adamantite_fishing_rod), [Dwarven Fishing Rod](Equipment#dwarven_fishing_rod) | Raw Swordfish, Raw Monkfish |
-| 5 | 70-84 | [Abyssal Rod](Equipment#abyssal_rod), [Runite Fishing Rod](Equipment#runite_fishing_rod) | Raw Shark, Raw Sea Turtle |
+| 5 | 70-84 | [Abyssal Fishing Rod](Equipment#abyssal_fishing_rod), [Runite Fishing Rod](Equipment#runite_fishing_rod) | Raw Shark, Raw Sea Turtle |
 | 6 | ≥85 | [Divine Fishing Rod](Equipment#divine_fishing_rod) | Raw Manta Ray |
 
 The exact multiplier you get applied to your tool efficiency depends on the tier difference as calculated using the formula: $`Tier\ difference = tool\ tier - fish\ tier`$. The tool efficiency is multiplied as per the table below (— indicates no mult applied)

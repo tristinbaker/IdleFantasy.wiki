@@ -351,7 +351,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
-| Abyssal Rod | 0 | 0 | 0 | 3.25 | Fishing 70 |
+| Abyssal Fishing Rod | 0 | 0 | 0 | 3.25 | Fishing 70 |
 | Adamantite Fishing Rod | 0 | 0 | 0 | 2.0 | Fishing 60 |
 | Blessed Fishing Rod | 0 | 0 | 0 | 2.5 | Fishing 40 |
 | Bronze Fishing Rod | 0 | 0 | 0 | 1.0 | Fishing 1 |
@@ -368,7 +368,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
 | Adamantite Hoe | 0 | 0 | 0 | 2.0 | Farming 50 |
-| Bronze Hoe | 0 | 0 | 0 | — | — |
+| Bronze Hoe | 0 | 0 | 0 | 1.0 | — |
 | Divine Hoe | 0 | 0 | 0 | 3.0 | Farming 85 |
 | Dwarven Hoe | 0 | 0 | 0 | 2.75 | Farming 60 |
 | Heirloom Hoe | 0 | 0 | 0 | 4.5 | — |
