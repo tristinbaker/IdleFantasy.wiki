@@ -70,5 +70,9 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 - [Titles](Titles)
 - [Seasonal Events](SeasonalEvents)
 
+### Guides
+- [How to add strategy guides to the wiki](how_to_make_guides)
+- [The Infinite Tower](guide_the_infinite_tower)
+
 ---
 *This wiki is auto-generated. To report errors, open an [issue](https://github.com/tristinbaker/IdleFantasy/issues).*
