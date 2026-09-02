@@ -7,6 +7,7 @@
 
 ## Skills
 - [Skills](Skills)
+- [Quest Icons](QuestIcons)
 
 ### Gathering
 - [Mining](Mining)

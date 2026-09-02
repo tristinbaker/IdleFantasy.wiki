@@ -17,6 +17,7 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 
 ### Skills
 - [Skills](Skills)
+- [Quest Icons](QuestIcons)
 
 #### Gathering
 - [Mining](Mining)
