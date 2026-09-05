@@ -57,6 +57,7 @@ Rare drops give you an opportunity to get items only available by fighting the T
 | [Gilded Platebody](Equipment#gilded_platebody) | 4% |
 | [Gilded Kiteshield](Equipment#gilded_kiteshield) | 4% |
 | Race Change Token | 0.4% |
+| [Midas Band](Equipment#midas_band) | 0.1% |
 
 <table class="footer-links">
     <thead>
