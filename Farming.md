@@ -144,7 +144,7 @@ Ashes can provide additional bonuses for farming yield which can significantly i
 | Ash | Yield bonus |
 | --- | --- |
 | Ashes | +10% |
-| Oak Ashes | +25% |
+| Oak Ashes | +20% |
 | Willow Ashes | +35% |
 | Maple Ashes | +50% |
 | Yew Ashes | +75% |

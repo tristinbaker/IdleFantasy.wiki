@@ -4,7 +4,7 @@ The Carnival is a Town minigame hub where you earn Carnival Tickets and spend th
 
 ## Earning tickets
 
-**Idle minigames** run like a skill session — queue one and check back later. Each minute has a chance to earn a ticket, starting at 15% at level 1 and scaling up to 35% at level 99 in the matching skill. Upgrading the Fairgrounds building further increases this chance.
+**Idle minigames** run like a skill session — queue one and check back later. Each minute has a chance to earn a ticket, starting at 15% at level 1 and scaling up to 35% at level 99 in the matching skill. Upgrading the [Fairgrounds](Buildings#fairgrounds) building further increases this chance.
 
 | Minigame | Skill Trained |
 | --- | --- |
@@ -13,7 +13,7 @@ The Carnival is a Town minigame hub where you earn Carnival Tickets and spend th
 | Wizard's Duel | Magic |
 | Fishing Derby | Fishing |
 
-**Active minigames** are played directly and reward more tickets on Hard difficulty. Each has its own 10-minute cooldown between attempts, so you can rotate between all of them back-to-back.
+**Active minigames** are played directly and reward more tickets on Hard difficulty. Each has its own cooldown between attempts — 10 minutes by default — so you can rotate between all of them back-to-back. Upgrading the [Fairgrounds](Buildings#fairgrounds) building provides bonuses such as additional games and reduced cooldowns.
 
 | Minigame | How to play | Normal | Hard |
 | --- | --- | --- | --- |
@@ -21,8 +21,8 @@ The Carnival is a Town minigame hub where you earn Carnival Tickets and spend th
 | Hammer Strike | Time your swing for a strong hit | 1–2 | 6–8 |
 | Potion Sequence | Repeat a growing memory sequence of potion colors | 2 | 7 |
 | Item Appraisal | Pick the more valuable item | 2 | 7 |
-| Pick-a-Cup ([Fairgrounds](Buildings) tier 1+) | Track which cup hides the gem through a shuffle | 4 | 7 |
-| Higher or Lower ([Fairgrounds](Buildings) tier 2+) | Guess higher or lower over several rounds — more correct in a row pays more | up to 5 | up to 8 |
+| Pick-a-Cup ([Fairgrounds](Buildings#fairgrounds) tier 1+) | Track which cup hides the gem through a shuffle | 4 | 7 |
+| Higher or Lower ([Fairgrounds](Buildings#fairgrounds) tier 2+) | Guess higher or lower over several rounds — more correct in a row pays more | up to 5 | up to 8 |
 
 ## Prize Shop
 

@@ -1,6 +1,6 @@
 # <img src='image_8.png' alt='' class='text'> Fletching
 
-Craft bows and arrows from logs and metal components.
+Craft ranged and magic weapons from logs and metal components: shortbows and longbows, arrows, and elemental magic staves. Fletching also turns logs into planks, the wooden material that Construction recipes consume.
 
 | Item | Level | Materials | XP / Item |
 | --- | --- | --- | --- |

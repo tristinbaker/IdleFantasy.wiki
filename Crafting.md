@@ -1,6 +1,6 @@
 # <img src='image_9.png' alt='' class='text'> Crafting
 
-Create jewellery and other items from precious materials.
+Create jewellery from precious materials.
 
 | Item | Level | Materials | XP / Item |
 | --- | --- | --- | --- |
