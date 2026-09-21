@@ -119,3 +119,14 @@ Provides further reductions to the session time (excludes Inn workers).
 | 1 | 82 | 3,000,000 | 800× [Magic Plank](Fletching#magic_plank), 1,000× Stone Block, 3,000× [Mithril Nail](Smithing#mithril_nail) | 2% reduction to player session durations |
 | 2 | 92 | 7,500,000 | 1,800× [Magic Plank](Fletching#magic_plank), 2,000× Stone Block, 6,000× [Mithril Nail](Smithing#mithril_nail) | 4% reduction to player session durations |
 | 3 | 99 | 15,000,000 | 4,000× [Magic Plank](Fletching#magic_plank), 4,000× Stone Block, 12,000× [Mithril Nail](Smithing#mithril_nail) | 6% reduction to player session durations |
+
+---
+
+## Dock
+
+No description provided
+
+| Tier | Construction Level | Coin Cost | Materials | Bonuses |
+| --- | --- | --- | --- | --- |
+| 0 | — | — | — | No bonus |
+| 1 | 90 | 5,000,000 | 2,000× [Magic Plank](Fletching#magic_plank), 2,000× [Yew Plank](Fletching#yew_plank), 8,000× [Mithril Nail](Smithing#mithril_nail) | +1.0 Dock Built |

@@ -64,6 +64,14 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 - [Carnival](Carnival)
 - [Housing](Housing)
 
+### Elder Isle
+- [Overview](ElderIsleOverview)
+- [Elder Skills](ElderSkills)
+- [Sigil Stones](SigilStones)
+- [Elder Armor Set](ElderArmor)
+- [Story & Lore](ElderStory)
+- [Isle Dungeons & Bosses](ElderDungeons)
+
 ### Miscellaneous
 - [Expeditions](Expeditions)
 - [Pets](Pets)

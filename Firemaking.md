@@ -5,11 +5,15 @@ Burn logs from your inventory to gain Firemaking XP. Each log burned produces **
 | Log | Level Required | XP / Log Burned |
 | --- | --- | --- |
 | Logs | 1 | 40 |
+| Coastal Pine Log | 1 | 50 |
 | Oak Logs | 15 | 60 |
 | Willow Logs | 30 | 90 |
+| Grove Oak Log | 30 | 130 |
 | Maple Logs | 45 | 135 |
 | Yew Logs | 60 | 203 |
+| Abyssal Log | 60 | 240 |
 | Magic Logs | 75 | 303 |
+| Starwood Log | 85 | 380 |
 | Redwood Logs | 90 | 455 |
 
 ## Tinderboxes

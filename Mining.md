@@ -7,15 +7,19 @@ Mine ores from the earth. Gems have a small chance to drop alongside any ore.
 | Rune Essence | 1 | 15 | Raw magical stone used to craft all types of runes. |
 | Copper Ore | 1 | 18 | Common ore. Combine with tin ore to smelt bronze bars. |
 | Tin Ore | 1 | 18 | Common ore. Combine with copper ore to smelt bronze bars. |
+| Mythrite Ore | 1 | 120 | Silvery isle ore. Smelts into Mythrite Bars, the base metal of the Coastal armor tier. |
 | Stone | 10 | 12 | A block of stone. Used for construction. |
 | Iron Ore | 15 | 35 | Versatile ore used to smelt iron and steel bars. |
 | Silver Ore | 20 | 40 | Precious ore used to craft silver bars and jewellery. |
 | Coal | 30 | 50 | Used as a fuel component when smelting steel and higher-tier bars. |
+| Abyssal Ore | 30 | 270 | Dark isle ore laced with pressure-cracked veins. Smelts into Abyssal Bars for Grove-tier gear. |
 | Gold Ore | 40 | 65 | Precious ore used to craft gold bars and jewellery. |
 | Mithril Ore | 55 | 80 | A rare ore with magical properties. |
+| Voidsteel Ore | 60 | 480 | Isle ore that hums faintly under pressure. Smelts into Voidsteel Bars for Volcanic-tier gear. |
 | Adamantite Ore | 70 | 95 | Extremely hard and very rare ore. |
 | Platinum Ore | 80 | 100 | A rare platinum ore used for platinum bars. |
 | Runite Ore | 85 | 125 | The rarest mineable ore, used for the strongest equipment. |
+| Starforged Ore | 85 | 750 | The isle's rarest ore, said to be shed from the seal itself. Smelts into Starforged Bars for the Elder set. |
 
 ## Gems
 
@@ -58,12 +62,12 @@ The level ranges for each tier are shown below:
 
 | Tier | Level Range | Tools | Ores |
 | --- | --- | --- | --- |
-| 1 | 1-14 | [Bronze Pickaxe](Equipment#bronze_pickaxe) | Rune Essence, Copper Ore, Tin Ore, Stone |
+| 1 | 1-14 | [Bronze Pickaxe](Equipment#bronze_pickaxe) | Rune Essence, Copper Ore, Tin Ore, Mythrite Ore, Stone |
 | 2 | 15-29 | [Iron Pickaxe](Equipment#iron_pickaxe) | Iron Ore, Silver Ore |
-| 3 | 30-54 | [Steel Pickaxe](Equipment#steel_pickaxe), [Deep Iron Pickaxe](Equipment#deep_iron_pickaxe) | Coal, Gold Ore |
-| 4 | 55-69 | [Mithril Pickaxe](Equipment#mithril_pickaxe), [Dwarven Pickaxe](Equipment#dwarven_pickaxe) | Mithril Ore |
+| 3 | 30-54 | [Steel Pickaxe](Equipment#steel_pickaxe), [Deep Iron Pickaxe](Equipment#deep_iron_pickaxe) | Coal, Abyssal Ore, Gold Ore |
+| 4 | 55-69 | [Mithril Pickaxe](Equipment#mithril_pickaxe), [Dwarven Pickaxe](Equipment#dwarven_pickaxe) | Mithril Ore, Voidsteel Ore |
 | 5 | 70-84 | [Adamantite Pickaxe](Equipment#adamantite_pickaxe), [Forge Pickaxe](Equipment#forge_pickaxe) | Adamantite Ore, Platinum Ore |
-| 6 | ≥85 | [Runite Pickaxe](Equipment#runite_pickaxe), [Divine Pickaxe](Equipment#divine_pickaxe) | Runite Ore |
+| 6 | ≥85 | [Runite Pickaxe](Equipment#runite_pickaxe), [Divine Pickaxe](Equipment#divine_pickaxe) | Runite Ore, Starforged Ore |
 
 The exact multiplier you get applied to your tool efficiency depends on the tier difference as calculated using the formula: $`Tier\ difference = tool\ tier - ores\ tier`$. The tool efficiency is multiplied as per the table below (— indicates no mult applied)
 

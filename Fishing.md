@@ -15,18 +15,22 @@ The fish and their associated XP drops are available in the table below:
 | Fish | Level required | XP per catch |
 | --- | --- | --- |
 | Raw Shrimp | 1 | 5 |
+| Tidepool Crab (raw) | 1 | 120 |
 | Raw Sardine | 5 | 10 |
 | Raw Herring | 10 | 15 |
 | Raw Mackerel | 15 | 20 |
 | Raw Trout | 20 | 30 |
 | Raw Salmon | 30 | 45 |
+| Grove Bass (raw) | 30 | 330 |
 | Raw Tuna | 40 | 65 |
 | Raw Lobster | 50 | 90 |
 | Raw Swordfish | 55 | 120 |
 | Raw Monkfish | 60 | 150 |
+| Lavafin (raw) | 60 | 660 |
 | Raw Shark | 70 | 200 |
 | Raw Sea Turtle | 80 | 250 |
 | Raw Manta Ray | 85 | 300 |
+| Deepwater Ray (raw) | 85 | 1080 |
 
 ### Rare items
 
@@ -77,12 +81,12 @@ The level ranges for each tier are shown below:
 
 | Tier | Level Range | Tools | Fish |
 | --- | --- | --- | --- |
-| 1 | 1-14 | [Bronze Fishing Rod](Equipment#bronze_fishing_rod) | Raw Shrimp, Raw Sardine, Raw Herring |
+| 1 | 1-14 | [Bronze Fishing Rod](Equipment#bronze_fishing_rod) | Raw Shrimp, Tidepool Crab (raw), Raw Sardine, Raw Herring |
 | 2 | 15-29 | [Iron Fishing Rod](Equipment#iron_fishing_rod) | Raw Mackerel, Raw Trout |
-| 3 | 30-54 | [Steel Fishing Rod](Equipment#steel_fishing_rod), [Blessed Fishing Rod](Equipment#blessed_fishing_rod), [Mithril Fishing Rod](Equipment#mithril_fishing_rod) | Raw Salmon, Raw Tuna, Raw Lobster |
-| 4 | 55-69 | [Adamantite Fishing Rod](Equipment#adamantite_fishing_rod), [Dwarven Fishing Rod](Equipment#dwarven_fishing_rod) | Raw Swordfish, Raw Monkfish |
+| 3 | 30-54 | [Steel Fishing Rod](Equipment#steel_fishing_rod), [Blessed Fishing Rod](Equipment#blessed_fishing_rod), [Mithril Fishing Rod](Equipment#mithril_fishing_rod) | Raw Salmon, Grove Bass (raw), Raw Tuna, Raw Lobster |
+| 4 | 55-69 | [Adamantite Fishing Rod](Equipment#adamantite_fishing_rod), [Dwarven Fishing Rod](Equipment#dwarven_fishing_rod) | Raw Swordfish, Raw Monkfish, Lavafin (raw) |
 | 5 | 70-84 | [Abyssal Fishing Rod](Equipment#abyssal_fishing_rod), [Runite Fishing Rod](Equipment#runite_fishing_rod) | Raw Shark, Raw Sea Turtle |
-| 6 | ≥85 | [Divine Fishing Rod](Equipment#divine_fishing_rod) | Raw Manta Ray |
+| 6 | ≥85 | [Divine Fishing Rod](Equipment#divine_fishing_rod) | Raw Manta Ray, Deepwater Ray (raw) |
 
 The exact multiplier you get applied to your tool efficiency depends on the tier difference as calculated using the formula: $`Tier\ difference = tool\ tier - fish\ tier`$. The tool efficiency is multiplied as per the table below (— indicates no mult applied)
 

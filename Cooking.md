@@ -9,17 +9,21 @@ Cook raw ingredients into food that restores HP in combat.
 | Cooked Mutton | 1 | Raw Mutton | 15 | 6 |
 | Cooked Shrimp | 1 | [Raw Shrimp](Fishing#raw_shrimp) | 30 | 3 |
 | Cooked Sardine | 1 | [Raw Sardine](Fishing#raw_sardine) | 40 | 3 |
+| Tidepool Crab | 1 | [Tidepool Crab (raw)](Fishing#tidepool_crab_raw) | 90 | 10 |
 | Cooked Beef | 5 | Raw Beef | 25 | 8 |
 | Cooked Herring | 5 | [Raw Herring](Fishing#raw_herring) | 50 | 5 |
 | Cooked Mackerel | 10 | [Raw Mackerel](Fishing#raw_mackerel) | 60 | 6 |
 | Cooked Trout | 15 | [Raw Trout](Fishing#raw_trout) | 70 | 7 |
 | Cooked Salmon | 25 | [Raw Salmon](Fishing#raw_salmon) | 90 | 9 |
 | Cooked Tuna | 30 | [Raw Tuna](Fishing#raw_tuna) | 100 | 10 |
+| Grove Bass | 30 | [Grove Bass (raw)](Fishing#grove_bass_raw) | 270 | 18 |
 | Cooked Lobster | 40 | [Raw Lobster](Fishing#raw_lobster) | 120 | 12 |
 | Cooked Swordfish | 50 | [Raw Swordfish](Fishing#raw_swordfish) | 140 | 14 |
+| Lavafin | 60 | [Lavafin (raw)](Fishing#lavafin_raw) | 540 | 26 |
 | Cooked Monkfish | 62 | [Raw Monkfish](Fishing#raw_monkfish) | 150 | 16 |
 | Cooked Shark | 80 | [Raw Shark](Fishing#raw_shark) | 210 | 20 |
 | Cooked Sea Turtle | 82 | [Raw Sea Turtle](Fishing#raw_sea_turtle) | 212 | 21 |
+| Deepwater Ray | 85 | [Deepwater Ray (raw)](Fishing#deepwater_ray_raw) | 900 | 34 |
 | Cooked Manta Ray | 91 | [Raw Manta Ray](Fishing#raw_manta_ray) | 216 | 22 |
 
 Cooked food is automatically used in dungeons via the **Equipped Food** system.

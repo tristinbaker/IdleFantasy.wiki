@@ -103,9 +103,12 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Adamantite Med Helmet | 0 | 0 | 22 | — | Defense 40 |
 | Bronze Full Helmet | 0 | 0 | 6 | — | — |
 | Bronze Med Helmet | 0 | 0 | 4 | — | — |
+| Coastal Helm | 3 | 6 | 85 | — | — |
 | Divine Helm | 0 | 0 | 73 | — | Defense 85 |
 | Dwarven Helm | 0 | 0 | 58 | — | Defense 60 |
+| Elder Helm | 18 | 29 | 200 | — | — |
 | Gilded Full Helmet | 0 | 0 | 48 | — | Defense 60 |
+| Grove Helm | 7 | 11 | 118 | — | — |
 | Iron Full Helmet | 0 | 0 | 10 | — | Defense 10 |
 | Iron Med Helmet | 0 | 0 | 7 | — | Defense 10 |
 | Mithril Full Helmet | 0 | 0 | 24 | — | Defense 30 |
@@ -117,6 +120,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Steel Full Helmet | 0 | 0 | 16 | — | Defense 20 |
 | Steel Med Helmet | 0 | 0 | 11 | — | Defense 20 |
 | Tower Helm | 0 | 8 | 82 | — | Defense 60 |
+| Volcanic Helm | 12 | 20 | 163 | — | — |
 
 ## Body
 
@@ -126,10 +130,13 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Adamantite Platebody | 0 | 0 | 66 | — | Defense 40 |
 | Bronze Chainbody | 0 | 0 | 8 | — | — |
 | Bronze Platebody | 0 | 0 | 12 | — | — |
+| Coastal Platebody | 4 | 7 | 160 | — | — |
 | Divine Platebody | 0 | 0 | 150 | — | Defense 85 |
 | Dwarven Platebody | 0 | 0 | 120 | — | Defense 60 |
+| Elder Platebody | 20 | 32 | 350 | — | — |
 | Gilded Platebody | 0 | 0 | 95 | — | Defense 60 |
 | Gothic Ember Wings | 10 | 15 | 150 | — | Defense 80, Strength 75 |
+| Grove Platebody | 8 | 13 | 210 | — | — |
 | Iron Chainbody | 0 | 0 | 14 | — | Defense 10 |
 | Iron Platebody | 0 | 0 | 21 | — | Defense 10 |
 | Mithril Chainbody | 0 | 0 | 32 | — | Defense 30 |
@@ -140,6 +147,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Steel Chainbody | 0 | 0 | 22 | — | Defense 20 |
 | Steel Platebody | 0 | 0 | 33 | — | Defense 20 |
 | Tower Plate | 0 | 0 | 132 | — | Defense 70 |
+| Volcanic Platebody | 13 | 20 | 290 | — | — |
 
 ## Legs
 
@@ -149,8 +157,11 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Adamantite Plateskirt | 0 | 0 | 55 | — | Defense 40 |
 | Bronze Platelegs | 0 | 0 | 10 | — | — |
 | Bronze Plateskirt | 0 | 0 | 10 | — | — |
+| Coastal Platelegs | 4 | 7 | 148 | — | — |
 | Divine Platelegs | 0 | 0 | 138 | — | Defense 85 |
 | Dwarven Platelegs | 0 | 0 | 110 | — | Defense 60 |
+| Elder Platelegs | 20 | 32 | 338 | — | — |
+| Grove Platelegs | 8 | 13 | 200 | — | — |
 | Iron Platelegs | 0 | 0 | 18 | — | Defense 10 |
 | Iron Plateskirt | 0 | 0 | 18 | — | Defense 10 |
 | Mithril Platelegs | 0 | 0 | 40 | — | Defense 30 |
@@ -163,6 +174,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Steel Plateskirt | 0 | 0 | 28 | — | Defense 20 |
 | Tower Greaves | 0 | 0 | 125 | — | Defense 70 |
 | Tower Plateskirt | 0 | 0 | 125 | — | Defense 70 |
+| Volcanic Platelegs | 13 | 20 | 278 | — | — |
 
 ## Boots
 
@@ -170,14 +182,18 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | --- | --- | --- | --- | --- | --- |
 | Adamantite Boots | 0 | 0 | 27 | — | Defense 40 |
 | Bronze Boots | 0 | 0 | 5 | — | — |
+| Coastal Boots | 4 | 5 | 73 | — | — |
 | Divine Boots | 0 | 0 | 63 | — | Defense 85 |
 | Dragon Boots | 0 | 0 | 55 | — | Defense 60 |
 | Dwarven Boots | 0 | 0 | 50 | — | Defense 60 |
+| Elder Boots | 18 | 29 | 193 | — | — |
+| Grove Boots | 7 | 13 | 115 | — | — |
 | Iron Boots | 0 | 0 | 9 | — | Defense 10 |
 | Mithril Boots | 0 | 0 | 20 | — | Defense 30 |
 | Runite Boots | 0 | 0 | 37 | — | Defense 50 |
 | Steel Boots | 0 | 0 | 14 | — | Defense 20 |
 | Tower Boots | 0 | 0 | 58 | — | Defense 70 |
+| Volcanic Boots | 12 | 20 | 153 | — | — |
 
 ## Cape
 
@@ -195,6 +211,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Crafting Cape | 0 | 0 | 5 | — | — |
 | Crafting Guild Cape | 0 | 0 | 5 | — | — |
 | Defense Cape | 0 | 0 | 15 | — | — |
+| Elder Cape | 10 | 10 | 40 | — | — |
 | Farming Cape | 0 | 0 | 5 | — | — |
 | Farming Guild Cape | 0 | 0 | 5 | — | — |
 | Firemaking Cape | 0 | 0 | 5 | — | — |
@@ -236,6 +253,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | --- | --- | --- | --- | --- | --- |
 | Archers Ring | 2 | 0 | 2 | — | Ranged 60 |
 | Berserker Ring | 3 | 10 | 1 | — | Strength 60 |
+| Elder Signet Ring | 15 | 20 | 40 | — | — |
 | Gold Diamond Ring | 5 | 4 | 6 | — | — |
 | Gold Emerald Ring | 3 | 0 | 3 | — | — |
 | Gold Ring | 2 | 2 | 2 | — | — |
@@ -274,6 +292,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Amulet Of The Kraken | 4 | 0 | 7 | — | Magic 80 |
 | Amulet of the Void | 24 | 28 | 20 | — | Attack 80, Defense 80 |
 | Dragon Amulet | 14 | 15 | 10 | — | Attack 70 |
+| Elder Amulet | 15 | 20 | 30 | — | — |
 | Flame Heart Amulet | 20 | 25 | 15 | — | Attack 75, Magic 75 |
 | Gold Diamond Necklace | 6 | 5 | 8 | — | — |
 | Gold Emerald Necklace | 4 | 0 | 4 | — | — |
@@ -305,6 +324,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Bronze Square Shield | 0 | 0 | 7 | — | — |
 | Divine Shield | 0 | 0 | 85 | — | Defense 85 |
 | Dwarven Shield | 0 | 0 | 68 | — | Defense 60 |
+| Elder Shield | 0 | 0 | 200 | — | — |
 | Gilded Kiteshield | 0 | 0 | 71 | — | Defense 60 |
 | Iron Kiteshield | 0 | 0 | 16 | — | Defense 10 |
 | Iron Square Shield | 0 | 0 | 12 | — | Defense 10 |

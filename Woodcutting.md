@@ -5,11 +5,15 @@ Chop trees to gather logs used in Fletching and Firemaking.
 | Tree | Level Required | XP / Log | Log |
 | --- | --- | --- | --- |
 | Tree | 1 | 25 | Logs |
+| Coastal Pine | 1 | 135 | Coastal Pine Log |
 | Oak Tree | 15 | 38 | Oak Logs |
 | Willow Tree | 30 | 68 | Willow Logs |
+| Grove Oak | 30 | 330 | Grove Oak Log |
 | Maple Tree | 45 | 100 | Maple Logs |
 | Yew Tree | 60 | 175 | Yew Logs |
+| Abyssal Tree | 60 | 600 | Abyssal Log |
 | Magic Tree | 75 | 250 | Magic Logs |
+| Starwood Tree | 85 | 960 | Starwood Log |
 | Redwood Tree | 90 | 380 | Redwood Logs |
 
 ## Axes
@@ -42,12 +46,12 @@ The level ranges for each tier are shown below:
 
 | Tier | Level Range | Tools | Trees |
 | --- | --- | --- | --- |
-| 1 | 1-14 | [Bronze Axe](Equipment#bronze_axe) | Tree |
+| 1 | 1-14 | [Bronze Axe](Equipment#bronze_axe) | Tree, Coastal Pine |
 | 2 | 15-29 | [Iron Axe](Equipment#iron_axe) | Oak Tree |
-| 3 | 30-54 | [Steel Axe](Equipment#steel_axe), [Ironwood Axe](Equipment#ironwood_axe), [Mithril Axe](Equipment#mithril_axe) | Willow Tree, Maple Tree |
-| 4 | 55-69 | [Adamantite Axe](Equipment#adamantite_axe), [Dwarven Axe](Equipment#dwarven_axe) | Yew Tree |
+| 3 | 30-54 | [Steel Axe](Equipment#steel_axe), [Ironwood Axe](Equipment#ironwood_axe), [Mithril Axe](Equipment#mithril_axe) | Willow Tree, Grove Oak, Maple Tree |
+| 4 | 55-69 | [Adamantite Axe](Equipment#adamantite_axe), [Dwarven Axe](Equipment#dwarven_axe) | Yew Tree, Abyssal Tree |
 | 5 | 70-84 | [Sanctum Axe](Equipment#sanctum_axe), [Runite Axe](Equipment#runite_axe) | Magic Tree |
-| 6 | ≥85 | [Divine Axe](Equipment#divine_axe) | Redwood Tree |
+| 6 | ≥85 | [Divine Axe](Equipment#divine_axe) | Starwood Tree, Redwood Tree |
 
 The exact multiplier you get applied to your tool efficiency depends on the tier difference as calculated using the formula: $`Tier\ difference = tool\ tier - trees\ tier`$. The tool efficiency is multiplied as per the table below (— indicates no mult applied)
 

@@ -182,14 +182,18 @@ The exact multiplier you get applied to your tool efficiency depends on the tier
 | Item | Level | Materials | XP / Item |
 | --- | --- | --- | --- |
 | Bronze Bar | 1 | 1× [Copper Ore](Mining#copper_ore), 1× [Tin Ore](Mining#tin_ore) | 6.2 |
+| Mythrite Bar | 1 | 2× [Mythrite Ore](Mining#mythrite_ore) | 90 |
 | Iron Bar | 15 | 1× [Iron Ore](Mining#iron_ore) | 12.5 |
 | Silver Bar | 20 | 1× [Silver Ore](Mining#silver_ore) | 13.5 |
 | Steel Bar | 30 | 1× [Iron Ore](Mining#iron_ore), 2× [Coal](Mining#coal) | 17.5 |
+| Abyssal Bar | 30 | 2× [Abyssal Ore](Mining#abyssal_ore) | 240 |
 | Gold Bar | 40 | 1× [Gold Ore](Mining#gold_ore) | 22.5 |
 | Mithril Bar | 50 | 1× [Mithril Ore](Mining#mithril_ore), 4× [Coal](Mining#coal) | 30.0 |
+| Voidsteel Bar | 60 | 2× [Voidsteel Ore](Mining#voidsteel_ore) | 450 |
 | Adamantite Bar | 70 | 1× [Adamantite Ore](Mining#adamantite_ore), 6× [Coal](Mining#coal) | 37.5 |
 | Platinum Bar | 80 | 1× [Platinum Ore](Mining#platinum_ore) | 40 |
 | Runite Bar | 85 | 1× [Runite Ore](Mining#runite_ore), 8× [Coal](Mining#coal) | 50.0 |
+| Starforged Bar | 85 | 2× [Starforged Ore](Mining#starforged_ore) | 780 |
 
 ### Components
 
