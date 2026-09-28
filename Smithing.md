@@ -122,8 +122,12 @@ The exact multiplier you get applied to your tool efficiency depends on the tier
 
 | Item | Level | Materials | XP / Item |
 | --- | --- | --- | --- |
+| Coastal Helm | 1 | 5× [Mythrite Bar](Smithing#mythrite_bar), 3× [Coastal Pine Log](Woodcutting#coastal_pine_log) | 90 |
 | Bronze Med Helmet | 3 | 1× [Bronze Bar](Smithing#bronze_bar) | 12.5 |
+| Coastal Boots | 3 | 4× [Mythrite Bar](Smithing#mythrite_bar), 2× [Coastal Pine Log](Woodcutting#coastal_pine_log) | 80 |
 | Bronze Boots | 4 | 1× [Bronze Bar](Smithing#bronze_bar) | 12.5 |
+| Coastal Platebody | 5 | 8× [Mythrite Bar](Smithing#mythrite_bar), 4× [Coastal Pine Log](Woodcutting#coastal_pine_log) | 120 |
+| Coastal Platelegs | 5 | 7× [Mythrite Bar](Smithing#mythrite_bar), 4× [Coastal Pine Log](Woodcutting#coastal_pine_log) | 110 |
 | Bronze Full Helmet | 7 | 2× [Bronze Bar](Smithing#bronze_bar) | 25 |
 | Bronze Square Shield | 8 | 2× [Bronze Bar](Smithing#bronze_bar) | 25 |
 | Bronze Chainbody | 11 | 3× [Bronze Bar](Smithing#bronze_bar) | 37.5 |
@@ -137,11 +141,15 @@ The exact multiplier you get applied to your tool efficiency depends on the tier
 | Iron Square Shield | 23 | 2× [Iron Bar](Smithing#iron_bar) | 50 |
 | Iron Chainbody | 26 | 3× [Iron Bar](Smithing#iron_bar) | 75 |
 | Iron Kiteshield | 27 | 3× [Iron Bar](Smithing#iron_bar) | 75 |
+| Grove Helm | 30 | 5× [Abyssal Bar](Smithing#abyssal_bar), 3× [Grove Oak Log](Woodcutting#grove_oak_log) | 180 |
 | Iron Platelegs | 31 | 3× [Iron Bar](Smithing#iron_bar) | 75 |
 | Iron Plateskirt | 31 | 3× [Iron Bar](Smithing#iron_bar) | 75 |
 | Steel Med Helmet | 33 | 1× [Steel Bar](Smithing#steel_bar) | 37.5 |
 | Iron Platebody | 33 | 5× [Iron Bar](Smithing#iron_bar) | 125 |
+| Grove Boots | 33 | 4× [Abyssal Bar](Smithing#abyssal_bar), 2× [Grove Oak Log](Woodcutting#grove_oak_log) | 160 |
 | Steel Boots | 34 | 1× [Steel Bar](Smithing#steel_bar) | 37.5 |
+| Grove Platebody | 35 | 8× [Abyssal Bar](Smithing#abyssal_bar), 4× [Grove Oak Log](Woodcutting#grove_oak_log) | 240 |
+| Grove Platelegs | 35 | 7× [Abyssal Bar](Smithing#abyssal_bar), 4× [Grove Oak Log](Woodcutting#grove_oak_log) | 220 |
 | Steel Full Helmet | 37 | 2× [Steel Bar](Smithing#steel_bar) | 75 |
 | Steel Square Shield | 38 | 2× [Steel Bar](Smithing#steel_bar) | 75 |
 | Steel Chainbody | 41 | 3× [Steel Bar](Smithing#steel_bar) | 112.5 |
@@ -153,8 +161,12 @@ The exact multiplier you get applied to your tool efficiency depends on the tier
 | Mithril Boots | 54 | 1× [Mithril Bar](Smithing#mithril_bar) | 50.0 |
 | Mithril Full Helmet | 57 | 2× [Mithril Bar](Smithing#mithril_bar) | 115.0 |
 | Mithril Square Shield | 58 | 2× [Mithril Bar](Smithing#mithril_bar) | 115.0 |
+| Volcanic Helm | 60 | 5× [Voidsteel Bar](Smithing#voidsteel_bar), 3× [Abyssal Log](Woodcutting#abyssal_log) | 320 |
 | Mithril Chainbody | 61 | 3× [Mithril Bar](Smithing#mithril_bar) | 232.5 |
 | Mithril Kiteshield | 62 | 3× [Mithril Bar](Smithing#mithril_bar) | 232.5 |
+| Volcanic Boots | 63 | 4× [Voidsteel Bar](Smithing#voidsteel_bar), 2× [Abyssal Log](Woodcutting#abyssal_log) | 300 |
+| Volcanic Platebody | 65 | 8× [Voidsteel Bar](Smithing#voidsteel_bar), 4× [Abyssal Log](Woodcutting#abyssal_log) | 420 |
+| Volcanic Platelegs | 65 | 7× [Voidsteel Bar](Smithing#voidsteel_bar), 4× [Abyssal Log](Woodcutting#abyssal_log) | 400 |
 | Mithril Platelegs | 66 | 3× [Mithril Bar](Smithing#mithril_bar) | 232.5 |
 | Mithril Plateskirt | 66 | 3× [Mithril Bar](Smithing#mithril_bar) | 232.5 |
 | Mithril Platebody | 68 | 5× [Mithril Bar](Smithing#mithril_bar) | 462.5 |
@@ -164,11 +176,17 @@ The exact multiplier you get applied to your tool efficiency depends on the tier
 | Adamantite Square Shield | 78 | 2× [Adamantite Bar](Smithing#adamantite_bar) | 143.8 |
 | Adamantite Chainbody | 81 | 3× [Adamantite Bar](Smithing#adamantite_bar) | 290.6 |
 | Adamantite Kiteshield | 82 | 3× [Adamantite Bar](Smithing#adamantite_bar) | 290.6 |
+| Elder Helm | 85 | 5× [Starforged Bar](Smithing#starforged_bar), 3× [Starwood Log](Woodcutting#starwood_log), 5× Ancient Sigil | 600 |
 | Adamantite Platelegs | 86 | 3× [Adamantite Bar](Smithing#adamantite_bar) | 290.6 |
 | Adamantite Plateskirt | 86 | 3× [Adamantite Bar](Smithing#adamantite_bar) | 290.6 |
 | Runite Med Helmet | 88 | 1× [Runite Bar](Smithing#runite_bar) | 75.0 |
 | Adamantite Platebody | 88 | 5× [Adamantite Bar](Smithing#adamantite_bar) | 578.1 |
+| Elder Boots | 88 | 4× [Starforged Bar](Smithing#starforged_bar), 2× [Starwood Log](Woodcutting#starwood_log), 5× Ancient Sigil | 560 |
+| Elder Cape | 88 | 20× [Abyssal Log](Woodcutting#abyssal_log), 2× [Starforged Bar](Smithing#starforged_bar), 5× Ancient Sigil | 540 |
+| Elder Shield | 88 | 6× [Starforged Bar](Smithing#starforged_bar), 4× [Abyssal Log](Woodcutting#abyssal_log), 5× Ancient Sigil | 580 |
 | Runite Boots | 89 | 1× [Runite Bar](Smithing#runite_bar) | 75.0 |
+| Elder Platebody | 90 | 8× [Starforged Bar](Smithing#starforged_bar), 4× [Starwood Log](Woodcutting#starwood_log), 5× Ancient Sigil | 800 |
+| Elder Platelegs | 90 | 7× [Starforged Bar](Smithing#starforged_bar), 4× [Starwood Log](Woodcutting#starwood_log), 5× Ancient Sigil | 760 |
 | Runite Full Helmet | 92 | 2× [Runite Bar](Smithing#runite_bar) | 172.5 |
 | Runite Square Shield | 93 | 2× [Runite Bar](Smithing#runite_bar) | 172.5 |
 | Runite Chainbody | 96 | 3× [Runite Bar](Smithing#runite_bar) | 348.8 |
@@ -209,6 +227,13 @@ The exact multiplier you get applied to your tool efficiency depends on the tier
 | Adamantite Arrow Tips | 75 | 1× [Adamantite Bar](Smithing#adamantite_bar) | 36.0 |
 | Runite Nail | 85 | 1× [Runite Bar](Smithing#runite_bar) | 45.0 |
 | Runite Arrow Tips | 90 | 1× [Runite Bar](Smithing#runite_bar) | 45.0 |
+
+### Jewellery
+
+| Item | Level | Materials | XP / Item |
+| --- | --- | --- | --- |
+| Elder Signet Ring | 90 | 3× [Starforged Bar](Smithing#starforged_bar), 1× Ruby Sigil Stone, 5× Ancient Sigil | 700 |
+| Elder Amulet | 90 | 3× [Starforged Bar](Smithing#starforged_bar), 1× Sapphire Sigil Stone, 5× Ancient Sigil | 700 |
 
 ### Tools
 

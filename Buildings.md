@@ -124,9 +124,9 @@ Provides further reductions to the session time (excludes Inn workers).
 
 ## Dock
 
-No description provided
+Unlocks the [Sea Serpent](sea_serpent) boss. Defeat it to permanently open the voyage to [Elder Isle](ElderIsleOverview).
 
 | Tier | Construction Level | Coin Cost | Materials | Bonuses |
 | --- | --- | --- | --- | --- |
 | 0 | — | — | — | No bonus |
-| 1 | 90 | 5,000,000 | 2,000× [Magic Plank](Fletching#magic_plank), 2,000× [Yew Plank](Fletching#yew_plank), 8,000× [Mithril Nail](Smithing#mithril_nail) | +1.0 Dock Built |
+| 1 | 90 | 5,000,000 | 2,000× [Magic Plank](Fletching#magic_plank), 2,000× [Yew Plank](Fletching#yew_plank), 8,000× [Mithril Nail](Smithing#mithril_nail) | Unlocks sailing to the Elder Isle |

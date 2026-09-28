@@ -41,10 +41,10 @@ The Merchants Guild (accessible from the Shop) sells exclusive items for players
 | Item | Price | Minimum Mercantile Level | Description |
 | --- | --- | --- | --- |
 | [Spirit Herb](Farming#spirit_herb) | 5,000 | 20 | A rare herb used in high-level herblore |
-| [Ring Of Recoil](Equipment#ring_of_recoil) | 25,000 | 20 | Returns a portion of damage taken to attackers |
+| [Ring Of Recoil](Equipment#ring_of_recoil) | 25,000 | 20 | A ring with a jagged, reinforced band |
 | [Amulet Of Strength](Equipment#amulet_of_strength) | 15,000 | 20 | Increases melee strength bonus |
 | [Celestial Bloom](Farming#celestial_bloom) | 12,000 | 40 | An ethereal flower used in master potions |
-| [Ring Of Wealth](Equipment#ring_of_wealth) | 50,000 | 40 | Increases coin drops slightly |
+| [Ring Of Wealth](Equipment#ring_of_wealth) | 50,000 | 40 | A ring set with a lustrous purple gem |
 | [Void Lotus](Farming#void_lotus) | 30,000 | 60 | A mysterious lotus used in the rarest concoctions |
 | [Berserker Ring](Equipment#berserker_ring) | 200,000 | 60 | Increases melee strength |
 | [Archers Ring](Equipment#archers_ring) | 200,000 | 60 | Increases ranged accuracy |
