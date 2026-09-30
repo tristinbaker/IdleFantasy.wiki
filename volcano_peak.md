@@ -2,7 +2,7 @@
 
 **Recommended Level:** 60
 
-The isle's smoking spine, once an Elder altar. Ash beasts and lava wraiths guard the sealing site. Two Ancient Sigils per clear.
+The isle's smoking spine, once an Elder altar. Ash beasts and lava wraiths guard the sealing site. Every clear has a chance to drop Ancient Sigils.
 
 ## Enemies
 

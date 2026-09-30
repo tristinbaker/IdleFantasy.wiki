@@ -8,7 +8,7 @@ More information about specific dungeons can be found on their particular pages.
 | --- | --- | --- |
 | [Farm](farm) | 1 | A peaceful farm with livestock. Great for beginners looking to gather food! |
 | [Imp Cavern](imp_cavern) | 1 | A shallow cave filled with mischievous imps. Perfect for absolute beginners! |
-| [Beach & Cliffs](beach_and_cliffs) | 1 | The isle's landing zone. Coastal enemies scavenge the wrecks of prior voyages. Every clear drops one Ancient Sigil. |
+| [Beach & Cliffs](beach_and_cliffs) | 1 | The isle's landing zone. Coastal enemies scavenge the wrecks of prior voyages. Every clear has a chance to drop Ancient Sigils. |
 | [Goblin Cave](goblin_cave) | 3 | A dark cave infested with goblins and giant rats. A good place for new adventurers to train. |
 | [Spider Den](spider_den) | 6 | A web-filled cavern crawling with venomous spiders. Bring antivenom! |
 | [Bandit Camp](bandit_camp) | 8 | A hideout of thieves and rogues in the wilderness. Watch your coin purse! |
@@ -21,7 +21,7 @@ More information about specific dungeons can be found on their particular pages.
 | [Orc Stronghold](orc_stronghold) | 22 | A fortified orc settlement deep in the mountains. Only the brave dare enter. |
 | [Rogue Sanctum](rogue_sanctum) | 25 | The guild's inner refuge, accessible only to proven members. |
 | [Volcanic Depths](volcanic_depths) | 28 | A scorching cavern inhabited by hellhounds and lesser demons. The heat is unbearable! |
-| [Ancient Forest](ancient_forest) | 30 | A rune-laced jungle grown over an old library. Grove stalkers and rune-touched dryads keep visitors from the ruins beneath. One Ancient Sigil per clear. |
+| [Ancient Forest](ancient_forest) | 30 | A rune-laced jungle grown over an old library. Grove stalkers and rune-touched dryads keep visitors from the ruins beneath. Every clear has a chance to drop Ancient Sigils. |
 | [The Sunspire](sunspire) | 40 | A sun-tower ruin cracked open by the solstice, spilling heat spirits into the region. Part of the Sunspire Solstice event. |
 | [Dragon's Lair](dragon_lair) | 40 | The legendary home of green dragons. Only master warriors survive this challenge. |
 | [The Hollowfen](hollowfen) | 45 | A mist-drowned marsh of sunken barrows where the harvest dead walk. Part of the Gloomharvest event. |
@@ -32,12 +32,12 @@ More information about specific dungeons can be found on their particular pages.
 | [Cloud Kingdom](cloud_kingdom) | 55 | A realm above the clouds, reached by climbing a legendary beanstalk. Giants roam vast floating islands, sky serpents drift between the cloudbanks, and storm imps crackle with restless energy. Few have seen it. Fewer still have returned to speak of it. |
 | [Arcane Ruins](arcane_ruins) | 55 | The functional underground chambers of a destroyed wizard's tower. Magical constructs and enchanted guardians still patrol its halls. |
 | [Guild of Shadows](guild_of_shadows) | 58 | The innermost sanctum of the thieves' guild, guarded by its most elite enforcers. |
-| [Volcano Peak](volcano_peak) | 60 | The isle's smoking spine, once an Elder altar. Ash beasts and lava wraiths guard the sealing site. Two Ancient Sigils per clear. |
+| [Volcano Peak](volcano_peak) | 60 | The isle's smoking spine, once an Elder altar. Ash beasts and lava wraiths guard the sealing site. Every clear has a chance to drop Ancient Sigils. |
 | [The Blightwood](blightwood) | 62 | A rotting forest deep past the Hollowfen, where the Gloomharvest's strongest horrors gather. Part of the Gloomharvest event. |
 | [Ancient Temple](ancient_temple) | 65 | An ancient temple guarded by the most powerful creatures in the realm. Only the strongest warriors dare enter. |
 | [Void Rift](void_rift) | 72 | A tear in reality where void creatures spill into the mortal world. |
 | [Frozen Citadel](frozen_citadel) | 82 | An ancient fortress encased in a glacier, its defenders frozen in eternal vigil. |
-| [Abyssal Depths](abyssal_depths) | 85 | A flooded pressure-chamber at the foot of the isle, where the Last Elder waits. Abyssal horrors and void seraphs patrol the approach. Three Ancient Sigils per clear. |
+| [Abyssal Depths](abyssal_depths) | 85 | A flooded pressure-chamber at the foot of the isle, where the Last Elder waits. Abyssal horrors and void seraphs patrol the approach. Every clear drops Ancient Sigils. |
 | [Abyssal Throne](abyssal_throne) | 92 | The deepest point in the known world, ruled by void lords since the dawn of time. |
 
 <table class="footer-links">

@@ -2,7 +2,7 @@
 
 **Recommended Level:** 1
 
-The isle's landing zone. Coastal enemies scavenge the wrecks of prior voyages. Every clear drops one Ancient Sigil.
+The isle's landing zone. Coastal enemies scavenge the wrecks of prior voyages. Every clear has a chance to drop Ancient Sigils.
 
 ## Enemies
 
