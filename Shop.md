@@ -90,3 +90,55 @@ Weapons and gear for adventurers
 | --- | --- | --- | --- |
 | Basic Staff | 500 | Unlimited | — |
 
+
+## Capes
+
+Recover milestone capes you earned but accidentally sold.
+
+| Item | Price | Stock | Requirement |
+| --- | --- | --- | --- |
+| Agility Cape | 100,000 | Unlimited | — |
+| Attack Cape | 100,000 | Unlimited | — |
+| Construction Cape | 100,000 | Unlimited | — |
+| Cooking Cape | 100,000 | Unlimited | — |
+| Crafting Cape | 100,000 | Unlimited | — |
+| Defense Cape | 100,000 | Unlimited | — |
+| Farming Cape | 100,000 | Unlimited | — |
+| Firemaking Cape | 100,000 | Unlimited | — |
+| Fishing Cape | 100,000 | Unlimited | — |
+| Fletching Cape | 100,000 | Unlimited | — |
+| Herblore Cape | 100,000 | Unlimited | — |
+| Hp Cape | 100,000 | Unlimited | — |
+| Magic Cape | 100,000 | Unlimited | — |
+| Mercantile Cape | 100,000 | Unlimited | — |
+| Mining Cape | 100,000 | Unlimited | — |
+| Prayer Cape | 100,000 | Unlimited | — |
+| Ranged Cape | 100,000 | Unlimited | — |
+| Runecrafting Cape | 100,000 | Unlimited | — |
+| Slayer Cape | 100,000 | Unlimited | — |
+| Smithing Cape | 100,000 | Unlimited | — |
+| Strength Cape | 100,000 | Unlimited | — |
+| Thieving Cape | 100,000 | Unlimited | — |
+| Woodcutting Cape | 100,000 | Unlimited | — |
+| Agility Guild Cape | 250,000 | Unlimited | — |
+| Archers Guild Cape | 250,000 | Unlimited | — |
+| Construction Guild Cape | 250,000 | Unlimited | — |
+| Cooking Guild Cape | 250,000 | Unlimited | — |
+| Crafting Guild Cape | 250,000 | Unlimited | — |
+| Farming Guild Cape | 250,000 | Unlimited | — |
+| Firemaking Guild Cape | 250,000 | Unlimited | — |
+| Fishing Guild Cape | 250,000 | Unlimited | — |
+| Fletching Guild Cape | 250,000 | Unlimited | — |
+| Herblore Guild Cape | 250,000 | Unlimited | — |
+| Mages Guild Cape | 250,000 | Unlimited | — |
+| Mercantile Guild Cape | 250,000 | Unlimited | — |
+| Mining Guild Cape | 250,000 | Unlimited | — |
+| Prayer Guild Cape | 250,000 | Unlimited | — |
+| Runecrafting Guild Cape | 250,000 | Unlimited | — |
+| Slayer Guild Cape | 250,000 | Unlimited | — |
+| Smithing Guild Cape | 250,000 | Unlimited | — |
+| Thieving Guild Cape | 250,000 | Unlimited | — |
+| Warriors Guild Cape | 250,000 | Unlimited | — |
+| Woodcutting Guild Cape | 250,000 | Unlimited | — |
+| Tower Cape | 250,000 | Unlimited | — |
+
