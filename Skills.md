@@ -10,7 +10,7 @@ Idle Fantasy has 23 skills split across four categories: gathering, crafting, su
 | <img src='image_4.png' alt='' class='text'> [Farming](Farming) | Gathering | Plant and harvest crops from your farming patches. |
 | <img src='image_10.png' alt='' class='text'> [Firemaking](Firemaking) | Crafting | Burn logs from your inventory to gain Firemaking XP. Each log burned also produces ashes, which can be scattered in the Prayer skill for bonus Prayer XP. |
 | <img src='image_16.png' alt='' class='text'> [Agility](Agility) | Support | Train Agility to reduce session times across all skills. Level 99 cuts 20 minutes off the hour (60 min → 40 min), with a smooth linear reduction as you level up. |
-| <img src='image_5.png' alt='' class='text'> [Thieving](Thieving) | Gathering | Pickpocket NPCs each session. Success chance depends on your level vs the target. Failed attempts stun you for a frame. Higher tiers drop rare items and large coin purses. |
+| <img src='image_5.png' alt='' class='text'> [Thieving](Thieving) | Gathering | Pickpocket NPCs each session. Success chance depends on your level vs the target. Failed attempts earn nothing that minute. Better lockpicks raise both success chance and XP. Higher tiers drop rare items and large coin purses. |
 | <img src='image_15.png' alt='' class='text'> [Mercantile](Mercantile) | Support | Dispatch trade caravans along routes for coins and XP. Higher levels improve shop buy and sell prices and unlock exclusive Merchants Guild goods. |
 | <img src='image_6.png' alt='' class='text'> [Smithing](Smithing) | Crafting | Smelt ores into bars and forge powerful metal equipment. |
 | <img src='image_7.png' alt='' class='text'> [Cooking](Cooking) | Crafting | Cook raw ingredients into food that restores HP in combat. |
