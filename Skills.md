@@ -147,7 +147,7 @@ Some upgrades can exclusively be unlocked by one race (or in rare cases two) and
 | Skill | Upgrade | Cost (points) |
 | --- | --- | --- |
 | Fishing | Flow-state: +1.5% yield per interval of continuous activity, up to +100%. | 3 |
-| Fishing | Flow-state interval shortened by 10 minutes. | 4 |
+| Fishing | Flow-state interval shortened by 30 minutes. | 4 |
 | Woodcutting | Pet boosts for this skill are 25% stronger. | 3 |
 | Woodcutting | Pet boosts for this skill are 50% stronger. | 4 |
 | Farming | +10% items from this skill's sessions. (shared with Gnome) | 3 |
