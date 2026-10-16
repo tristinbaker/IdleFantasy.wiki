@@ -19,6 +19,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Apprentice Staff | 8 | 0 | 2 | — | Magic 5 |
 | Arcane Staff | 38 | 0 | 12 | — | Magic 55 |
 | Basic Staff | 3 | 0 | 1 | — | — |
+| Bloomwood Staff | 38 | 0 | 12 | — | Magic 55 |
 | Bronze 2H Sword | 10 | 10 | 0 | — | — |
 | Bronze Battleaxe | 8 | 8 | 0 | — | — |
 | Bronze Dagger | 5 | 4 | 0 | — | — |
@@ -35,6 +36,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Dwarven Warhammer | 55 | 70 | 0 | — | Strength 60 |
 | Elven Longbow | 0 | 0 | 0 | — | Ranged 85 |
 | Elven Shortbow | 0 | 0 | 0 | — | Ranged 75 |
+| Glacial Longbow | 0 | 0 | 0 | — | Ranged 55 |
 | Gothic Ember's Flaming Whip | 85 | 95 | 0 | — | Attack 80, Strength 80 |
 | Heirloom Blade | 128 | 143 | 0 | — | — |
 | Heirloom Greathammer | 180 | 195 | 0 | — | — |
@@ -85,6 +87,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Steel Scimitar | 14 | 19 | 0 | — | Attack 20 |
 | Steel Sword | 16 | 14 | 0 | — | Attack 20 |
 | Steel Warhammer | 19 | 25 | 0 | — | Strength 20 |
+| Sunforged Sabre | 64 | 56 | 0 | — | Attack 55 |
 | Tower Crossbow | 0 | 0 | 0 | — | Ranged 70 |
 | Tower Sword | 72 | 75 | 0 | — | Attack 70 |
 | Trident Of The Seas | 55 | 0 | 15 | — | Magic 85 |
@@ -220,6 +223,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Fishing Guild Cape | 0 | 0 | 5 | — | — |
 | Fletching Cape | 0 | 0 | 5 | — | — |
 | Fletching Guild Cape | 0 | 0 | 5 | — | — |
+| Frostweave Cape | 0 | 0 | 8 | — | — |
 | Gloomweave Cape | 3 | 3 | 8 | — | — |
 | Herblore Cape | 0 | 0 | 5 | — | — |
 | Herblore Guild Cape | 0 | 0 | 5 | — | — |
@@ -230,6 +234,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Mercantile Guild Cape | 0 | 0 | 5 | — | — |
 | Mining Cape | 0 | 0 | 5 | — | — |
 | Mining Guild Cape | 0 | 0 | 5 | — | — |
+| Petalweave Cape | 0 | 0 | 8 | — | — |
 | Prayer Cape | 0 | 0 | 5 | — | — |
 | Prayer Guild Cape | 0 | 0 | 5 | — | — |
 | Ranged Cape | 0 | 0 | 5 | — | — |
@@ -240,6 +245,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Smithing Cape | 0 | 0 | 5 | — | — |
 | Smithing Guild Cape | 0 | 0 | 5 | — | — |
 | Strength Cape | 0 | 5 | 5 | — | — |
+| Sunweave Cape | 4 | 4 | 6 | — | — |
 | Thieving Cape | 0 | 0 | 5 | — | — |
 | Thieving Guild Cape | 0 | 0 | 5 | — | — |
 | Tower Cape | 14 | 14 | 14 | — | Attack 70 |
@@ -254,6 +260,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Archers Ring | 2 | 0 | 2 | — | Ranged 60 |
 | Berserker Ring | 3 | 10 | 1 | — | Strength 60 |
 | Elder Signet Ring | 15 | 20 | 40 | — | — |
+| Frostbound Ring | 3 | 0 | 6 | — | Ranged 40 |
 | Gold Diamond Ring | 5 | 4 | 6 | — | — |
 | Gold Emerald Ring | 3 | 0 | 3 | — | — |
 | Gold Ring | 2 | 2 | 2 | — | — |
@@ -272,6 +279,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Ring Of Suffering | 5 | 2 | 18 | — | Defense 70 |
 | Ring Of The Seas | 2 | 0 | 3 | — | Ranged 80 |
 | Ring Of Wealth | 4 | 3 | 5 | — | — |
+| Seedheart Ring | 2 | 0 | 6 | — | Magic 40 |
 | Seers Ring | 2 | 0 | 2 | — | Magic 60 |
 | Shadow Signet | 8 | 14 | 5 | — | Attack 50 |
 | Silver Diamond Ring | 3 | 3 | 5 | — | — |
@@ -280,6 +288,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Silver Ruby Ring | 5 | 3 | 2 | — | — |
 | Silver Sapphire Ring | 1 | 0 | 2 | — | — |
 | Strongman's Sigil | 0 | 8 | 0 | — | Strength 30 |
+| Sunstone Ring | 10 | 6 | 6 | — | Attack 40 |
 | Tower Ring | 6 | 6 | 0 | — | Attack 30 |
 | Wraithbone Ring | 8 | 8 | 8 | — | Defense 40 |
 
