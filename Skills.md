@@ -100,8 +100,8 @@ Some upgrades can exclusively be unlocked by one race (or in rare cases two) and
 | Mining | +40% items from this skill's sessions. | 4 |
 | Smithing | 25% of crafting materials are refunded. | 3 |
 | Smithing | 30% of crafting materials are refunded. | 4 |
-| Firemaking | Flow-state: +1% yield per interval of continuous activity, up to +100%. | 3 |
-| Firemaking | Flow-state interval shortened by 10 minutes. | 4 |
+| Firemaking | Flow-state: +1% items (not XP) for every 60 minutes of flow time, up to +100%. Flow time is the session’s length × (1 + the sessions of this skill just before it in Recent Activity). | 3 |
+| Firemaking | Flow-state bonus steps come 10 minutes sooner (normally every 60 minutes). | 4 |
 | Construction | Town building upgrades cost 9% less. | 3 |
 | Construction | Town building upgrades cost 12% less. | 4 |
 | Mercantile | Shop sell prices +9%. | 3 |
@@ -135,8 +135,8 @@ Some upgrades can exclusively be unlocked by one race (or in rare cases two) and
 | Farming | +10% items from this skill's sessions. (shared with Halfling) | 3 |
 | Fletching | +10% chance to recover spent arrows and runes after combat. | 3 |
 | Fletching | +20% chance to recover spent arrows and runes after combat. | 4 |
-| Firemaking | Flow-state: +1% yield per interval of continuous activity, up to +100%. | 3 |
-| Firemaking | Flow-state interval shortened by 10 minutes. | 4 |
+| Firemaking | Flow-state: +1% items (not XP) for every 60 minutes of flow time, up to +100%. Flow time is the session’s length × (1 + the sessions of this skill just before it in Recent Activity). | 3 |
+| Firemaking | Flow-state bonus steps come 10 minutes sooner (normally every 60 minutes). | 4 |
 | Construction | Town building upgrades cost 2% less. | 3 |
 | Construction | +1 session queue slot. | 5 |
 | Prayer | Church blessings cost 10% fewer bones. | 3 |
@@ -146,8 +146,8 @@ Some upgrades can exclusively be unlocked by one race (or in rare cases two) and
 
 | Skill | Upgrade | Cost (points) |
 | --- | --- | --- |
-| Fishing | Flow-state: +1.5% yield per interval of continuous activity, up to +100%. | 3 |
-| Fishing | Flow-state interval shortened by 30 minutes. | 4 |
+| Fishing | Flow-state: +1.5% items (not XP) for every 60 minutes of flow time, up to +100%. Flow time is the session’s length × (1 + the sessions of this skill just before it in Recent Activity). | 3 |
+| Fishing | Flow-state bonus steps come 30 minutes sooner (normally every 60 minutes). | 4 |
 | Woodcutting | Pet boosts for this skill are 25% stronger. | 3 |
 | Woodcutting | Pet boosts for this skill are 50% stronger. | 4 |
 | Farming | +10% items from this skill's sessions. (shared with Gnome) | 3 |

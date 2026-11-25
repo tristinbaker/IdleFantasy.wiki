@@ -1,6 +1,6 @@
 # Seasonal Events
 
-Seasonal Events are limited-time events with their own tasks and rewards. They rotate automatically with the seasons and return every year, each year with a fresh token track and its own banner. Completing tasks across up to four "pillars" earns Tokens toward the event's reward:
+Seasonal Events are limited-time events with their own tasks and rewards. Completing tasks across up to four "pillars" earns Tokens toward the event's reward:
 
 - **Bounty Board** — one task slot per bounty type the event uses (gathering, crafting, combat, and sometimes turn-in donations), each offering tasks the player's skill levels can already work on. Claiming a completed task earns a token and starts that slot's rotation cooldown before a new task re-rolls in; slots left untouched re-roll at the daily 6:00 AM reset.
 - **Expedition** — completing the event's featured Expedition earns a token.
@@ -9,7 +9,7 @@ Seasonal Events are limited-time events with their own tasks and rewards. They r
 
 ## <img src='image_37.png' alt='' class='text'> Bloomtide
 
-**Every spring: March 1 – May 31** (first run 2027)
+**March 1 – May 31**
 
 | Tokens Needed | Reward |
 | --- | --- |
@@ -26,7 +26,7 @@ Seasonal Events are limited-time events with their own tasks and rewards. They r
 
 ## <img src='image_38.png' alt='' class='text'> Sunspire Solstice
 
-**Every summer: June 1 – August 31** (first run 2026)
+**June 1 – August 31**
 
 | Tokens Needed | Reward |
 | --- | --- |
@@ -43,7 +43,7 @@ Seasonal Events are limited-time events with their own tasks and rewards. They r
 
 ## <img src='image_39.png' alt='' class='text'> Gloomharvest
 
-**Every autumn: September 1 – November 30** (first run 2026)
+**September 1 – November 30**
 
 | Tokens Needed | Reward |
 | --- | --- |
@@ -60,7 +60,7 @@ Seasonal Events are limited-time events with their own tasks and rewards. They r
 
 ## <img src='image_40.png' alt='' class='text'> Frostfall
 
-**Every winter: December 1 – the end of February** (first run 2026)
+**December 1 – February 28**
 
 | Tokens Needed | Reward |
 | --- | --- |

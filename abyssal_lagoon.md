@@ -42,6 +42,6 @@ Lore notes are uncovered gradually over multiple expedition sessions. Collect al
 
 1. _The water here has no bottom. Strange lights pulse from impossible depths._
 2. _Fish pulled from the deep glow faintly and dissolve within minutes. What fed on them?_
-3. _A torn map marks this lagoon with a single word: 'DO NOT FISH.' No explanation is given._
+3. _A torn map marks this lagoon with a single phrase: 'DO NOT FISH.' No explanation is given._
 4. _Something rises to the surface and sinks again. Massive. Ancient. Curious._
 5. _The dark water parts. The Abyssal Ruins loom below — vast, alien, and ancient beyond reckoning._
