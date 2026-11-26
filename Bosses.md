@@ -16,6 +16,7 @@ More information about specific bosses can be found on their particular pages
 | <img src='image_19.png' alt='Demon Lord' width='48'> | [Demon Lord](demon_lord) | 70 | An ancient demon from the abyss, master of dark magic. |
 | <img src='image_24.png' alt='The Hollow King' width='48'> | [The Hollow King](the_hollow_king) | 70 | The headless sovereign of the Gloomharvest, riding out from the Blightwood to reap what the living have sown. |
 | 🐉 | [The Rime Wyrm](the_rime_wyrm) | 72 | An ancient wyrm of living ice that wakes each Frostfall, burying the Glacier Hollows in endless winter. |
+| <img src='image_31.png' alt='Kur’zul' width='48'> | [Kur’zul](kurzul) | 72 | The Orc necromancer who led the first Triptych expedition, waiting at the altar of Kargral’s Temple with a blade of coldflame. Unlocked by the [Main Story](MainStory). |
 | <img src='image_20.png' alt='Kraken' width='48'> | [Kraken](kraken) | 90 | The terror of the deep seas, a colossal sea monster. |
 | <img src='image_30.png' alt='Sea Serpent' width='48'> | [Sea Serpent](sea_serpent) | 90 | The voyage boss. A rune-scarred serpent that circles the isle and turns back everyone it doesn't drown. Defeat once to permanently enable Set Sail. |
 | <img src='image_29.png' alt='The Last Elder' width='48'> | [The Last Elder](last_elder) | 99 | The last of the Elders, sealed at the bottom of the Abyssal Depths. Only a full Elder set can survive the fight. |
@@ -52,6 +53,7 @@ Raid bosses are a tier above: they cannot be beaten alone, even in the best gear
 <div class="footer-image-link"><img src='image_19.png' alt='Demon Lord' width='20'> <a href="demon_lord">Demon Lord</a></div>
 <div class="footer-image-link"><img src='image_24.png' alt='The Hollow King' width='20'> <a href="the_hollow_king">The Hollow King</a></div>
 <div class="footer-image-link">🐉 <a href="the_rime_wyrm">The Rime Wyrm</a></div>
+<div class="footer-image-link"><img src='image_31.png' alt='Kur’zul' width='20'> <a href="kurzul">Kur’zul</a></div>
 <div class="footer-image-link"><img src='image_20.png' alt='Kraken' width='20'> <a href="kraken">Kraken</a></div>
 <div class="footer-image-link"><img src='image_30.png' alt='Sea Serpent' width='20'> <a href="sea_serpent">Sea Serpent</a></div>
 <div class="footer-image-link"><img src='image_29.png' alt='The Last Elder' width='20'> <a href="last_elder">The Last Elder</a></div>

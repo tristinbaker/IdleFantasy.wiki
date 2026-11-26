@@ -23,6 +23,15 @@ A flooded pressure-chamber at the foot of the isle, where the Last Elder waits. 
 | Elder Essence | [Abyssal Horror](abyssal_horror), [Void Seraph](void_seraph) |
 | Sapphire Sigil Stone | [Abyssal Horror](abyssal_horror) |
 
+## Rare drops
+
+Each clear of the dungeon has a chance to drop:
+
+| Item | Chance |
+| --- | --- |
+| Ancient Sigil | 100% |
+| Ancient Sigil | 20% |
+
 <table class="footer-links">
     <thead>
         <tr>
@@ -42,6 +51,7 @@ A flooded pressure-chamber at the foot of the isle, where the Last Elder waits. 
 <div class="footer-image-link"><img src='image_19.png' alt='Demon Lord' width='20'> <a href="demon_lord">Demon Lord</a></div>
 <div class="footer-image-link"><img src='image_24.png' alt='The Hollow King' width='20'> <a href="the_hollow_king">The Hollow King</a></div>
 <div class="footer-image-link">🐉 <a href="the_rime_wyrm">The Rime Wyrm</a></div>
+<div class="footer-image-link"><img src='image_31.png' alt='Kur’zul' width='20'> <a href="kurzul">Kur’zul</a></div>
 <div class="footer-image-link"><img src='image_20.png' alt='Kraken' width='20'> <a href="kraken">Kraken</a></div>
 <div class="footer-image-link"><img src='image_30.png' alt='Sea Serpent' width='20'> <a href="sea_serpent">Sea Serpent</a></div>
 <div class="footer-image-link"><img src='image_29.png' alt='The Last Elder' width='20'> <a href="last_elder">The Last Elder</a></div>

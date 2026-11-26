@@ -23,6 +23,12 @@ A sun-tower ruin cracked open by the solstice, spilling heat spirits into the re
 | [Fire Rune](Runecrafting#fire_rune) | [Sun Wisp](sun_wisp), [Ember Hound](ember_hound), [Cinder Colossus](cinder_colossus) |
 | [Runite Ore](Mining#runite_ore) | [Cinder Colossus](cinder_colossus) |
 
+## Rare drops
+
+Each clear of the dungeon has a chance to drop:
+
+_No rare drops._
+
 <table class="footer-links">
     <thead>
         <tr>
@@ -42,6 +48,7 @@ A sun-tower ruin cracked open by the solstice, spilling heat spirits into the re
 <div class="footer-image-link"><img src='image_19.png' alt='Demon Lord' width='20'> <a href="demon_lord">Demon Lord</a></div>
 <div class="footer-image-link"><img src='image_24.png' alt='The Hollow King' width='20'> <a href="the_hollow_king">The Hollow King</a></div>
 <div class="footer-image-link">🐉 <a href="the_rime_wyrm">The Rime Wyrm</a></div>
+<div class="footer-image-link"><img src='image_31.png' alt='Kur’zul' width='20'> <a href="kurzul">Kur’zul</a></div>
 <div class="footer-image-link"><img src='image_20.png' alt='Kraken' width='20'> <a href="kraken">Kraken</a></div>
 <div class="footer-image-link"><img src='image_30.png' alt='Sea Serpent' width='20'> <a href="sea_serpent">Sea Serpent</a></div>
 <div class="footer-image-link"><img src='image_29.png' alt='The Last Elder' width='20'> <a href="last_elder">The Last Elder</a></div>

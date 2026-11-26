@@ -42,6 +42,8 @@ Awarded for reaching the maximum level (10) in a Town guild that has no quest ch
 | --- | --- |
 | Godslayer | Defeat every boss at least once |
 | Patron of the Realm | Complete the Grand Monument |
+| Duster | Finish Landfall in the [Main Story](MainStory) |
+| Bane of Kur’zul | Defeat [Kur’zul](kurzul) to finish the [Main Story](MainStory) |
 
 ## Seasonal
 

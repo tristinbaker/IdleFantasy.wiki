@@ -23,6 +23,14 @@ A sunken temple beneath the sea grotto, its halls filled with water and sea crea
 | Seaweed | [Drowned Cultist](drowned_cultist) |
 | [Water Rune](Runecrafting#water_rune) | [Drowned Cultist](drowned_cultist), [Sea Spirit](sea_spirit), [Cursed Fisherman](cursed_fisherman) |
 
+## Rare drops
+
+Each clear of the dungeon has a chance to drop:
+
+| Item | Chance |
+| --- | --- |
+| [Blessed Fishing Rod](Equipment#blessed_fishing_rod) | 2% |
+
 <table class="footer-links">
     <thead>
         <tr>
@@ -42,6 +50,7 @@ A sunken temple beneath the sea grotto, its halls filled with water and sea crea
 <div class="footer-image-link"><img src='image_19.png' alt='Demon Lord' width='20'> <a href="demon_lord">Demon Lord</a></div>
 <div class="footer-image-link"><img src='image_24.png' alt='The Hollow King' width='20'> <a href="the_hollow_king">The Hollow King</a></div>
 <div class="footer-image-link">🐉 <a href="the_rime_wyrm">The Rime Wyrm</a></div>
+<div class="footer-image-link"><img src='image_31.png' alt='Kur’zul' width='20'> <a href="kurzul">Kur’zul</a></div>
 <div class="footer-image-link"><img src='image_20.png' alt='Kraken' width='20'> <a href="kraken">Kraken</a></div>
 <div class="footer-image-link"><img src='image_30.png' alt='Sea Serpent' width='20'> <a href="sea_serpent">Sea Serpent</a></div>
 <div class="footer-image-link"><img src='image_29.png' alt='The Last Elder' width='20'> <a href="last_elder">The Last Elder</a></div>

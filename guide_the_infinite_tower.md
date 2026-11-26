@@ -64,7 +64,7 @@ Six fixed tiers, and the last one repeats forever.
 
 At floor 250 the Abyssal Lord holds 3,500 HP and hits 74; the Eternal Sentinel holds 4,000 and hits 63; the Void Archon holds 3,200 and only hits 37. Roll the Lord on a floor you can't out-damage and you take roughly twice the punishment of an Archon run, which is why clear rates plateau around 30–40% for under-geared players.
 
-<img src='image_41.png' alt='tower_bestiary.png' class='guide-img'>
+<img src='image_42.png' alt='tower_bestiary.png' class='guide-img'>
 
 ## The Defence you need, floor by floor
 The chart is simulated clear rate **per attempt**, at Hitpoints 87 with 300 Manta Ray. Higher Hitpoints shifts every row left by roughly 1.7 effective Defence per HP level.
@@ -77,7 +77,7 @@ The chart is simulated clear rate **per attempt**, at Hitpoints 87 with 300 Mant
 
 So aim for **95%+ per floor** on the band you're trying to bank. Anything under 90% is farming your best-floor record rather than making progress. That still banks milestones.
 
-<img src='image_42.png' alt='tower_defence.png' class='guide-img'>
+<img src='image_43.png' alt='tower_defence.png' class='guide-img'>
 
 ## What to wear
 
@@ -94,7 +94,7 @@ So aim for **95%+ per floor** on the band you're trying to bank. Anything under 
 
 **571 is the ceiling:** Divine body/legs/boots/shield plus the Tower Helm, which at 82 stays best-in-slot even past Divine's 73.
 
-<img src='image_43.png' alt='tower_gear.png' class='guide-img'>
+<img src='image_44.png' alt='tower_gear.png' class='guide-img'>
 
 ## Where the Defence comes from, part 1: Smithing
 **Smithing unlock order is not upgrade order.** The platebody comes last in every tier.
@@ -157,7 +157,7 @@ Claimed off your best floor ever reached.
 
 > **Ironman**: See [below](#running-the-tower-as-an-ironman) for more details, you're more limited
 
-<img src='image_44.png' alt='tower_milestones.png' class='guide-img'>
+<img src='image_45.png' alt='tower_milestones.png' class='guide-img'>
 
 ## The climb
 Session counts are medians from a full simulated loop, starting in Adamantite at Combat 100 and equipping each milestone as it drops. One session runs 40–60 minutes.

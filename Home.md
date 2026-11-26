@@ -76,6 +76,7 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 - [Expeditions](Expeditions)
 - [Pets](Pets)
 - [Quests](Quests)
+- [Main Story](MainStory)
 - [Titles](Titles)
 - [Seasonal Events](SeasonalEvents)
 
