@@ -52,6 +52,7 @@ When you defeat a Mountain Troll, the simulator first rolls to check if you meet
 | [Troll Bone](Prayer#troll_bone) | 40% | 1–2 |
 | [Coal](Mining#coal) | 35% | 5–12 |
 | [Steel Plateskirt](Equipment#steel_plateskirt) | 4% | 1 |
+| Troll Hide | 50% | 1–2 |
 
 ## Dungeons
 

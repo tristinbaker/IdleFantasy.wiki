@@ -51,6 +51,7 @@ When you defeat a Sky Serpent, the simulator first rolls to check if you meet th
 | [Mithril Ore](Mining#mithril_ore) | 30% | 2–5 |
 | [Air Rune](Runecrafting#air_rune) | 35% | 15–30 |
 | [Gold Bar](Smithing#gold_bar) | 12% | 1–2 |
+| Serpent Hide | 50% | 1–2 |
 
 ## Dungeons
 

@@ -51,6 +51,7 @@ When you defeat a Frost Wyvern, the simulator first rolls to check if you meet t
 | [Runite Ore](Mining#runite_ore) | 30% | 2–5 |
 | [Blood Rune](Runecrafting#blood_rune) | 40% | 3–8 |
 | Diamond | 2% | 1 |
+| Wyvern Hide | 50% | 1–2 |
 
 ## Dungeons
 

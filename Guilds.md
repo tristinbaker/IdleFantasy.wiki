@@ -105,7 +105,7 @@ Each guild also offers up to four rotating daily quests, refreshed at 6 AM, that
 | Street Rat | 0 | Pickpocket the Peasant 50 times for the Thieves Guild. | 1,000 coins, 3,000 XP, 20× [Air Rune](Runecrafting#air_rune), 10× Bread |
 | Market Pilferer | 1 | Pickpocket the Merchant 100 times for the Thieves Guild. | 2,500 coins, 6,000 XP, 30× [Mind Rune](Runecrafting#mind_rune), 30× [Water Rune](Runecrafting#water_rune) |
 | Law Dodger | 2 | Pickpocket the Guardsman 150 times for the Thieves Guild. | 5,000 coins, 12,000 XP, 20× [Chaos Rune](Runecrafting#chaos_rune), 40× [Iron Arrows](Fletching#iron_arrows) |
-| Skilled Fingers | 3 | Pickpocket the Artisan 200 times for the Thieves Guild. | 8,000 coins, 20,000 XP, 3× Sapphire, 20× Leather |
+| Skilled Fingers | 3 | Pickpocket the Artisan 200 times for the Thieves Guild. | 8,000 coins, 20,000 XP, 3× Sapphire, 20× [Leather](Crafting#leather) |
 | High Society | 4 | Pickpocket the Noble 200 times for the Thieves Guild. | 15,000 coins, 35,000 XP, 30× [Death Rune](Runecrafting#death_rune), 2× Ruby |
 | City Shadow | 5 | Pickpocket the City Guard 200 times for the Thieves Guild. | 25,000 coins, 55,000 XP, 20× [Blood Rune](Runecrafting#blood_rune), 2× [Gold Necklace](Equipment#gold_necklace) |
 | Armed and Nimble | 6 | Pickpocket the Royal Guard 300 times for the Thieves Guild. | 40,000 coins, 90,000 XP, 40× [Blood Rune](Runecrafting#blood_rune), 1× Diamond |

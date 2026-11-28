@@ -54,6 +54,7 @@ When you defeat a Green Dragon, the simulator first rolls to check if you meet t
 | [Runite Ore](Mining#runite_ore) | 35% | 2–6 |
 | [Adamantite Platebody](Equipment#adamantite_platebody) | 8% | 1 |
 | [Dragon Boots](Equipment#dragon_boots) | 4% | 1 |
+| Dragon Hide | 60% | 1–2 |
 
 ## Dungeons
 

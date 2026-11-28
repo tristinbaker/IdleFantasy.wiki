@@ -50,6 +50,7 @@ When you defeat a Cave Troll, the simulator first rolls to check if you meet the
 | Coins | 60% | 20–60 |
 | [Iron Ore](Mining#iron_ore) | 40% | 2–5 |
 | [Coal](Mining#coal) | 25% | 1–3 |
+| Troll Hide | 50% | 1–2 |
 
 ## Dungeons
 

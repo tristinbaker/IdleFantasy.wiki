@@ -53,6 +53,7 @@ When you defeat a Hellhound, the simulator first rolls to check if you meet the 
 | [Adamantite Ore](Mining#adamantite_ore) | 15% | 1–3 |
 | [Mithril Chainbody](Equipment#mithril_chainbody) | 4% | 1 |
 | [Adamantite Boots](Equipment#adamantite_boots) | 3% | 1 |
+| Hellhound Hide | 50% | 1–2 |
 
 ## Dungeons
 

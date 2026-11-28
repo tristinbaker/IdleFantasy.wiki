@@ -24,6 +24,7 @@ A fortified orc settlement deep in the mountains. Only the brave dare enter.
 | [Steel Plateskirt](Equipment#steel_plateskirt) | [Mountain Troll](troll) |
 | [Steel Scimitar](Equipment#steel_scimitar) | [Orc Warrior](orc_warrior) |
 | [Troll Bone](Prayer#troll_bone) | [Mountain Troll](troll) |
+| Troll Hide | [Mountain Troll](troll) |
 
 ## Rare drops
 

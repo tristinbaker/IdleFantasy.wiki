@@ -104,26 +104,40 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | --- | --- | --- | --- | --- | --- |
 | Adamantite Full Helmet | 0 | 0 | 33 | — | Defense 40 |
 | Adamantite Med Helmet | 0 | 0 | 22 | — | Defense 40 |
+| Apprentice Hat | 0 | 0 | 4 | — | Magic 10, Defense 5 |
+| Arcane Hat | 0 | 0 | 18 | — | Magic 50, Defense 25 |
 | Bronze Full Helmet | 0 | 0 | 6 | — | — |
 | Bronze Med Helmet | 0 | 0 | 4 | — | — |
+| Celestial Hat | 0 | 0 | 27 | — | Magic 70, Defense 35 |
 | Coastal Helm | 3 | 6 | 85 | — | — |
 | Divine Helm | 0 | 0 | 73 | — | Defense 85 |
+| Dragonhide Coif | 0 | 0 | 20 | — | Ranged 40, Defense 20 |
 | Dwarven Helm | 0 | 0 | 58 | — | Defense 60 |
 | Elder Helm | 18 | 29 | 200 | — | — |
 | Gilded Full Helmet | 0 | 0 | 48 | — | Defense 60 |
 | Grove Helm | 7 | 11 | 118 | — | — |
+| Hard Leather Coif | 0 | 0 | 6 | — | Ranged 10, Defense 5 |
+| Hellhound Hide Coif | 0 | 0 | 14 | — | Ranged 30, Defense 15 |
 | Iron Full Helmet | 0 | 0 | 10 | — | Defense 10 |
 | Iron Med Helmet | 0 | 0 | 7 | — | Defense 10 |
+| Leather Coif | 0 | 0 | 4 | — | — |
 | Mithril Full Helmet | 0 | 0 | 24 | — | Defense 30 |
 | Mithril Med Helmet | 0 | 0 | 16 | — | Defense 30 |
+| Mystic Hat | 0 | 0 | 10 | — | Magic 30, Defense 15 |
 | Runite Full Helmet | 0 | 0 | 45 | — | Defense 50 |
 | Runite Med Helmet | 0 | 0 | 30 | — | Defense 50 |
+| Serpentskin Coif | 0 | 0 | 27 | — | Ranged 50, Defense 25 |
+| Silk Hat | 0 | 0 | 7 | — | Magic 20, Defense 10 |
 | Slayer Helm | 0 | 0 | 40 | — | Defense 45 |
 | Sovereign Crown | 8 | 5 | 80 | — | Defense 85 |
 | Steel Full Helmet | 0 | 0 | 16 | — | Defense 20 |
 | Steel Med Helmet | 0 | 0 | 11 | — | Defense 20 |
 | Tower Helm | 0 | 8 | 82 | — | Defense 60 |
+| Troll Hide Coif | 0 | 0 | 10 | — | Ranged 20, Defense 10 |
 | Volcanic Helm | 12 | 20 | 163 | — | — |
+| Warlock Hat | 0 | 0 | 13 | — | Magic 40, Defense 20 |
+| Wool Hat | 0 | 0 | 2 | — | — |
+| Wyvernhide Coif | 0 | 0 | 40 | — | Ranged 70, Defense 35 |
 
 ## Body
 
@@ -131,26 +145,40 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | --- | --- | --- | --- | --- | --- |
 | Adamantite Chainbody | 0 | 0 | 44 | — | Defense 40 |
 | Adamantite Platebody | 0 | 0 | 66 | — | Defense 40 |
+| Apprentice Robe Top | 0 | 0 | 9 | — | Magic 10, Defense 5 |
+| Arcane Robe Top | 0 | 0 | 37 | — | Magic 50, Defense 25 |
 | Bronze Chainbody | 0 | 0 | 8 | — | — |
 | Bronze Platebody | 0 | 0 | 12 | — | — |
+| Celestial Robe Top | 0 | 0 | 55 | — | Magic 70, Defense 35 |
 | Coastal Platebody | 4 | 7 | 160 | — | — |
 | Divine Platebody | 0 | 0 | 150 | — | Defense 85 |
+| Dragonhide Body | 0 | 0 | 40 | — | Ranged 40, Defense 20 |
 | Dwarven Platebody | 0 | 0 | 120 | — | Defense 60 |
 | Elder Platebody | 20 | 32 | 350 | — | — |
 | Gilded Platebody | 0 | 0 | 95 | — | Defense 60 |
 | Gothic Ember Wings | 10 | 15 | 150 | — | Defense 80, Strength 75 |
 | Grove Platebody | 8 | 13 | 210 | — | — |
+| Hard Leather Body | 0 | 0 | 13 | — | Ranged 10, Defense 5 |
+| Hellhound Hide Body | 0 | 0 | 29 | — | Ranged 30, Defense 15 |
 | Iron Chainbody | 0 | 0 | 14 | — | Defense 10 |
 | Iron Platebody | 0 | 0 | 21 | — | Defense 10 |
+| Leather Body | 0 | 0 | 7 | — | — |
 | Mithril Chainbody | 0 | 0 | 32 | — | Defense 30 |
 | Mithril Platebody | 0 | 0 | 48 | — | Defense 30 |
+| Mystic Robe Top | 0 | 0 | 20 | — | Magic 30, Defense 15 |
 | Runite Chainbody | 0 | 0 | 60 | — | Defense 50 |
 | Runite Platebody | 0 | 0 | 90 | — | Defense 50 |
+| Serpentskin Body | 0 | 0 | 55 | — | Ranged 50, Defense 25 |
+| Silk Robe Top | 0 | 0 | 13 | — | Magic 20, Defense 10 |
 | Slayer Platebody | 0 | 0 | 80 | — | Defense 45 |
 | Steel Chainbody | 0 | 0 | 22 | — | Defense 20 |
 | Steel Platebody | 0 | 0 | 33 | — | Defense 20 |
 | Tower Plate | 0 | 0 | 132 | — | Defense 70 |
+| Troll Hide Body | 0 | 0 | 20 | — | Ranged 20, Defense 10 |
 | Volcanic Platebody | 13 | 20 | 290 | — | — |
+| Warlock Robe Top | 0 | 0 | 27 | — | Magic 40, Defense 20 |
+| Wool Robe Top | 0 | 0 | 5 | — | — |
+| Wyvernhide Body | 0 | 0 | 83 | — | Ranged 70, Defense 35 |
 
 ## Legs
 
@@ -158,45 +186,73 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | --- | --- | --- | --- | --- | --- |
 | Adamantite Platelegs | 0 | 0 | 55 | — | Defense 40 |
 | Adamantite Plateskirt | 0 | 0 | 55 | — | Defense 40 |
+| Apprentice Robe Bottom | 0 | 0 | 7 | — | Magic 10, Defense 5 |
+| Arcane Robe Bottom | 0 | 0 | 31 | — | Magic 50, Defense 25 |
 | Bronze Platelegs | 0 | 0 | 10 | — | — |
 | Bronze Plateskirt | 0 | 0 | 10 | — | — |
+| Celestial Robe Bottom | 0 | 0 | 46 | — | Magic 70, Defense 35 |
 | Coastal Platelegs | 4 | 7 | 148 | — | — |
 | Divine Platelegs | 0 | 0 | 138 | — | Defense 85 |
+| Dragonhide Chaps | 0 | 0 | 34 | — | Ranged 40, Defense 20 |
 | Dwarven Platelegs | 0 | 0 | 110 | — | Defense 60 |
 | Elder Platelegs | 20 | 32 | 338 | — | — |
 | Grove Platelegs | 8 | 13 | 200 | — | — |
+| Hard Leather Chaps | 0 | 0 | 11 | — | Ranged 10, Defense 5 |
+| Hellhound Hide Chaps | 0 | 0 | 25 | — | Ranged 30, Defense 15 |
 | Iron Platelegs | 0 | 0 | 18 | — | Defense 10 |
 | Iron Plateskirt | 0 | 0 | 18 | — | Defense 10 |
+| Leather Chaps | 0 | 0 | 6 | — | — |
 | Mithril Platelegs | 0 | 0 | 40 | — | Defense 30 |
 | Mithril Plateskirt | 0 | 0 | 40 | — | Defense 30 |
+| Mystic Robe Bottom | 0 | 0 | 16 | — | Magic 30, Defense 15 |
 | Runite Platelegs | 0 | 0 | 75 | — | Defense 50 |
 | Runite Plateskirt | 0 | 0 | 75 | — | Defense 50 |
+| Serpentskin Chaps | 0 | 0 | 46 | — | Ranged 50, Defense 25 |
+| Silk Robe Bottom | 0 | 0 | 11 | — | Magic 20, Defense 10 |
 | Slayer Platelegs | 0 | 0 | 65 | — | Defense 45 |
 | Slayer Plateskirt | 0 | 0 | 65 | — | Defense 45 |
 | Steel Platelegs | 0 | 0 | 28 | — | Defense 20 |
 | Steel Plateskirt | 0 | 0 | 28 | — | Defense 20 |
 | Tower Greaves | 0 | 0 | 125 | — | Defense 70 |
 | Tower Plateskirt | 0 | 0 | 125 | — | Defense 70 |
+| Troll Hide Chaps | 0 | 0 | 17 | — | Ranged 20, Defense 10 |
 | Volcanic Platelegs | 13 | 20 | 278 | — | — |
+| Warlock Robe Bottom | 0 | 0 | 22 | — | Magic 40, Defense 20 |
+| Wool Robe Bottom | 0 | 0 | 4 | — | — |
+| Wyvernhide Chaps | 0 | 0 | 69 | — | Ranged 70, Defense 35 |
 
 ## Boots
 
 | Item | Atk | Str | Def | Efficiency | Requirements |
 | --- | --- | --- | --- | --- | --- |
 | Adamantite Boots | 0 | 0 | 27 | — | Defense 40 |
+| Apprentice Boots | 0 | 0 | 3 | — | Magic 10, Defense 5 |
+| Arcane Boots | 0 | 0 | 14 | — | Magic 50, Defense 25 |
 | Bronze Boots | 0 | 0 | 5 | — | — |
+| Celestial Boots | 0 | 0 | 21 | — | Magic 70, Defense 35 |
 | Coastal Boots | 4 | 5 | 73 | — | — |
 | Divine Boots | 0 | 0 | 63 | — | Defense 85 |
 | Dragon Boots | 0 | 0 | 55 | — | Defense 60 |
+| Dragonhide Boots | 0 | 0 | 15 | — | Ranged 40, Defense 20 |
 | Dwarven Boots | 0 | 0 | 50 | — | Defense 60 |
 | Elder Boots | 18 | 29 | 193 | — | — |
 | Grove Boots | 7 | 13 | 115 | — | — |
+| Hard Leather Boots | 0 | 0 | 5 | — | Ranged 10, Defense 5 |
+| Hellhound Hide Boots | 0 | 0 | 11 | — | Ranged 30, Defense 15 |
 | Iron Boots | 0 | 0 | 9 | — | Defense 10 |
+| Leather Boots | 0 | 0 | 3 | — | — |
 | Mithril Boots | 0 | 0 | 20 | — | Defense 30 |
+| Mystic Boots | 0 | 0 | 7 | — | Magic 30, Defense 15 |
 | Runite Boots | 0 | 0 | 37 | — | Defense 50 |
+| Serpentskin Boots | 0 | 0 | 21 | — | Ranged 50, Defense 25 |
+| Silk Boots | 0 | 0 | 5 | — | Magic 20, Defense 10 |
 | Steel Boots | 0 | 0 | 14 | — | Defense 20 |
 | Tower Boots | 0 | 0 | 58 | — | Defense 70 |
+| Troll Hide Boots | 0 | 0 | 8 | — | Ranged 20, Defense 10 |
 | Volcanic Boots | 12 | 20 | 153 | — | — |
+| Warlock Boots | 0 | 0 | 10 | — | Magic 40, Defense 20 |
+| Wool Boots | 0 | 0 | 2 | — | — |
+| Wyvernhide Boots | 0 | 0 | 31 | — | Ranged 70, Defense 35 |
 
 ## Cape
 

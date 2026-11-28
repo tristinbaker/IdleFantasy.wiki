@@ -24,6 +24,7 @@ The legendary home of green dragons. Only master warriors survive this challenge
 | Demon Horn | [Lesser Demon](demon) |
 | [Dragon Bone](Prayer#dragon_bone) | [Green Dragon](dragon), [Lesser Demon](demon) |
 | [Dragon Boots](Equipment#dragon_boots) | [Green Dragon](dragon) |
+| Dragon Hide | [Green Dragon](dragon) |
 | Dragon Scale | [Green Dragon](dragon) |
 | [Fire Rune](Runecrafting#fire_rune) | [Lesser Demon](demon) |
 | [Giant Bones](Prayer#giant_bones) | [Knight](knight) |

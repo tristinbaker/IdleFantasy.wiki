@@ -5,6 +5,7 @@ Pets are rare rewards found throughout the game: boss drops, skill session loot,
 | Pet | Source | Bonus | Description |
 | --- | --- | --- | --- |
 | 🕳️ Abyss Wisp | Abyssal Depths elder-tier drop | +10% [Crafting](Crafting) XP | A cold silver light that drifted up from the Abyssal Depths and refused to sink back. |
+| 🥚 Aether Hatchling | Pet Arena Ultimate Challenge (1/100 per win) | +5% All XP | Hatched from the remains of the First Beast. Boosts all skill XP by 5%, and it is the one pet whose boost ironmen keep. |
 | 🐢 Ancient Turtle | Beach elder-tier rare drop | +10% Hitpoints XP | A tiny turtle whose shell bears the same runes as the isle's seal. Older than it looks. |
 | 🦑 Baby Kraken | Kraken raid (1/100 per kill) | +5% [Cooking](Cooking) XP | A tiny kraken that improves your cooking abilities. |
 | 🐝 Bumblebee | Bloomtide event reward (250 tokens) | +5% [Herblore](Herblore) XP | A busy little bee that knows exactly which flowers make the best potions. |

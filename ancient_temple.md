@@ -23,6 +23,7 @@ An ancient temple guarded by the most powerful creatures in the realm. Only the 
 | [Death Rune](Runecrafting#death_rune) | [Lich](lich) |
 | [Dragon Bone](Prayer#dragon_bone) | [Ancient Guardian](ancient_guardian), [Green Dragon](dragon) |
 | [Dragon Boots](Equipment#dragon_boots) | [Green Dragon](dragon) |
+| Dragon Hide | [Green Dragon](dragon) |
 | Dragon Scale | [Green Dragon](dragon) |
 | [Runite Chainbody](Equipment#runite_chainbody) | [Lich](lich) |
 | [Runite Med Helmet](Equipment#runite_med_helmet) | [Ancient Guardian](ancient_guardian) |

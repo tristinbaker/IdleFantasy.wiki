@@ -23,6 +23,7 @@ A shadow-drenched sanctum at the heart of the corrupted canopy. Dark priests and
 | [Magic Logs](Woodcutting#magic_logs) | [Shadow Beast](shadow_beast), [Twisted Treant](twisted_treant), [Corrupted Mage](corrupted_mage) |
 | Mahogany Log | [Twisted Treant](twisted_treant) |
 | Nature Rune | [Corrupted Mage](corrupted_mage) |
+| Shadow Silk | [Shadow Beast](shadow_beast) |
 | [Yew Logs](Woodcutting#yew_logs) | [Twisted Treant](twisted_treant) |
 
 ## Rare drops

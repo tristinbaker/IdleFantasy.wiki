@@ -49,6 +49,7 @@ When you defeat a Shadow Beast, the simulator first rolls to check if you meet t
 | Coins | 65% | 90–240 |
 | [Magic Logs](Woodcutting#magic_logs) | 25% | 1–3 |
 | [Death Rune](Runecrafting#death_rune) | 25% | 2–5 |
+| Shadow Silk | 50% | 1–2 |
 
 ## Dungeons
 

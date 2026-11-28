@@ -25,6 +25,7 @@ A scorching cavern inhabited by hellhounds and lesser demons. The heat is unbear
 | [Fire Rune](Runecrafting#fire_rune) | [Hellhound](hellhound), [Lesser Demon](demon) |
 | [Giant Bones](Prayer#giant_bones) | [Hellhound](hellhound) |
 | Hellhound Fang | [Hellhound](hellhound) |
+| Hellhound Hide | [Hellhound](hellhound) |
 | [Mithril Chainbody](Equipment#mithril_chainbody) | [Hellhound](hellhound) |
 
 ## Rare drops

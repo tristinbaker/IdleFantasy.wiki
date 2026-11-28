@@ -27,6 +27,7 @@ A realm above the clouds, reached by climbing a legendary beanstalk. Giants roam
 | [Golden Wheat](Farming#golden_wheat) | [Cloud Giant](cloud_giant) |
 | [Mithril Ore](Mining#mithril_ore) | [Sky Serpent](sky_serpent) |
 | [Rune Essence](Mining#rune_essence) | [Cloud Giant](cloud_giant) |
+| Serpent Hide | [Sky Serpent](sky_serpent) |
 
 ## Rare drops
 

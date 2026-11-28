@@ -28,6 +28,7 @@ A fortress of fire and brimstone, ruled by demons and hellhounds. The heat alone
 | [Fire Rune](Runecrafting#fire_rune) | [Fire Giant](fire_giant), [Lesser Demon](demon), [Hellhound](hellhound) |
 | [Giant Bones](Prayer#giant_bones) | [Hellhound](hellhound) |
 | Hellhound Fang | [Hellhound](hellhound) |
+| Hellhound Hide | [Hellhound](hellhound) |
 | [Mithril Chainbody](Equipment#mithril_chainbody) | [Hellhound](hellhound) |
 | [Runite Ore](Mining#runite_ore) | [Fire Giant](fire_giant) |
 | [Runite Square Shield](Equipment#runite_square_shield) | [Fire Giant](fire_giant) |

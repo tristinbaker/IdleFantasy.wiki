@@ -25,6 +25,7 @@ An ancient fortress encased in a glacier, its defenders frozen in eternal vigil.
 | Diamond | [Ice Golem](ice_golem), [Glacial Mage](glacial_mage), [Frost Wyvern](frost_wyvern) |
 | [Ring Of Dragons Might](Equipment#ring_of_dragons_might) | [Glacial Mage](glacial_mage) |
 | [Runite Ore](Mining#runite_ore) | [Frost Giant](frost_giant), [Ice Golem](ice_golem), [Frost Wyvern](frost_wyvern) |
+| Wyvern Hide | [Frost Wyvern](frost_wyvern) |
 
 ## Rare drops
 
