@@ -49,6 +49,7 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 - [Heirlooms](Heirlooms)
 
 ### Combat
+- [Combat Basics](CombatBasics)
 - [Combat](Combat)
 - [Bosses](Bosses)
 - [Dungeons](Dungeons)

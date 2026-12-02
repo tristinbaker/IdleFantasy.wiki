@@ -39,6 +39,7 @@
 - [Heirlooms](Heirlooms)
 
 ## Combat
+- [Combat Basics](CombatBasics)
 - [Combat](Combat)
 - [Bosses](Bosses)
 - [Dungeons](Dungeons)
