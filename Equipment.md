@@ -116,6 +116,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Elder Helm | 18 | 29 | 200 | — | — |
 | Gilded Full Helmet | 0 | 0 | 48 | — | Defense 60 |
 | Grove Helm | 7 | 11 | 118 | — | — |
+| Guardian Helm | 8 | 12 | 185 | — | Defense 90 |
 | Hard Leather Coif | 0 | 0 | 6 | — | Ranged 10, Defense 5 |
 | Hellhound Hide Coif | 0 | 0 | 14 | — | Ranged 30, Defense 15 |
 | Iron Full Helmet | 0 | 0 | 10 | — | Defense 10 |
@@ -158,6 +159,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Gilded Platebody | 0 | 0 | 95 | — | Defense 60 |
 | Gothic Ember Wings | 10 | 15 | 150 | — | Defense 80, Strength 75 |
 | Grove Platebody | 8 | 13 | 210 | — | — |
+| Guardian Platebody | 9 | 13 | 325 | — | Defense 90 |
 | Hard Leather Body | 0 | 0 | 13 | — | Ranged 10, Defense 5 |
 | Hellhound Hide Body | 0 | 0 | 29 | — | Ranged 30, Defense 15 |
 | Iron Chainbody | 0 | 0 | 14 | — | Defense 10 |
@@ -197,6 +199,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Dwarven Platelegs | 0 | 0 | 110 | — | Defense 60 |
 | Elder Platelegs | 20 | 32 | 338 | — | — |
 | Grove Platelegs | 8 | 13 | 200 | — | — |
+| Guardian Platelegs | 9 | 13 | 312 | — | Defense 90 |
 | Hard Leather Chaps | 0 | 0 | 11 | — | Ranged 10, Defense 5 |
 | Hellhound Hide Chaps | 0 | 0 | 25 | — | Ranged 30, Defense 15 |
 | Iron Platelegs | 0 | 0 | 18 | — | Defense 10 |
@@ -237,6 +240,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Dwarven Boots | 0 | 0 | 50 | — | Defense 60 |
 | Elder Boots | 18 | 29 | 193 | — | — |
 | Grove Boots | 7 | 13 | 115 | — | — |
+| Guardian Boots | 8 | 12 | 175 | — | Defense 90 |
 | Hard Leather Boots | 0 | 0 | 5 | — | Ranged 10, Defense 5 |
 | Hellhound Hide Boots | 0 | 0 | 11 | — | Ranged 30, Defense 15 |
 | Iron Boots | 0 | 0 | 9 | — | Defense 10 |
@@ -391,6 +395,7 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Dwarven Shield | 0 | 0 | 68 | — | Defense 60 |
 | Elder Shield | 0 | 0 | 200 | — | — |
 | Gilded Kiteshield | 0 | 0 | 71 | — | Defense 60 |
+| Guardian Shield | 0 | 0 | 185 | — | Defense 90 |
 | Iron Kiteshield | 0 | 0 | 16 | — | Defense 10 |
 | Iron Square Shield | 0 | 0 | 12 | — | Defense 10 |
 | Mithril Kiteshield | 0 | 0 | 36 | — | Defense 30 |

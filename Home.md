@@ -63,6 +63,7 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 - [Guilds](Guilds)
 - [Buildings](Buildings)
 - [Carnival](Carnival)
+- [Town Sieges](Sieges)
 - [Housing](Housing)
 
 ### Elder Isle

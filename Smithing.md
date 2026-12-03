@@ -218,15 +218,21 @@ The exact multiplier you get applied to your tool efficiency depends on the tier
 | Item | Level | Materials | XP / Item |
 | --- | --- | --- | --- |
 | Bronze Arrow Tips | 1 | 1× [Bronze Bar](Smithing#bronze_bar) | 6 |
+| Bronze Spikes | 4 | 1× [Bronze Bar](Smithing#bronze_bar) | 6 |
 | Iron Nail | 5 | 1× [Iron Bar](Smithing#iron_bar) | 5.0 |
 | Iron Arrow Tips | 20 | 1× [Iron Bar](Smithing#iron_bar) | 13 |
+| Iron Spikes | 22 | 1× [Iron Bar](Smithing#iron_bar) | 13 |
 | Steel Nail | 30 | 1× [Steel Bar](Smithing#steel_bar) | 12.0 |
 | Steel Arrow Tips | 35 | 1× [Steel Bar](Smithing#steel_bar) | 20 |
+| Steel Spikes | 37 | 1× [Steel Bar](Smithing#steel_bar) | 20 |
 | Mithril Arrow Tips | 55 | 1× [Mithril Bar](Smithing#mithril_bar) | 28.0 |
 | Mithril Nail | 55 | 1× [Mithril Bar](Smithing#mithril_bar) | 25.0 |
+| Mithril Spikes | 57 | 1× [Mithril Bar](Smithing#mithril_bar) | 28.0 |
 | Adamantite Arrow Tips | 75 | 1× [Adamantite Bar](Smithing#adamantite_bar) | 36.0 |
+| Adamantite Spikes | 77 | 1× [Adamantite Bar](Smithing#adamantite_bar) | 36.0 |
 | Runite Nail | 85 | 1× [Runite Bar](Smithing#runite_bar) | 45.0 |
 | Runite Arrow Tips | 90 | 1× [Runite Bar](Smithing#runite_bar) | 45.0 |
+| Runite Spikes | 92 | 1× [Runite Bar](Smithing#runite_bar) | 45.0 |
 
 ### Jewellery
 

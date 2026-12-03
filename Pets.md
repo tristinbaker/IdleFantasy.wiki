@@ -43,5 +43,6 @@ Pets are rare rewards found throughout the game: boss drops, skill session loot,
 | 🪵 Timber Sprite | Construction (6% chance per session) | +10% [Construction](Construction) XP | A wood spirit awakened from sawdust and lumber. It knows exactly where every nail should go. |
 | 🐟 Tiny Templar | Fishing (6% chance per session) | +10% [Fishing](Fishing) XP | A small fish that boosts your fishing expertise. |
 | 💫 Void Wisp | Void Sovereign raid (1/333 per kill) | +5% [Combat](Combat) XP | A fragment of the Void Sovereign's essence, bound to those who bested its master. Amplifies combat experience. |
+| 🐕 Warhound | Siege warlords (1/40 per warlord slain) | +5% [Combat](Combat) XP | A scarred war dog that followed a fallen warlord home. Boosts combat XP by 5%. |
 
 Pets are displayed on your **Profile** screen.

@@ -53,6 +53,7 @@
 - [Guilds](Guilds)
 - [Buildings](Buildings)
 - [Carnival](Carnival)
+- [Town Sieges](Sieges)
 - [Housing](Housing)
 
 ## Elder Isle
