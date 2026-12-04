@@ -7,37 +7,37 @@ More information about specific dungeons can be found on their particular pages.
 | Dungeon | Recommended Level | Description |
 | --- | --- | --- |
 | [Beach & Cliffs](beach_and_cliffs) | 1 | The isle's landing zone. Coastal enemies scavenge the wrecks of prior voyages. Every clear has a chance to drop Ancient Sigils. |
-| [Farm](farm) | 1 | A peaceful farm with livestock. Great for beginners looking to gather food! |
 | [Imp Cavern](imp_cavern) | 1 | A shallow cave filled with mischievous imps. Perfect for absolute beginners! |
+| [Farm](farm) | 1 | A peaceful farm with livestock. Great for beginners looking to gather food! |
 | [Goblin Cave](goblin_cave) | 3 | A dark cave infested with goblins and giant rats. A good place for new adventurers to train. |
 | [Spider Den](spider_den) | 6 | A web-filled cavern crawling with venomous spiders. Bring antivenom! |
 | [Bandit Camp](bandit_camp) | 8 | A hideout of thieves and rogues in the wilderness. Watch your coin purse! |
 | [Undead Crypt](undead_crypt) | 12 | An ancient burial ground where the dead refuse to rest. Beware the dark magic! |
 | [Shadow Den](shadow_den) | 15 | A network of underground chambers used by the region's thieves guild. Rogues, assassins, and shadow creatures lurk in every corner. |
 | [Fortress Ruins](fortress_ruins) | 18 | The crumbling remains of an ancient castle, now guarded by knights and soldiers. |
+| [Ancient Forest Ruins](ancient_forest_ruins) | 20 | Stone ruins swallowed by the primeval forest, now haunted by feral creatures and vengeful spirits of druids. |
 | [Drowned Temple](drowned_temple) | 20 | A sunken temple beneath the sea grotto, its halls filled with water and sea creatures that have made it their home. |
 | [Collapsed Mine](collapsed_mine) | 20 | A vast cavern beneath the copper mines. Cave trolls and rock golems haunt the rubble, and giant spiders spin webs across the collapsed shafts. |
-| [Ancient Forest Ruins](ancient_forest_ruins) | 20 | Stone ruins swallowed by the primeval forest, now haunted by feral creatures and vengeful spirits of druids. |
 | [Orc Stronghold](orc_stronghold) | 22 | A fortified orc settlement deep in the mountains. Only the brave dare enter. |
 | [Rogue Sanctum](rogue_sanctum) | 25 | The guild's inner refuge, accessible only to proven members. |
 | [Volcanic Depths](volcanic_depths) | 28 | A scorching cavern inhabited by hellhounds and lesser demons. The heat is unbearable! |
 | [Ancient Forest](ancient_forest) | 30 | A rune-laced jungle grown over an old library. Grove stalkers and rune-touched dryads keep visitors from the ruins beneath. Every clear has a chance to drop Ancient Sigils. |
 | [The Sunspire](sunspire) | 40 | A sun-tower ruin cracked open by the solstice, spilling heat spirits into the region. Part of the Sunspire Solstice event. |
 | [Dragon's Lair](dragon_lair) | 40 | The legendary home of green dragons. Only master warriors survive this challenge. |
-| [The Rimewaste](rimewaste) | 45 | A wind-scoured snowfield where the Frostfall's creatures drift down from the peaks. Part of the Frostfall event. |
 | [The Hollowfen](hollowfen) | 45 | A mist-drowned marsh of sunken barrows where the harvest dead walk. Part of the Gloomharvest event. |
 | [The Thornmeadow](thornmeadow) | 45 | A meadow gone wild with the spring thaw, its flowers hiding thorns and teeth. Part of the Bloomtide event. |
+| [The Rimewaste](rimewaste) | 45 | A wind-scoured snowfield where the Frostfall's creatures drift down from the peaks. Part of the Frostfall event. |
 | [Infernal Stronghold](infernal_stronghold) | 50 | A fortress of fire and brimstone, ruled by demons and hellhounds. The heat alone can kill the unprepared. |
-| [Cloud Kingdom](cloud_kingdom) | 55 | A realm above the clouds, reached by climbing a legendary beanstalk. Giants roam vast floating islands, sky serpents drift between the cloudbanks, and storm imps crackle with restless energy. Few have seen it. Fewer still have returned to speak of it. |
 | [Ancient Forge](ancient_forge) | 55 | A vast dwarven forge that has burned for centuries without stopping. Fire elementals and forge guardians protect its secrets. |
+| [Cloud Kingdom](cloud_kingdom) | 55 | A realm above the clouds, reached by climbing a legendary beanstalk. Giants roam vast floating islands, sky serpents drift between the cloudbanks, and storm imps crackle with restless energy. Few have seen it. Fewer still have returned to speak of it. |
 | [Abyssal Ruins](abyssal_ruins) | 55 | Ancient ruins that exist simultaneously above and below the mortal plane. Strange abyssal creatures phase in and out of reality. |
 | [Arcane Ruins](arcane_ruins) | 55 | The functional underground chambers of a destroyed wizard's tower. Magical constructs and enchanted guardians still patrol its halls. |
 | [Corrupted Sanctum](corrupted_sanctum) | 55 | A shadow-drenched sanctum at the heart of the corrupted canopy. Dark priests and corrupted beasts guard an ancient evil. |
 | [Guild of Shadows](guild_of_shadows) | 58 | The innermost sanctum of the thieves' guild, guarded by its most elite enforcers. |
 | [Volcano Peak](volcano_peak) | 60 | The isle's smoking spine, once an Elder altar. Ash beasts and lava wraiths guard the sealing site. Every clear has a chance to drop Ancient Sigils. |
+| [The Wildgrove](wildgrove) | 62 | An ancient grove past the Thornmeadow where the Thorn Queen's court takes root. Part of the Bloomtide event. |
 | [The Blightwood](blightwood) | 62 | A rotting forest deep past the Hollowfen, where the Gloomharvest's strongest horrors gather. Part of the Gloomharvest event. |
 | [The Glacier Hollows](glacier_hollows) | 62 | Blue-lit caverns carved through the glacier, home to the Frostfall's fiercest beasts. Part of the Frostfall event. |
-| [The Wildgrove](wildgrove) | 62 | An ancient grove past the Thornmeadow where the Thorn Queen's court takes root. Part of the Bloomtide event. |
 | [Ancient Temple](ancient_temple) | 65 | An ancient temple guarded by the most powerful creatures in the realm. Only the strongest warriors dare enter. |
 | [Void Rift](void_rift) | 72 | A tear in reality where void creatures spill into the mortal world. |
 | [Frozen Citadel](frozen_citadel) | 82 | An ancient fortress encased in a glacier, its defenders frozen in eternal vigil. |
@@ -53,7 +53,7 @@ More information about specific dungeons can be found on their particular pages.
     <tbody>
         <tr>
             <th><a href="Dungeons">Dungeons</a></th>
-            <td><a href="beach_and_cliffs">Beach & Cliffs</a>, <a href="farm">Farm</a>, <a href="imp_cavern">Imp Cavern</a>, <a href="goblin_cave">Goblin Cave</a>, <a href="spider_den">Spider Den</a>, <a href="bandit_camp">Bandit Camp</a>, <a href="undead_crypt">Undead Crypt</a>, <a href="shadow_den">Shadow Den</a>, <a href="fortress_ruins">Fortress Ruins</a>, <a href="drowned_temple">Drowned Temple</a>, <a href="collapsed_mine">Collapsed Mine</a>, <a href="ancient_forest_ruins">Ancient Forest Ruins</a>, <a href="orc_stronghold">Orc Stronghold</a>, <a href="rogue_sanctum">Rogue Sanctum</a>, <a href="volcanic_depths">Volcanic Depths</a>, <a href="ancient_forest">Ancient Forest</a>, <a href="sunspire">The Sunspire</a>, <a href="dragon_lair">Dragon's Lair</a>, <a href="rimewaste">The Rimewaste</a>, <a href="hollowfen">The Hollowfen</a>, <a href="thornmeadow">The Thornmeadow</a>, <a href="infernal_stronghold">Infernal Stronghold</a>, <a href="cloud_kingdom">Cloud Kingdom</a>, <a href="ancient_forge">Ancient Forge</a>, <a href="abyssal_ruins">Abyssal Ruins</a>, <a href="arcane_ruins">Arcane Ruins</a>, <a href="corrupted_sanctum">Corrupted Sanctum</a>, <a href="guild_of_shadows">Guild of Shadows</a>, <a href="volcano_peak">Volcano Peak</a>, <a href="blightwood">The Blightwood</a>, <a href="glacier_hollows">The Glacier Hollows</a>, <a href="wildgrove">The Wildgrove</a>, <a href="ancient_temple">Ancient Temple</a>, <a href="void_rift">Void Rift</a>, <a href="frozen_citadel">Frozen Citadel</a>, <a href="abyssal_depths">Abyssal Depths</a>, <a href="abyssal_throne">Abyssal Throne</a></td>
+            <td><a href="beach_and_cliffs">Beach & Cliffs</a>, <a href="imp_cavern">Imp Cavern</a>, <a href="farm">Farm</a>, <a href="goblin_cave">Goblin Cave</a>, <a href="spider_den">Spider Den</a>, <a href="bandit_camp">Bandit Camp</a>, <a href="undead_crypt">Undead Crypt</a>, <a href="shadow_den">Shadow Den</a>, <a href="fortress_ruins">Fortress Ruins</a>, <a href="ancient_forest_ruins">Ancient Forest Ruins</a>, <a href="drowned_temple">Drowned Temple</a>, <a href="collapsed_mine">Collapsed Mine</a>, <a href="orc_stronghold">Orc Stronghold</a>, <a href="rogue_sanctum">Rogue Sanctum</a>, <a href="volcanic_depths">Volcanic Depths</a>, <a href="ancient_forest">Ancient Forest</a>, <a href="sunspire">The Sunspire</a>, <a href="dragon_lair">Dragon's Lair</a>, <a href="hollowfen">The Hollowfen</a>, <a href="thornmeadow">The Thornmeadow</a>, <a href="rimewaste">The Rimewaste</a>, <a href="infernal_stronghold">Infernal Stronghold</a>, <a href="ancient_forge">Ancient Forge</a>, <a href="cloud_kingdom">Cloud Kingdom</a>, <a href="abyssal_ruins">Abyssal Ruins</a>, <a href="arcane_ruins">Arcane Ruins</a>, <a href="corrupted_sanctum">Corrupted Sanctum</a>, <a href="guild_of_shadows">Guild of Shadows</a>, <a href="volcano_peak">Volcano Peak</a>, <a href="wildgrove">The Wildgrove</a>, <a href="blightwood">The Blightwood</a>, <a href="glacier_hollows">The Glacier Hollows</a>, <a href="ancient_temple">Ancient Temple</a>, <a href="void_rift">Void Rift</a>, <a href="frozen_citadel">Frozen Citadel</a>, <a href="abyssal_depths">Abyssal Depths</a>, <a href="abyssal_throne">Abyssal Throne</a></td>
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>
