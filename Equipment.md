@@ -275,6 +275,8 @@ Heirloom items are listed here at their full potential (item level 99 with the s
 | Crafting Guild Cape | 0 | 0 | 5 | — | — |
 | Defense Cape | 0 | 0 | 15 | — | — |
 | Elder Cape | 10 | 10 | 40 | — | — |
+| Enchanters Guild Cape | 0 | 0 | 5 | — | — |
+| Enchanting Cape | 0 | 0 | 5 | — | — |
 | Farming Cape | 0 | 0 | 5 | — | — |
 | Farming Guild Cape | 0 | 0 | 5 | — | — |
 | Firemaking Cape | 0 | 0 | 5 | — | — |

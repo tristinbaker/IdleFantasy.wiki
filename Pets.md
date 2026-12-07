@@ -36,6 +36,7 @@ Pets are rare rewards found throughout the game: boss drops, skill session loot,
 | 🦊 Shadow Fox | Thieving (6% chance per session) | +10% [Thieving](Thieving) XP | A cunning fox that materialised from the shadows of a thousand pickpocket attempts. |
 | 🐇 Snowhare | Frostfall event reward (250 tokens) | +5% [Fishing](Fishing) XP | A snow-white hare that sniffs out the best fishing holes in the ice. |
 | 🔥 Solstice Sprite | Sol Invictus raid (1/100 per kill during the Summer Solstice event) | +5% [Combat](Combat) XP | A tiny ember spirit from the Sunspire Solstice event that boosts your combat prowess. |
+| 🦉 Spellbound Owlet | Enchanting (6% chance per session) | +10% Enchanting XP | A tiny owl that nests in old scrolls. Boosts your enchanting. |
 | 🗿 Stone Guardian | Infinite Tower milestone: Floor 100 | +5% [Combat](Combat) XP | An ancient stone golem that guards the tower's secrets. Boosts combat XP. |
 | 🐤 Sunbird Chick | Sunspire Solstice event reward (250 tokens) | +5% [Firemaking](Firemaking) XP | A fluffy chick hatched in the embers of the solstice bonfire. It loves a good blaze. |
 | 🌿 Tangleroot | Farming harvest (1/1000 per harvest) | +10% [Farming](Farming) XP | A magical plant creature that enhances your farming. |
