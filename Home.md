@@ -35,6 +35,7 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 - [Runecrafting](Runecrafting)
 - [Herblore](Herblore)
 - [Construction](Construction)
+- [Enchanting](Enchanting)
 
 #### Support
 - [Prayer](Prayer)
@@ -77,9 +78,11 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 ### Miscellaneous
 - [Expeditions](Expeditions)
 - [Pets](Pets)
+- [Pet Arena](PetArena)
 - [Quests](Quests)
 - [Main Story](MainStory)
 - [Titles](Titles)
+- [Achievements](Achievements)
 - [Seasonal Events](SeasonalEvents)
 
 ### Guides

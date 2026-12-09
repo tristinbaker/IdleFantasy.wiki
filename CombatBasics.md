@@ -5,6 +5,7 @@ New to combat? This page covers the basics. For the exact formulas and how fight
 ## Table of contents
 
 - [Dungeons](#dungeons)
+- [The Infinite Tower](#the-infinite-tower)
 - [Bosses](#bosses)
 - [Raids](#raids)
 - [Where to make gear](#where-to-make-gear)
@@ -19,6 +20,16 @@ New to combat? This page covers the basics. For the exact formulas and how fight
 When your character takes on a dungeon, they fight a steady stream of enemies until they die or the session's time runs out. A regular dungeon always has enemies of the same levels, however many times you run it. The Infinite Tower is different: every floor is harder than the last as your character climbs.
 
 More on each dungeon is in [Dungeons](Dungeons).
+
+## The Infinite Tower
+
+The Infinite Tower is a climb of **1,000 floors**. You clear a floor by surviving its session, and each floor is harder than the last. Dying sends your current floor back to your last checkpoint (every 25 floors), but your best floor never goes down.
+
+- **Milestones** reward your best floor: the Tower armour set and weapons up to floor 250, then Tower XP, Tower-only attack and defense, and coin drop bonuses every 100 floors from 300 to 900.
+- Past floor 250, enemies hit more and more often. Coins (and, except for ironmen, XP) per kill grow too, up to +75% at floor 1,000.
+- Floors 500 and 1,000 award titles, and reaching floor 1,000 puts a crown on your character.
+
+Only the best enchanted gear reaches the top. See [The Infinite Tower](guide_the_infinite_tower) for a full strategy guide.
 
 ## Bosses
 
@@ -36,6 +47,7 @@ Raids are special bosses that your character can only beat with the help of merc
 - Bows, arrows and magic staffs: [Fletching](Fletching)
 - Necklaces, rings, hide armour (ranged) and cloth armour (magic): [Crafting](Crafting)
 - Runes, which most magic staffs need to cast spells: [Runecrafting](Runecrafting)
+- Enchants that raise any weapon, armor or tool's stats: [Enchanting](Enchanting)
 
 ## Potions
 
@@ -68,7 +80,7 @@ Some ordinary enemies drop rare gear, and bosses drop rare gear and pets, all at
     <tbody>
         <tr>
             <th><a href="Dungeons">Dungeons</a></th>
-            <td><a href="beach_and_cliffs">Beach & Cliffs</a>, <a href="farm">Farm</a>, <a href="imp_cavern">Imp Cavern</a>, <a href="goblin_cave">Goblin Cave</a>, <a href="spider_den">Spider Den</a>, <a href="bandit_camp">Bandit Camp</a>, <a href="undead_crypt">Undead Crypt</a>, <a href="shadow_den">Shadow Den</a>, <a href="fortress_ruins">Fortress Ruins</a>, <a href="drowned_temple">Drowned Temple</a>, <a href="collapsed_mine">Collapsed Mine</a>, <a href="ancient_forest_ruins">Ancient Forest Ruins</a>, <a href="orc_stronghold">Orc Stronghold</a>, <a href="rogue_sanctum">Rogue Sanctum</a>, <a href="volcanic_depths">Volcanic Depths</a>, <a href="ancient_forest">Ancient Forest</a>, <a href="sunspire">The Sunspire</a>, <a href="dragon_lair">Dragon's Lair</a>, <a href="rimewaste">The Rimewaste</a>, <a href="hollowfen">The Hollowfen</a>, <a href="thornmeadow">The Thornmeadow</a>, <a href="infernal_stronghold">Infernal Stronghold</a>, <a href="cloud_kingdom">Cloud Kingdom</a>, <a href="ancient_forge">Ancient Forge</a>, <a href="abyssal_ruins">Abyssal Ruins</a>, <a href="arcane_ruins">Arcane Ruins</a>, <a href="corrupted_sanctum">Corrupted Sanctum</a>, <a href="guild_of_shadows">Guild of Shadows</a>, <a href="volcano_peak">Volcano Peak</a>, <a href="blightwood">The Blightwood</a>, <a href="glacier_hollows">The Glacier Hollows</a>, <a href="wildgrove">The Wildgrove</a>, <a href="ancient_temple">Ancient Temple</a>, <a href="void_rift">Void Rift</a>, <a href="frozen_citadel">Frozen Citadel</a>, <a href="abyssal_depths">Abyssal Depths</a>, <a href="abyssal_throne">Abyssal Throne</a></td>
+            <td><a href="beach_and_cliffs">Beach & Cliffs</a>, <a href="imp_cavern">Imp Cavern</a>, <a href="farm">Farm</a>, <a href="goblin_cave">Goblin Cave</a>, <a href="spider_den">Spider Den</a>, <a href="bandit_camp">Bandit Camp</a>, <a href="undead_crypt">Undead Crypt</a>, <a href="shadow_den">Shadow Den</a>, <a href="fortress_ruins">Fortress Ruins</a>, <a href="ancient_forest_ruins">Ancient Forest Ruins</a>, <a href="drowned_temple">Drowned Temple</a>, <a href="collapsed_mine">Collapsed Mine</a>, <a href="orc_stronghold">Orc Stronghold</a>, <a href="rogue_sanctum">Rogue Sanctum</a>, <a href="volcanic_depths">Volcanic Depths</a>, <a href="ancient_forest">Ancient Forest</a>, <a href="sunspire">The Sunspire</a>, <a href="dragon_lair">Dragon's Lair</a>, <a href="hollowfen">The Hollowfen</a>, <a href="thornmeadow">The Thornmeadow</a>, <a href="rimewaste">The Rimewaste</a>, <a href="infernal_stronghold">Infernal Stronghold</a>, <a href="ancient_forge">Ancient Forge</a>, <a href="cloud_kingdom">Cloud Kingdom</a>, <a href="abyssal_ruins">Abyssal Ruins</a>, <a href="arcane_ruins">Arcane Ruins</a>, <a href="corrupted_sanctum">Corrupted Sanctum</a>, <a href="guild_of_shadows">Guild of Shadows</a>, <a href="volcano_peak">Volcano Peak</a>, <a href="wildgrove">The Wildgrove</a>, <a href="blightwood">The Blightwood</a>, <a href="glacier_hollows">The Glacier Hollows</a>, <a href="ancient_temple">Ancient Temple</a>, <a href="void_rift">Void Rift</a>, <a href="frozen_citadel">Frozen Citadel</a>, <a href="abyssal_depths">Abyssal Depths</a>, <a href="abyssal_throne">Abyssal Throne</a></td>
         </tr>
         <tr>
             <th><a href="Bosses">Bosses</a></th>

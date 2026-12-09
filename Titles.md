@@ -18,6 +18,7 @@ Awarded for completing every quest in a skill's full quest chain. Combat has a q
 | Runemaster | Complete all [Runecrafting](Quests) quests |
 | Master Herbalist | Complete all [Herblore](Quests) quests |
 | Master Builder | Complete all [Construction](Quests) quests |
+| Master Enchanter | Complete all [Enchanting](Quests) quests |
 | Devout | Complete all [Prayer](Quests) quests |
 | Master Thief | Complete all [Thieving](Quests) quests |
 | Flamekeeper | Complete all [Firemaking](Quests) quests |
@@ -44,6 +45,14 @@ Awarded for reaching the maximum level (10) in a Town guild that has no quest ch
 | Patron of the Realm | Complete the Grand Monument |
 | Duster | Finish Landfall in the [Main Story](MainStory) |
 | Bane of Kur’zul | Defeat [Kur’zul](kurzul) to finish the [Main Story](MainStory) |
+| Arena Champion | Earn all 8 Pet Arena badges |
+| Slayer of the First Beast | Defeat Aetherion in the Pet Arena's Ultimate Challenge |
+| Watchman | Hold the town walls against a threat 10 warband |
+| Warden | Hold the town walls against a threat 25 warband |
+| Bulwark | Hold the town walls against a threat 50 warband |
+| Lord Protector | Hold the town walls against a threat 90 warband |
+| Skybound | Reach floor 500 of the Infinite Tower |
+| Sovereign of the Spire | Reach floor 1,000 of the Infinite Tower |
 
 ## Seasonal
 

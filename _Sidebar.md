@@ -25,6 +25,7 @@
 - [Runecrafting](Runecrafting)
 - [Herblore](Herblore)
 - [Construction](Construction)
+- [Enchanting](Enchanting)
 
 ### Support
 - [Prayer](Prayer)
@@ -67,9 +68,11 @@
 ## Miscellaneous
 - [Expeditions](Expeditions)
 - [Pets](Pets)
+- [Pet Arena](PetArena)
 - [Quests](Quests)
 - [Main Story](MainStory)
 - [Titles](Titles)
+- [Achievements](Achievements)
 - [Seasonal Events](SeasonalEvents)
 
 ## Guides
