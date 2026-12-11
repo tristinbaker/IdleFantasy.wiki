@@ -7,7 +7,7 @@ Seasonal Events are limited-time events with their own tasks and rewards. They r
 - **Boss** — defeating the event's featured boss earns a token.
 - **Minigame** — winning the event's featured minigame earns a token; it has its own cooldown between attempts, shorter on Hard difficulty.
 
-## <img src='image_38.png' alt='' class='text'> Bloomtide
+## <img src='image_39.png' alt='' class='text'> Bloomtide
 
 **Every spring: March 1 – May 31** (first run 2027)
 
@@ -24,7 +24,7 @@ Seasonal Events are limited-time events with their own tasks and rewards. They r
 
 ---
 
-## <img src='image_39.png' alt='' class='text'> Sunspire Solstice
+## <img src='image_40.png' alt='' class='text'> Sunspire Solstice
 
 **Every summer: June 1 – August 31** (first run 2026)
 
@@ -41,7 +41,7 @@ Seasonal Events are limited-time events with their own tasks and rewards. They r
 
 ---
 
-## <img src='image_40.png' alt='' class='text'> Gloomharvest
+## <img src='image_41.png' alt='' class='text'> Gloomharvest
 
 **Every autumn: September 1 – November 30** (first run 2026)
 
@@ -58,7 +58,7 @@ Seasonal Events are limited-time events with their own tasks and rewards. They r
 
 ---
 
-## <img src='image_41.png' alt='' class='text'> Frostfall
+## <img src='image_42.png' alt='' class='text'> Frostfall
 
 **Every winter: December 1 – the end of February** (first run 2026)
 

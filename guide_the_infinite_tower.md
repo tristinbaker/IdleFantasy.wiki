@@ -65,7 +65,7 @@ At floor 250 the Abyssal Lord holds 3,500 HP and hits 74; the Eternal Sentinel h
 
 **How it scales past floor 250:** enemy HP and max hits **stop growing**. Only their **accuracy** keeps climbing, steadily all the way to floor 1,000, so they land more and more of their hits through heavy armour. Kills don't get slower; you just get hit more often. That makes Defence the whole game from here on.
 
-<img src='image_42.png' alt='tower_bestiary.png' class='guide-img'>
+<img src='image_43.png' alt='tower_bestiary.png' class='guide-img'>
 
 ## The Defence you need, floors 1 to 250
 The chart is simulated clear rate **per attempt**, at Hitpoints 87 with 300 Manta Ray. Higher Hitpoints shifts every row left by roughly 1.7 effective Defence per HP level. The tower's scaling up to floor 250 hasn't changed, so the chart still holds.
@@ -78,7 +78,7 @@ The chart is simulated clear rate **per attempt**, at Hitpoints 87 with 300 Mant
 
 So aim for **95%+ per floor** on the band you're trying to bank. Anything under 90% is farming your best-floor record rather than making progress. That still banks milestones.
 
-<img src='image_43.png' alt='tower_defence.png' class='guide-img'>
+<img src='image_44.png' alt='tower_defence.png' class='guide-img'>
 
 ## Floors 251 to 1,000
 Above floor 250 the question is no longer "can I clear it" but "how far does my gear go". These are simulated clear rates per attempt for a **maxed character** (99 in every combat stat, the Void Reaver, a full 300-item food load and every boost), wearing each armour set with the best amulet, ring and cape for the tower:
