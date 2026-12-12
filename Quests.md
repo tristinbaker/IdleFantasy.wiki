@@ -150,12 +150,12 @@ Quests are permanent objectives grouped by skill. Each chain must be completed i
 
 | Quest | Objective | Rewards |
 | --- | --- | --- |
-| Enchanting I | Scribe 25 Minor Enchantment Scrolls | 1,500 coins, 2,000 XP |
-| Enchanting II | Scribe 50 Lesser Enchantment Scrolls | 6,000 coins, 15,000 XP |
-| Enchanting III | Scribe 75 Greater Enchantment Scrolls | 15,000 coins, 60,000 XP |
-| Enchanting IV | Scribe 100 Grand Enchantment Scrolls | 40,000 coins, 200,000 XP |
-| Enchanting V | Scribe 150 Mythic Enchantment Scrolls | 90,000 coins, 600,000 XP |
-| Enchanting VI | Scribe 50 Legendary Enchantment Scrolls | 200,000 coins, 1,000,000 XP |
+| Enchanting I | Scribe 8 Minor Enchantment Scrolls | 1,500 coins, 2,000 XP |
+| Enchanting II | Scribe 17 Lesser Enchantment Scrolls | 6,000 coins, 15,000 XP |
+| Enchanting III | Scribe 25 Greater Enchantment Scrolls | 15,000 coins, 60,000 XP |
+| Enchanting IV | Scribe 33 Grand Enchantment Scrolls | 40,000 coins, 200,000 XP |
+| Enchanting V | Scribe 50 Mythic Enchantment Scrolls | 90,000 coins, 600,000 XP |
+| Enchanting VI | Scribe 17 Legendary Enchantment Scrolls | 200,000 coins, 1,000,000 XP |
 
 ## Firemaking
 
