@@ -22,10 +22,10 @@ Stats below are each item's base stats. Weapons, armor and tools can be raised f
 | Adamantite Warhammer | 38 | 49 | 0 | — | Strength 40 |
 | Apprentice Staff | 8 | 0 | 2 | — | Magic 5 |
 | Arcane Staff | 38 | 0 | 12 | — | Magic 55 |
-| Awakened Dragonbone Longbow | 0 | 0 | 0 | — | Ranged 90 |
+| Awakened Dragonbone Longbow | 0 | 0 | 250 | — | Ranged 90 |
 | Awakened Flaming Whip | 106 | 119 | 0 | — | Attack 80, Strength 80 |
 | Awakened Trident of the Seas | 69 | 0 | 19 | — | Magic 85 |
-| Awakened Void Reaver | 150 | 163 | 0 | — | Attack 90, Strength 90 |
+| Awakened Void Reaver | 162 | 176 | 0 | — | Attack 90, Strength 90 |
 | Basic Staff | 3 | 0 | 1 | — | — |
 | Bloomwood Staff | 38 | 0 | 12 | — | Magic 55 |
 | Bronze 2H Sword | 10 | 10 | 0 | — | — |
@@ -39,11 +39,11 @@ Stats below are each item's base stats. Weapons, armor and tools can be raised f
 | Divine Sword | 82 | 65 | 0 | — | Attack 85 |
 | Dragon Longsword | 68 | 50 | 0 | — | Attack 60 |
 | Dragon Scimitar | 47 | 65 | 0 | — | Attack 60 |
-| Dragonbone Longbow | 0 | 0 | 0 | — | Ranged 90 |
+| Dragonbone Longbow | 0 | 0 | 225 | — | Ranged 90 |
 | Dwarven Scimitar | 60 | 58 | 0 | — | Attack 60 |
 | Dwarven Sword | 65 | 52 | 0 | — | Attack 60 |
 | Dwarven Warhammer | 55 | 70 | 0 | — | Strength 60 |
-| Elven Longbow | 0 | 0 | 0 | — | Ranged 85 |
+| Elven Longbow | 0 | 0 | 225 | — | Ranged 85 |
 | Elven Shortbow | 0 | 0 | 0 | — | Ranged 75 |
 | Glacial Longbow | 0 | 0 | 0 | — | Ranged 55 |
 | Gothic Ember's Flaming Whip | 85 | 95 | 0 | — | Attack 80, Strength 80 |
