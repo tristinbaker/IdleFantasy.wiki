@@ -1,6 +1,6 @@
 # Achievements
 
-Achievements are long-term goals tracked on the **Achievements** tab of your **Profile**. They unlock on their own the moment you meet the requirement, and the progress bar at the top shows how many of the 57 you have.
+Achievements are long-term goals tracked on the **Achievements** tab of your **Profile**. They unlock on their own the moment you meet the requirement, and the progress bar at the top shows how many of the 65 you have.
 
 ## Levelling
 
@@ -109,8 +109,21 @@ Achievements are long-term goals tracked on the **Achievements** tab of your **P
 | 🔱 Twice Blessed | Give an item a second enchant line |
 | 📜 Grand Enchanter | Reach level 99 Enchanting |
 
+## Trials
+
+| Achievement | How to unlock |
+| --- | --- |
+| 🏅 First Mark | Earn a Conqueror's Mark in the Trials |
+| 🏆 Unbroken | Earn all 12 Conqueror's Marks |
+| ⚒️ Tempered Steel | Temper a piece of gear to Tempered III |
+| 🔨 Forged Anew | Have 12 pieces of gear at Tempered III |
+| 🌅 Awakened | Awaken an item with a boss Core |
+| 👑 Awakened Godslayer | Defeat all six Awakened bosses |
+| 🌌 Voidbreaker | Defeat the Awakened Void Sovereign |
+| 💎 Set in Stone | Fill 12 gem sockets |
+
 ## Hidden achievements
 
-There are also **30 hidden achievements**: odd challenges and milestones that only show their details once you've earned them. They sit in their own group and don't count toward the completion bar, so you can ignore them and still reach 100%.
+There are also **35 hidden achievements**: odd challenges and milestones that only show their details once you've earned them. They sit in their own group and don't count toward the completion bar, so you can ignore them and still reach 100%.
 
 They aren't listed here so they stay a surprise. Every one of them can be earned by any character, ironmen included.

@@ -53,9 +53,9 @@ Sieges give no skill XP. The town spends only the supplies a siege actually uses
 
 | Tier | Construction Level | Coin Cost | Materials | Effect |
 | --- | --- | --- | --- | --- |
-| 1 | 45 | 200,000 | 300× [Willow Plank](Fletching#willow_plank), 200× Stone Block, 800× [Steel Nail](Smithing#steel_nail) | Spells per round: 1, accuracy +10, 300 runes per siege |
-| 2 | 70 | 900,000 | 500× [Yew Plank](Fletching#yew_plank), 600× Stone Block, 2,000× [Mithril Nail](Smithing#mithril_nail) | Spells per round: 2, accuracy +20, 700 runes per siege |
-| 3 | 90 | 3,500,000 | 800× [Magic Plank](Fletching#magic_plank), 1,500× Stone Block, 3,000× [Runite Nail](Smithing#runite_nail) | Spells per round: 3, accuracy +30, 1,300 runes per siege |
+| 1 | 45 | 200,000 | 300× [Willow Plank](Fletching#willow_plank), 200× Stone Block, 800× [Steel Nail](Smithing#steel_nail) | Spells per round: 1, accuracy +10, 250 spells per siege |
+| 2 | 70 | 900,000 | 500× [Yew Plank](Fletching#yew_plank), 600× Stone Block, 2,000× [Mithril Nail](Smithing#mithril_nail) | Spells per round: 2, accuracy +20, 500 spells per siege |
+| 3 | 90 | 3,500,000 | 800× [Magic Plank](Fletching#magic_plank), 1,500× Stone Block, 3,000× [Runite Nail](Smithing#runite_nail) | Spells per round: 3, accuracy +30, 900 spells per siege |
 
 ## Your levels
 

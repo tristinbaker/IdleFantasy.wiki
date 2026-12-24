@@ -47,6 +47,7 @@
 - [Enemies](Enemies)
 - [Spells](Spells)
 - [Mercenary Camp](Mercenaries)
+- [Trials (Hard Mode)](Trials)
 
 ## Town
 - [Shop](Shop)

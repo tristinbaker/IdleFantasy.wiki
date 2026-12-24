@@ -57,6 +57,7 @@ Visit the [full-featured wiki site](https://idlefantasy.tristinbaker.xyz) for a 
 - [Enemies](Enemies)
 - [Spells](Spells)
 - [Mercenary Camp](Mercenaries)
+- [Trials (Hard Mode)](Trials)
 
 ### Town
 - [Shop](Shop)

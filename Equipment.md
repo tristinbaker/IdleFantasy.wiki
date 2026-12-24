@@ -22,6 +22,10 @@ Stats below are each item's base stats. Weapons, armor and tools can be raised f
 | Adamantite Warhammer | 38 | 49 | 0 | — | Strength 40 |
 | Apprentice Staff | 8 | 0 | 2 | — | Magic 5 |
 | Arcane Staff | 38 | 0 | 12 | — | Magic 55 |
+| Awakened Dragonbone Longbow | 0 | 0 | 0 | — | Ranged 90 |
+| Awakened Flaming Whip | 106 | 119 | 0 | — | Attack 80, Strength 80 |
+| Awakened Trident of the Seas | 69 | 0 | 19 | — | Magic 85 |
+| Awakened Void Reaver | 150 | 163 | 0 | — | Attack 90, Strength 90 |
 | Basic Staff | 3 | 0 | 1 | — | — |
 | Bloomwood Staff | 38 | 0 | 12 | — | Magic 55 |
 | Bronze 2H Sword | 10 | 10 | 0 | — | — |
@@ -35,6 +39,7 @@ Stats below are each item's base stats. Weapons, armor and tools can be raised f
 | Divine Sword | 82 | 65 | 0 | — | Attack 85 |
 | Dragon Longsword | 68 | 50 | 0 | — | Attack 60 |
 | Dragon Scimitar | 47 | 65 | 0 | — | Attack 60 |
+| Dragonbone Longbow | 0 | 0 | 0 | — | Ranged 90 |
 | Dwarven Scimitar | 60 | 58 | 0 | — | Attack 60 |
 | Dwarven Sword | 65 | 52 | 0 | — | Attack 60 |
 | Dwarven Warhammer | 55 | 70 | 0 | — | Strength 60 |
@@ -152,6 +157,7 @@ Stats below are each item's base stats. Weapons, armor and tools can be raised f
 | Adamantite Platebody | 0 | 0 | 66 | — | Defense 40 |
 | Apprentice Robe Top | 0 | 0 | 9 | — | Magic 10, Defense 5 |
 | Arcane Robe Top | 0 | 0 | 37 | — | Magic 50, Defense 25 |
+| Awakened Gilded Platebody | 0 | 0 | 143 | — | Defense 60 |
 | Bronze Chainbody | 0 | 0 | 8 | — | — |
 | Bronze Platebody | 0 | 0 | 12 | — | — |
 | Celestial Robe Top | 0 | 0 | 55 | — | Magic 70, Defense 35 |
@@ -366,6 +372,7 @@ Stats below are each item's base stats. Weapons, armor and tools can be raised f
 | Amulet Of Strength | 6 | 10 | 2 | — | — |
 | Amulet Of The Kraken | 4 | 0 | 7 | — | Magic 80 |
 | Amulet of the Void | 24 | 28 | 20 | — | Attack 80, Defense 80 |
+| Awakened Amulet of Fury | 18 | 18 | 18 | — | Attack 60, Defense 50 |
 | Dragon Amulet | 14 | 15 | 10 | — | Attack 70 |
 | Elder Amulet | 15 | 20 | 30 | — | — |
 | Flame Heart Amulet | 20 | 25 | 15 | — | Attack 75, Magic 75 |

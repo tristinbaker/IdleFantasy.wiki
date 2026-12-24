@@ -46,6 +46,7 @@ The bonus shown is the base bonus, at pet level 1. Type and rarity matter in the
 | 🤹 Juggling Imp | Carnival prize shop (4,000 tickets) | +3% All XP | Uncommon | Ranged | A mischievous imp that juggles your worries away. Boosts all skill XP by 3%. |
 | 🎃 Lantern Wisp | The Hollow King raid (Gloomharvest event) | +5% [Combat](Combat) XP | Rare | Magic | A grinning gourd-light that escaped the Hollow King's crown and now lights your way to battle. |
 | 🦎 Magma Salamander | Volcano Peak elder-tier drop | +10% [Combat](Combat) XP | Rare | Melee | A heat-forged lizard that thrives in Volcano Peak's cracks. Its skin is always faintly warm. |
+| 🐉 Nullwing |  | +100% None XP | Mythic | Magic | A drake of living void. Your sessions run 1 minute shorter, growing to 2 minutes as it levels in the Pet Arena. |
 | 🌺 Petal Sprite | The Thorn Queen raid (Bloomtide event) | +5% [Combat](Combat) XP | Rare | Ranged | A blossom spirit shaken loose from the Thorn Queen's crown. It dances ahead of you into battle. |
 | 🗿 Rock Golem | Mining (6% chance per session) | +10% [Mining](Mining) XP | Common | Melee | A living rock formation that enhances your mining prowess. |
 | 🔮 Rune Sprite | Runecrafting (6% chance per session) | +10% [Runecrafting](Runecrafting) XP | Common | Magic | A crystallised fragment of magical energy that escaped the Runecrafting altar. |

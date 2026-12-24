@@ -53,6 +53,8 @@ Awarded for reaching the maximum level (10) in a Town guild that has no quest ch
 | Lord Protector | Hold the town walls against a threat 90 warband |
 | Skybound | Reach floor 500 of the Infinite Tower |
 | Sovereign of the Spire | Reach floor 1,000 of the Infinite Tower |
+| Unbroken | Earn every Conqueror's Mark in the Trials |
+| Awakened Godslayer | Defeat all six Awakened bosses |
 
 ## Seasonal
 
