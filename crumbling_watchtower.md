@@ -34,7 +34,7 @@ Drops scale with your skill level within the expedition.
 
 ## Lore Notes
 
-Lore notes are uncovered gradually over multiple expedition sessions. Collect all 5 to unlock the dungeon they reveal.
+Lore notes are uncovered gradually over multiple expedition sessions (drop rate ~16.5% per session, maximum 10 sessions per drop). Collect all 5 to unlock the dungeon they reveal.
 
 1. _Fresh rope marks on the windowsills. Someone uses this tower regularly._
 2. _A hidden cache inside a cracked wall: lockpicks, a short blade, and a coded ledger._

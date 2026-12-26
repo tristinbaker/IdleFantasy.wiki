@@ -38,7 +38,7 @@ Drops scale with your skill level within the expedition.
 
 ## Lore Notes
 
-Lore notes are uncovered gradually over multiple expedition sessions. Collect all 5 to unlock the dungeon they reveal.
+Lore notes are uncovered gradually over multiple expedition sessions (drop rate ~16.5% per session, maximum 10 sessions per drop). Collect all 5 to unlock the dungeon they reveal.
 
 1. _The trees here bleed shadow where cut. The wood writhes and resists the blade._
 2. _A shadow beast watches from the canopy. It does not attack — it only observes._

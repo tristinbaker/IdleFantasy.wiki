@@ -36,7 +36,7 @@ Drops scale with your skill level within the expedition.
 
 ## Lore Notes
 
-Lore notes are uncovered gradually over multiple expedition sessions. Collect all 5 to unlock the dungeon they reveal.
+Lore notes are uncovered gradually over multiple expedition sessions (drop rate ~16.5% per session, maximum 10 sessions per drop). Collect all 5 to unlock the dungeon they reveal.
 
 1. _Strange stone pillars rise from the grotto floor, carved with script no living scholar can read._
 2. _The fish scatter without warning — something large passes below._

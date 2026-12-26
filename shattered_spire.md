@@ -38,7 +38,7 @@ Drops scale with your skill level within the expedition.
 
 ## Lore Notes
 
-Lore notes are uncovered gradually over multiple expedition sessions. Collect all 5 to unlock the dungeon they reveal.
+Lore notes are uncovered gradually over multiple expedition sessions (drop rate ~16.5% per session, maximum 10 sessions per drop). Collect all 5 to unlock the dungeon they reveal.
 
 1. _Charred stone and melted glass for a hundred metres in every direction. Whatever happened here was catastrophic._
 2. _A torn page from a research journal: 'The convergence experiment exceeds all projections. We must press on.'_

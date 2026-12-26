@@ -38,7 +38,7 @@ Drops scale with your skill level within the expedition.
 
 ## Lore Notes
 
-Lore notes are uncovered gradually over multiple expedition sessions. Collect all 5 to unlock the dungeon they reveal.
+Lore notes are uncovered gradually over multiple expedition sessions (drop rate ~16.5% per session, maximum 10 sessions per drop). Collect all 5 to unlock the dungeon they reveal.
 
 1. _Ancient rune-carved walls pulse faintly. The dwarves who built this place are long gone._
 2. _A colossal forge stands at the passage end, its fires somehow still burning after centuries._

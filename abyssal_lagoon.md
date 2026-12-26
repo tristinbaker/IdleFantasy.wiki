@@ -38,7 +38,7 @@ Drops scale with your skill level within the expedition.
 
 ## Lore Notes
 
-Lore notes are uncovered gradually over multiple expedition sessions. Collect all 5 to unlock the dungeon they reveal.
+Lore notes are uncovered gradually over multiple expedition sessions (drop rate ~16.5% per session, maximum 10 sessions per drop). Collect all 5 to unlock the dungeon they reveal.
 
 1. _The water here has no bottom. Strange lights pulse from impossible depths._
 2. _Fish pulled from the deep glow faintly and dissolve within minutes. What fed on them?_

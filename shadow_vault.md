@@ -38,7 +38,7 @@ Drops scale with your skill level within the expedition.
 
 ## Lore Notes
 
-Lore notes are uncovered gradually over multiple expedition sessions. Collect all 5 to unlock the dungeon they reveal.
+Lore notes are uncovered gradually over multiple expedition sessions (drop rate ~16.5% per session, maximum 10 sessions per drop). Collect all 5 to unlock the dungeon they reveal.
 
 1. _A dossier on every major merchant in the city. Someone has been compiling this for years._
 2. _A vault door, partially ajar. Inside — crates of stolen weapons, armour, and sealed scroll cases._

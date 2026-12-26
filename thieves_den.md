@@ -35,7 +35,7 @@ Drops scale with your skill level within the expedition.
 
 ## Lore Notes
 
-Lore notes are uncovered gradually over multiple expedition sessions. Collect all 5 to unlock the dungeon they reveal.
+Lore notes are uncovered gradually over multiple expedition sessions (drop rate ~16.5% per session, maximum 10 sessions per drop). Collect all 5 to unlock the dungeon they reveal.
 
 1. _A crumpled ledger page: names, dates, and numbers. Someone has been tracking payments to a person called the Warden._
 2. _Scratched into the wall: 'For those who prove themselves — the Sanctum awaits. Ask no questions.'_
